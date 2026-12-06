@@ -1,0 +1,170 @@
+{
+  "sort-pack": [
+    {
+      "text": "分类",
+      "pinyin": "fēn lèi",
+      "cue": "word0"
+    },
+    {
+      "text": "标准",
+      "pinyin": "biāo zhǔn",
+      "cue": "word1"
+    }
+  ],
+  "hidden-salt": [
+    {
+      "text": "溶解",
+      "pinyin": "róng jiě",
+      "cue": "word0"
+    },
+    {
+      "text": "搅拌",
+      "pinyin": "jiǎo bàn",
+      "cue": "word1"
+    }
+  ],
+  "what-dissolves": [
+    {
+      "text": "物质",
+      "pinyin": "wù zhì",
+      "cue": "word0"
+    },
+    {
+      "text": "公平比较",
+      "pinyin": "gōng píng bǐ jiào",
+      "cue": "word1"
+    }
+  ],
+  "tea-leaves": [
+    {
+      "text": "茶水",
+      "pinyin": "chá shuǐ",
+      "cue": "word0"
+    },
+    {
+      "text": "过滤",
+      "pinyin": "guò lǜ",
+      "cue": "word1"
+    }
+  ],
+  "cat-habits": [
+    {
+      "text": "行为",
+      "pinyin": "xíng wéi",
+      "cue": "word0"
+    },
+    {
+      "text": "观察记录",
+      "pinyin": "guān chá jì lù",
+      "cue": "word1"
+    }
+  ],
+  "zoo-visit": [
+    {
+      "text": "取食",
+      "pinyin": "qǔ shí",
+      "cue": "word0"
+    },
+    {
+      "text": "生活环境",
+      "pinyin": "shēng huó huán jìng",
+      "cue": "word1"
+    }
+  ],
+  "animal-jobs": [
+    {
+      "text": "蹼",
+      "pinyin": "pǔ",
+      "cue": "word0"
+    },
+    {
+      "text": "特征",
+      "pinyin": "tè zhēng",
+      "cue": "word1"
+    }
+  ],
+  "rain-watch": [
+    {
+      "text": "雨量",
+      "pinyin": "yǔ liàng",
+      "cue": "word0"
+    },
+    {
+      "text": "水洼",
+      "pinyin": "shuǐ wā",
+      "cue": "word1"
+    }
+  ],
+  "weather-plan": [
+    {
+      "text": "天气预报",
+      "pinyin": "tiān qì yù bào",
+      "cue": "word0"
+    },
+    {
+      "text": "防雨",
+      "pinyin": "fáng yǔ",
+      "cue": "word1"
+    }
+  ],
+  "weather-life": [
+    {
+      "text": "潮湿",
+      "pinyin": "cháo shī",
+      "cue": "word0"
+    },
+    {
+      "text": "联系",
+      "pinyin": "lián xì",
+      "cue": "word1"
+    }
+  ],
+  "push-and-pull": [
+    {
+      "text": "推力",
+      "pinyin": "tuī lì",
+      "cue": "word0"
+    },
+    {
+      "text": "拉力",
+      "pinyin": "lā lì",
+      "cue": "word1"
+    }
+  ],
+  "shape-change": [
+    {
+      "text": "形变",
+      "pinyin": "xíng biàn",
+      "cue": "word0"
+    },
+    {
+      "text": "恢复",
+      "pinyin": "huī fù",
+      "cue": "word1"
+    }
+  ],
+  "elastic-indicator": [
+    {
+      "text": "弹性",
+      "pinyin": "tán xìng",
+      "cue": "word0"
+    },
+    {
+      "text": "刻度",
+      "pinyin": "kè dù",
+      "cue": "word1"
+    }
+  ],
+  "field-notebook": [
+    {
+      "text": "查证",
+      "pinyin": "chá zhèng",
+      "cue": "word0"
+    },
+    {
+      "text": "本草纲目",
+      "pinyin": "běn cǎo gāng mù",
+      "cue": "word1"
+    }
+  ]
+}

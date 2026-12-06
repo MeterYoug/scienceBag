@@ -1,0 +1,402 @@
+{
+  "edition": "2022年版课程标准修订",
+  "source": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dc128ba8-658e-4b17-bdc9-f1de1b81d211.t/zh-CN/1787815538952/transcode/image/5.jpg",
+  "units": [
+    {
+      "title": "动植物的繁殖",
+      "page": 1,
+      "review": 20,
+      "lessons": [
+        {
+          "title": "植物的种子",
+          "page": 2,
+          "question": "完整的豆种和萌发的豆种有什么联系？",
+          "trials": [
+            {
+              "action": "转看豆种",
+              "model": "beans.dry",
+              "observation": "种皮包住种子内部结构。"
+            },
+            {
+              "action": "看萌发位置",
+              "model": "beans.sprout",
+              "observation": "幼根从种皮裂口伸出。"
+            }
+          ],
+          "claim": "适宜条件下，种子里的胚能开始生长。",
+          "foil": "萌发的根是土壤临时贴上去的。"
+        },
+        {
+          "title": "种子的传播",
+          "page": 6,
+          "question": "不同种子怎样离开母株？",
+          "trials": [
+            {
+              "action": "查看冠毛",
+              "model": "dandelion",
+              "observation": "轻巧的冠毛能随风飘移。"
+            },
+            {
+              "action": "查看小钩",
+              "model": "burr",
+              "observation": "带钩的果实容易附着在动物身上。"
+            }
+          ],
+          "claim": "果实和种子的结构与传播方式有关。",
+          "foil": "所有种子都只能靠风传播。"
+        },
+        {
+          "title": "植物的繁殖",
+          "page": 11,
+          "question": "只有种子才能长出新植株吗？",
+          "trials": [
+            {
+              "action": "看豆种萌发",
+              "model": "beans.sprout",
+              "observation": "豆苗从种子长出。"
+            },
+            {
+              "action": "观察藕的芽",
+              "model": "lotusRoot",
+              "observation": "地下茎的节上有芽，新植株可从芽长出。"
+            }
+          ],
+          "claim": "有些植物也能用茎等器官繁殖。",
+          "foil": "每一株新植物都必须来自一粒种子。"
+        },
+        {
+          "title": "动物的繁殖",
+          "page": 17,
+          "question": "鸡和鲸的幼体怎样来到世界？",
+          "trials": [
+            {
+              "action": "观察鸡卵",
+              "model": "egg.late",
+              "observation": "小鸡在蛋内发育，成熟后破壳。"
+            },
+            {
+              "action": "观察母子鲸",
+              "model": "whale.calf",
+              "observation": "鲸直接产下幼鲸并哺乳。"
+            }
+          ],
+          "claim": "动物产生后代的方式有差异。",
+          "foil": "生活在水里的动物全都产卵。"
+        }
+      ]
+    },
+    {
+      "title": "多样的动物",
+      "page": 23,
+      "review": 42,
+      "lessons": [
+        {
+          "title": "昆虫",
+          "page": 24,
+          "question": "有八条腿的蜘蛛也属于昆虫吗？",
+          "trials": [
+            {
+              "action": "数蜻蜓的足",
+              "model": "dragonfly",
+              "observation": "成虫有三对足，胸部连着翅。"
+            },
+            {
+              "action": "数蜘蛛的足",
+              "model": "spider",
+              "observation": "蜘蛛有四对步足。"
+            }
+          ],
+          "claim": "三对足是识别昆虫成虫的重要特征。",
+          "foil": "所有有许多条腿的小动物都是昆虫。"
+        },
+        {
+          "title": "鸟和哺乳动物",
+          "page": 28,
+          "question": "会飞是识别鸟类的可靠依据吗？",
+          "trials": [
+            {
+              "action": "查看鸟羽",
+              "model": "bird",
+              "observation": "鸟体表有羽毛。"
+            },
+            {
+              "action": "转看蝙蝠",
+              "model": "bat",
+              "observation": "蝙蝠以翼膜飞行，属于哺乳动物。"
+            }
+          ],
+          "claim": "分类要看羽毛、哺乳等特征。",
+          "foil": "只要能飞就属于鸟类。"
+        },
+        {
+          "title": "动物的分类",
+          "page": 34,
+          "question": "鲸和鱼生活在同类环境，就属于同一类吗？",
+          "trials": [
+            {
+              "action": "观察鱼体",
+              "model": "fish",
+              "observation": "鱼有鳍，用鳃呼吸。"
+            },
+            {
+              "action": "查看母子鲸",
+              "model": "whale.calf",
+              "observation": "鲸用肺呼吸，幼鲸吃奶。"
+            }
+          ],
+          "claim": "分类需要依据身体和繁殖特征。",
+          "foil": "生活场所相同就必定是同一类动物。"
+        },
+        {
+          "title": "我国的珍稀动物",
+          "page": 38,
+          "question": "为什么保护动物还要保护栖息地？",
+          "trials": [
+            {
+              "action": "寻找大熊猫",
+              "model": "panda",
+              "observation": "大熊猫需要适合取食和活动的环境。"
+            },
+            {
+              "action": "比较连通的林地",
+              "model": "terrain.passage",
+              "observation": "通道让分隔的栖息地相连。"
+            }
+          ],
+          "claim": "保护栖息地和通道有助于动物生存。",
+          "foil": "只保留动物而移除食物和林地也能保护它。"
+        }
+      ]
+    },
+    {
+      "title": "水的变化与分布",
+      "page": 45,
+      "review": 65,
+      "lessons": [
+        {
+          "title": "蒸发与凝结",
+          "page": 46,
+          "question": "冷杯外面的水珠原来在哪里？",
+          "trials": [
+            {
+              "action": "看干燥杯外",
+              "model": "metal.clean",
+              "observation": "起初容器外表没有水珠。"
+            },
+            {
+              "action": "观察冷面结露",
+              "model": "metal.dew",
+              "observation": "周围空气中的水蒸气遇冷凝成水滴。"
+            }
+          ],
+          "claim": "水蒸气遇冷可以凝结成液态水。",
+          "foil": "杯外水珠都是从金属壁里漏出来的。"
+        },
+        {
+          "title": "水的沸腾",
+          "page": 51,
+          "question": "水沸腾时，杯内和水面有什么变化？",
+          "trials": [
+            {
+              "action": "观察加热初期",
+              "model": "glass.heat",
+              "observation": "水被加热，尚未剧烈翻腾。"
+            },
+            {
+              "action": "观察持续沸腾",
+              "model": "glass.boil",
+              "observation": "大量气泡在水中形成并上升。"
+            }
+          ],
+          "claim": "沸腾是在液体内部和表面同时发生的汽化。",
+          "foil": "只有杯底冒出第一个小泡就一定已经沸腾。"
+        },
+        {
+          "title": "水的结冰",
+          "page": 55,
+          "question": "降温时，水的状态如何变化？",
+          "trials": [
+            {
+              "action": "看液态水",
+              "model": "glass.water",
+              "observation": "液面水平，水可流动。"
+            },
+            {
+              "action": "观察冰块",
+              "model": "ice",
+              "observation": "冷却到适宜条件后形成有固定形状的冰。"
+            }
+          ],
+          "claim": "水结冰是从液态变为固态。",
+          "foil": "结冰后水变成了不含水的物质。"
+        },
+        {
+          "title": "地球上的水资源",
+          "page": 59,
+          "question": "地表水都能直接作为淡水使用吗？",
+          "trials": [
+            {
+              "action": "寻找海洋",
+              "model": "earth.ocean",
+              "observation": "地球表面大片蓝色区域是海洋，海水含盐。"
+            },
+            {
+              "action": "寻找湖泊",
+              "model": "terrain.lake",
+              "observation": "陆地有淡水湖泊等水体。"
+            }
+          ],
+          "claim": "海水占地球水量的大部分，淡水需要珍惜。",
+          "foil": "海洋很大，所以可直接饮用的淡水无限。"
+        }
+      ]
+    },
+    {
+      "title": "声音",
+      "page": 68,
+      "review": 85,
+      "lessons": [
+        {
+          "title": "声音的产生",
+          "page": 69,
+          "question": "尺子在什么状态下发声？",
+          "trials": [
+            {
+              "action": "让尺子静止",
+              "model": "ruler.still",
+              "observation": "没有持续振动时听不到拨尺声。"
+            },
+            {
+              "action": "拨动尺端",
+              "model": "ruler.flex",
+              "observation": "尺端来回振动时发声。"
+            }
+          ],
+          "claim": "物体振动可以产生声音。",
+          "foil": "尺子必须折断才会发声。"
+        },
+        {
+          "title": "声音的传播",
+          "page": 72,
+          "question": "线电话的线松紧会影响传声吗？",
+          "trials": [
+            {
+              "action": "拉直棉线",
+              "model": "phone.taut",
+              "observation": "拉直时一端的振动比较容易传到另一端。"
+            },
+            {
+              "action": "放松棉线",
+              "model": "phone.slack",
+              "observation": "线松弛时听到的声音较弱。"
+            }
+          ],
+          "claim": "拉紧的线可以传递振动。",
+          "foil": "棉线只装饰纸杯，对传声没有影响。"
+        },
+        {
+          "title": "声音的变化",
+          "page": 76,
+          "question": "同一根弦拨得轻重不同，会改变什么？",
+          "trials": [
+            {
+              "action": "轻拨",
+              "model": "pluck.gentle",
+              "observation": "弦的振幅较小，声音较弱。"
+            },
+            {
+              "action": "重拨",
+              "model": "pluck.strong",
+              "observation": "弦的振幅较大，声音较强。"
+            }
+          ],
+          "claim": "拨动轻重主要改变响度。",
+          "foil": "用力拨同一根弦只会改变声音传播的方向。"
+        },
+        {
+          "title": "噪声与保护听力",
+          "page": 81,
+          "question": "控制声源可以怎样保护听力？",
+          "trials": [
+            {
+              "action": "查看大幅振动",
+              "model": "pluck.strong",
+              "observation": "同一位置听到较响的声音。"
+            },
+            {
+              "action": "减小拨动幅度",
+              "model": "pluck.gentle",
+              "observation": "声源振动减弱，声音较轻。"
+            }
+          ],
+          "claim": "减弱声源或远离强声有助保护听力。",
+          "foil": "听着难受时应把耳朵更靠近声源。"
+        }
+      ]
+    },
+    {
+      "title": "制作简易乐器",
+      "page": 88,
+      "review": 102,
+      "lessons": [
+        {
+          "title": "认识乐器",
+          "page": 89,
+          "question": "弦乐器和铃靠什么部件发声？",
+          "trials": [
+            {
+              "action": "拨动琴弦",
+              "model": "strings.one",
+              "observation": "绷紧的弦振动发声。"
+            },
+            {
+              "action": "敲动小铃",
+              "model": "bell",
+              "observation": "铃体受敲后振动发声。"
+            }
+          ],
+          "claim": "不同乐器有不同的振动部件。",
+          "foil": "只有乐器中的空气能振动发声。"
+        },
+        {
+          "title": "设计简易乐器",
+          "page": 93,
+          "question": "让一把弦乐器发出不同音高，应调哪一项？",
+          "trials": [
+            {
+              "action": "比较长振动段",
+              "model": "ruler.long",
+              "observation": "相同材料与固定方式下，长段振动较慢。"
+            },
+            {
+              "action": "比较短振动段",
+              "model": "ruler.short",
+              "observation": "短段振动较快，音调较高。"
+            }
+          ],
+          "claim": "可以利用振动段长短设计不同音高。",
+          "foil": "只要给乐器换颜色，音高就一定改变。"
+        },
+        {
+          "title": "制作与展示",
+          "page": 97,
+          "question": "怎样把自制拨弦乐器的声音调响一点？",
+          "trials": [
+            {
+              "action": "轻拨测试",
+              "model": "pluck.gentle",
+              "observation": "记录初次试奏的响度。"
+            },
+            {
+              "action": "同弦重拨",
+              "model": "pluck.strong",
+              "observation": "同一装置在较大振幅下发出较响的声音。"
+            }
+          ],
+          "claim": "展示时说明操作条件及听到的差别。",
+          "foil": "只比较两张外观照片就能判断响度。"
+        }
+      ]
+    }
+  ]
+}

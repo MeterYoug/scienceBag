@@ -1,0 +1,16 @@
+{
+  "bubble-links": {"observe": ["bubble.small", "bubble.large"], "experiment": ["bubble.small", "bubble.large"]},
+  "paper-rotor": {"observe": ["rotor.narrow", "rotor.wide"], "experiment": ["rotor.narrow", "rotor.wide"]},
+  "paper-bridge": {"observe": ["bridge.flat", "bridge.fold"], "experiment": ["bridge.flat", "bridge.fold"]},
+  "foil-boat": {"observe": ["boat.narrow", "boat.wide"], "experiment": ["boat.narrow", "boat.wide"]},
+  "spot-spring": {"observe": ["branch.bud", "branch.flower"], "experiment": ["branch.bud", "bee+flower", "thermometer"]},
+  "season-wheel": {"observe": ["tree.summer", "tree.autumn"], "experiment": ["tree.spring", "tree.summer", "tree.autumn", "tree.winter"]},
+  "seasonal-life": {"observe": ["swallow", "tree.autumn"], "experiment": ["swallow", "branch.bud", "tree.autumn"]},
+  "bean-sprouts": {"observe": ["beans.dry", "beans.sprout"], "experiment": ["beans.dry", "beans.sprout"]},
+  "yellow-seedlings": {"observe": ["seedling.green", "seedling.pale"], "experiment": ["seedling.green", "seedling.pale"]},
+  "wilted-seedlings": {"observe": ["seedling.wilt", "seedling.green"], "experiment": ["seedling.green", "seedling.wilt"]},
+  "mountain-life": {"observe": ["terrain.terrace", "terrain.stream"], "experiment": ["terrain.terrace", "terrain.stream", "tree+bird"]},
+  "habitat-match": {"observe": ["pond+fish", "tree+bird"], "experiment": ["fish", "reeds", "bird"]},
+  "bird-home": {"observe": ["birdhouse+tree", "birdhouse"], "experiment": ["bird", "birdhouse+book", "birdhouse"]},
+  "comet-evidence": {"observe": ["comet+terrain.flood", "comet+terrain.stream"], "experiment": ["comet+terrain.flood", "comet", "terrain.flood"]}
+}

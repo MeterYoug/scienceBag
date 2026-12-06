@@ -1,0 +1,40 @@
+{
+  "units": [
+    {
+      "title": "走近科学",
+      "lessons": [
+        { "id": "g1a-01", "number": 1, "title": "“钓鱼”游戏", "page": 2, "file": "g1a-01.html" },
+        { "id": "g1a-02", "number": 2, "title": "不倒翁", "page": 5, "file": "g1a-02.html" },
+        { "id": "g1a-03", "number": 3, "title": "怎样学科学", "page": 9, "file": "g1a-03.html" },
+        { "id": "g1a-review-1", "title": "单元回顾", "page": 13, "file": "g1a-review-1.html" }
+      ]
+    },
+    {
+      "title": "我们的感觉器官",
+      "lessons": [
+        { "id": "g1a-04", "number": 4, "title": "我们怎样知道", "page": 17, "file": "g1a-04.html" },
+        { "id": "g1a-05", "number": 5, "title": "观察水果", "page": 22, "file": "g1a-05.html" },
+        { "id": "g1a-06", "number": 6, "title": "保护感觉器官", "page": 26, "file": "g1a-06.html" },
+        { "id": "g1a-review-2", "title": "单元回顾", "page": 31, "file": "g1a-review-2.html" }
+      ]
+    },
+    {
+      "title": "家养动物",
+      "lessons": [
+        { "id": "g1a-07", "number": 7, "title": "金鱼", "page": 35, "file": "g1a-07.html" },
+        { "id": "g1a-08", "number": 8, "title": "猫和兔", "page": 39, "file": "g1a-08.html" },
+        { "id": "g1a-09", "number": 9, "title": "更多的家养动物", "page": 44, "file": "g1a-09.html" },
+        { "id": "g1a-review-3", "title": "单元回顾", "page": 47, "file": "g1a-review-3.html" }
+      ]
+    },
+    {
+      "title": "使用工具",
+      "lessons": [
+        { "id": "g1a-10", "number": 10, "title": "常见的工具", "page": 51, "file": "g1a-10.html" },
+        { "id": "g1a-11", "number": 11, "title": "拆装玩具", "page": 54, "file": "g1a-11.html" },
+        { "id": "g1a-12", "number": 12, "title": "制作杯垫", "page": 58, "file": "g1a-12.html" },
+        { "id": "g1a-review-4", "title": "单元回顾", "page": 62, "file": "g1a-review-4.html" }
+      ]
+    }
+  ]
+}

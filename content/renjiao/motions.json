@@ -1,0 +1,15 @@
+{
+  "goldfish": 1.5,
+  "goldfish.tail": 1.15,
+  "pluck.gentle": 0.33,
+  "pluck.strong": 0.33,
+  "motor.on": 1.57,
+  "crank.on": 1.57,
+  "cart.fast": 4.33,
+  "cart.slow": 4.33,
+  "cart.pull": 4.33,
+  "cart.push": 4.33,
+  "ruler.flex": 0.785,
+  "ruler.long": 0.785,
+  "ruler.short": 0.785
+}

@@ -1,0 +1,68 @@
+<header class="book-bar">
+  <div class="bar-left">
+    {{backControl}}
+    <div class="vol-badge"><i class="vol-swatch" aria-hidden="true"></i><strong id="volume-name"></strong><small id="publisher-name">科学</small></div>
+  </div>
+  <div class="flower-bar">
+    <b><span aria-hidden="true">🌸</span> <span id="flower-total"></span></b>
+    <progress id="catalog-progress" aria-label="本册完成进度" value="0" max="14"></progress>
+    <span id="total"></span>
+  </div>
+  <div class="bar-right">
+    <button class="tool-btn" type="button" id="search-toggle" aria-haspopup="dialog" aria-controls="course-search" aria-expanded="false" aria-label="搜课">🔍<span class="hide-sm">搜课</span></button>
+    <span id="reader-settings">
+      <label class="py-pill pinyin-switch"><input type="checkbox" role="switch" id="pinyin-toggle" checked autocomplete="off" aria-label="拼音"><span>拼<span class="hide-sm">音</span></span></label>
+    </span>
+  </div>
+</header>
+<div class="book-stage">
+  <div class="hardcover">
+    <div class="spread" id="spread">
+      <section class="left-page" id="index-leaf" aria-labelledby="contents-title">
+        <header class="toc-head"><h1 id="contents-title" data-sound="kè chéng mù lù">课程目录</h1><span id="unit-count"></span></header>
+        <nav class="toc-scroll" id="unit-index" aria-label="按单元选课"></nav>
+        <footer class="toc-foot"><span id="edition-note"></span>{{catalogLink}}</footer>
+      </section>
+      <section class="right-page" id="reading-leaf" aria-labelledby="lesson-title">
+        <div class="page-content">
+          <div class="page-top">
+            <div class="kicker-row"><span class="unit-pill" id="unit-label"></span><span class="page-pill"><span class="page-prefix">教材第 </span><span id="textbook-page"></span><span class="page-suffix"> 页</span></span><span class="lab3d-pill" id="lab-badge" hidden>✦ 3D 互动活页</span><span class="done-pill" id="done-badge" hidden>🌸 已完成</span></div>
+            <h2 class="lesson-h2" id="lesson-title" tabindex="-1"></h2>
+            <p class="lesson-question" id="lesson-question"></p>
+          </div>
+          <div class="page-body">
+            <figure class="plate-card">
+              <a class="plate-link" id="plate-link"><img id="plate-image" alt="" draggable="false"></a>
+              <div class="rabbit-map" id="rabbit-map" hidden>
+                <svg class="leaders" aria-hidden="true" viewBox="0 0 100 100" preserveAspectRatio="none">
+                  <path d="M15 13H29L37 20M86 45L91 76M34 86L64 73"></path>
+                  <circle cx="37" cy="20" r="1.5"></circle><circle cx="91" cy="76" r="1.5"></circle><circle cx="64" cy="73" r="1.5"></circle>
+                </svg>
+                <div id="rabbit-pins"></div>
+              </div>
+              <figcaption class="plate-hint" id="plate-hint"></figcaption>
+            </figure>
+            <aside class="word-sticky" aria-labelledby="words-title">
+              <h3 id="words-title">🔎 本课科学词</h3>
+              <div class="word-chips" id="word-chips"></div>
+              <p class="word-def" id="word-note" role="status"></p>
+            </aside>
+          </div>
+        </div>
+        <footer class="page-foot"><span class="foot-meta" id="next-hint"></span><a class="launch-btn" id="launch"><span aria-hidden="true">▶</span><span id="launch-label"></span><span aria-hidden="true">↗</span></a></footer>
+      </section>
+    </div>
+  </div>
+  <nav class="pager" aria-label="翻页控制">
+    <button class="page-step" type="button" id="previous" aria-label="上一页">← <span data-sound="shàng yí yè">上一页</span></button>
+    <button class="toc-drawer-btn" type="button" id="index-toggle" aria-controls="index-leaf" aria-expanded="false">☰ 目录</button>
+    <div class="page-pos"><output id="position" aria-label="当前课页"></output><span class="dot-strip" id="dot-strip" aria-hidden="true"></span></div>
+    <button class="page-step" type="button" id="next" aria-label="下一页"><span data-sound="xià yí yè">下一页</span> →</button>
+  </nav>
+</div>
+<dialog id="course-search" class="search-box" aria-label="搜课">
+  <div class="search-head"><label for="search">🔍 搜课</label><button type="button" id="search-close" aria-label="关闭搜课">关闭</button></div>
+  <input id="search" type="search" placeholder="输入课名、单元或教材页码" autocomplete="off">
+  <p id="search-status" role="status"></p>
+  <ul class="search-list" id="search-results"></ul>
+</dialog>

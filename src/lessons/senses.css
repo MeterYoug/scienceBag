@@ -1,0 +1,51 @@
+.specimens { display: flex; align-items: stretch; justify-content: center; flex-wrap: nowrap; gap: clamp(8px, 1.5vw, 20px); }
+.specimen { margin: 0; width: min(100%, 204px); min-width: 0; overflow: hidden; border: 1px solid #b3c8d3; border-radius: 12px; background: #fff; color: var(--navy); padding: 0; }
+button.specimen { transition: border-color .15s ease; }
+button.specimen:hover, .sense-option:hover { border-color: #4876ae; }
+button.specimen[aria-pressed="true"] { border-color: var(--cobalt); box-shadow: 0 0 0 2px var(--cobalt); }
+button.specimen[aria-pressed="true"] .specimen-label::after { content: " ✓"; }
+.specimen-photo { display: block; width: 100%; aspect-ratio: 1; object-fit: contain; background: #cadae5; }
+.specimen-label { display: flex; flex-wrap: wrap; gap: 4px; justify-content: center; align-items: center; min-height: 46px; padding: 6px; text-align: center; font-weight: 750; line-height: 1.4; }
+.sense-options { display: flex; flex-wrap: wrap; justify-content: center; gap: 9px; margin-top: 14px; }
+.sense-option { min-width: 82px; gap: 5px; }
+.sense-option rt, .specimen-label rt { font-size: .8125rem; }
+.field-count, .field-note { margin: 14px auto 0; text-align: center; color: var(--navy); }
+.field-count { font-size: var(--small); }
+.clue-card { margin: 0 auto 16px; max-width: 550px; padding: 16px 20px; border-radius: 4px 13px 13px 4px; border-left: 4px solid #e1ae47; background: #fff8e3; }
+.clue-card small { color: #715524; font-size: var(--small); }
+.clue-card p { margin-top: 3px; font-size: 1.13rem; font-weight: 750; }
+.listening-station { display: grid; place-items: center; min-height: 150px; padding: 14px; }
+.listen-disc { display: grid; justify-items: center; align-content: center; gap: 5px; width: 114px; height: 114px; border: 2px solid #c39329; border-radius: 50%; background: #ffdf79; color: #48310c; font-weight: 800; box-shadow: 0 0 0 9px #e5f1f6, 0 0 0 11px #afcddc; }
+.ant-book .listen-disc .icon { width: 34px; height: 34px; }
+.sponge-demo .specimen-photo { transform-origin: center bottom; }
+.sponge-demo.squeezed .specimen-photo { animation: squash-sponge .8s ease-in-out; }
+@keyframes squash-sponge { 45% { transform: scale(1.04,.73); } }
+.sense-findings { max-width: 420px; margin: auto; padding: 0 16px; border: 1px solid #c3d1dd; border-radius: 12px; background: white; list-style: none; }
+.sense-findings li { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 8px 0; }
+.sense-findings li + li { border-top: 1px dashed #c9d7e4; }
+.sense-findings li > span { font-weight: 750; }
+.sharing-card { display: grid; align-items: start; grid-template-columns: minmax(75px, 34%) 1fr; gap: 6px 18px; max-width: 570px; margin: auto; overflow: hidden; border-radius: 12px; border: 1px solid #b7cad8; background: #fffdf6; }
+.sharing-card .specimen-photo { grid-row: span 2; height: 100%; }
+.sharing-card h3 { margin: 0; padding: 14px 14px 0 0; font-size: 1.15rem; align-self: end; }
+.sharing-card ul { margin: 0; padding: 0 14px 14px 1.2em; }
+.sharing-card li + li { margin-top: 5px; }
+.cut-defs { position: absolute; pointer-events: none; }
+.fruit-plate { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; width: min(100%, 340px); margin: 6px auto 0; padding: 18px min(7%, 30px); border: 5px solid #f8f8f6; outline: 1px solid #b4c3ca; border-radius: 48%; background: #fff; box-shadow: inset 0 0 0 2px #e0e4e3, 0 3px 0 #bdccd3; }
+.fruit-place { display: grid; place-items: center; min-width: 0; aspect-ratio: 1.15; }
+.fruit-place:empty::after { content: ""; width: 62%; height: 67%; border: 1px dashed #bac6d1; border-radius: 50%; }
+.fruit-slice { display: block; width: 100%; height: 100%; }
+.tool-btn .fruit-slice { width: 30px; height: 30px; }
+@media (max-width: 520px) {
+  .specimens { gap: 6px; }
+  .specimen-label { padding: 5px 3px; }
+  .sense-options { gap: 7px; margin-top: 10px; }
+  .sense-option { min-width: 70px; }
+  .sharing-card { padding: 12px; gap: 8px 12px; grid-template-columns: 56px 1fr; }
+  .sharing-card .specimen-photo { grid-row: auto; border-radius: 8px; }
+  .sharing-card h3 { padding: 0; align-self: center; }
+  .sharing-card ul { grid-column: 1 / -1; padding: 0 2px 0 1.35em; }
+  .clue-card { padding: 10px 12px; }
+  .ant-heading .steps { gap: 4px; }
+  .ant-heading .steps li { gap: 3px; }
+}
+@media (prefers-reduced-motion: reduce) { .sponge-demo.squeezed .specimen-photo { animation: none; } }

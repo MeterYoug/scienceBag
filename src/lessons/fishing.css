@@ -1,0 +1,202 @@
+body:has(.fishing-lesson:not([hidden])) #resume-nav { display: none; }
+body:has(.fishing-lesson:not([hidden])) .top-nav a::before { content: "←"; margin-right: 7px; }
+body:has(.fishing-lesson:not([hidden])) .masthead { background: #fff; }
+.fishing-lesson {
+  --fish-ink: #193755;
+  --fish-blue: #215cc7;
+  --fish-muted: #46627b;
+  --fish-rule: #c6d9e8;
+  --fish-type: clamp(1.28rem, 1.85vw, 1.65rem);
+  --fish-body: 1.0625rem;
+  --fish-small: .875rem;
+  color: var(--fish-ink);
+  padding-block: 30px 32px;
+}
+.fishing-lesson button, .fishing-lesson label, .fishing-lesson a { touch-action: manipulation; }
+.fishing-lesson .lesson-heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 26px; margin-bottom: 24px; }
+.fishing-lesson .lesson-meta { margin: 0 0 10px; color: var(--fish-muted); font-size: var(--fish-small); font-weight: 650; }
+.fishing-lesson h1 { font-size: clamp(2.1rem, 4.2vw, 3.6rem); letter-spacing: -.055em; }
+.fishing-lesson h2 { font-size: var(--fish-type); line-height: 1.35; letter-spacing: -.035em; }
+.fishing-lesson rt { color: var(--fish-muted); font-size: .8125rem; font-weight: 600; }
+.fishing-lesson h1 rt { font-size: clamp(.82rem, 1.2vw, 1rem); }
+.fishing-lesson :is(#lesson-title, #prompt-heading):focus { outline: none; }
+.fishing-lesson .steps { width: min(52%, 550px); margin: 0; gap: 5px; }
+.fishing-lesson .steps li { justify-content: center; gap: 7px; padding: 0 2px 9px; min-height: 39px; border-bottom-width: 3px; white-space: nowrap; color: var(--fish-muted); }
+.fishing-lesson .steps li.current { color: var(--fish-blue); }
+.fishing-lesson .steps span { width: 23px; height: 23px; color: #37577c; background: #e4edf6; }
+.fishing-lesson .steps .current span { color: #fff; background: var(--fish-blue); }
+.fishing-lesson .steps .done span { color: #65480f; background: #ffdf74; }
+.experiment-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(240px, 29%); gap: clamp(18px, 2.4vw, 34px); align-items: start; }
+.experiment { min-width: 0; border: 1px solid var(--fish-rule); border-radius: 24px; background: #fff; box-shadow: 0 5px 0 #dfeaf3; scroll-margin-top: 10px; }
+.prompt-bar { display: flex; align-items: center; gap: 17px; padding: 18px 21px; }
+.listen-button {
+  flex: none; display: grid; place-items: center; align-content: center; gap: 2px; width: 70px; min-height: 69px;
+  border: 1px solid #dfa428; border-radius: 19px; color: #493408; background: #ffdc63;
+  box-shadow: 0 3px 0 #dca431; font-size: var(--fish-small); font-weight: 800; line-height: 1.25;
+}
+.listen-button svg { width: 27px; height: 27px; }
+.listen-button:hover:not(:disabled) { background: #ffe381; }
+.listen-button:active:not(:disabled) { transform: translateY(2px); box-shadow: 0 1px 0 #dca431; }
+.listen-button[data-speaking] { background: #ffdf78; }
+.listen-button[data-speaking] svg { animation: speaking 1.3s ease-in-out infinite; }
+@keyframes speaking { 50% { transform: scale(1.11); } }
+.instruction { min-width: 0; }
+.instruction p, .word-shelf p, .action-rail p { font-size: var(--fish-body); line-height: 1.55; }
+.instruction p { margin-top: 3px; color: var(--fish-muted); }
+.instruction #audio-message { margin-top: 3px; color: #704b0d; font-size: var(--fish-small); }
+.fishing-lesson .pond {
+  margin-inline: 12px; border: 1px solid #9fcfdb; border-radius: 17px;
+  min-height: 0; height: clamp(275px, 27vw, 356px);
+}
+.fishing-lesson .pond-art { object-position: center 56%; }
+.fishing-lesson .rod { top: 3%; width: 140px; height: 79px; padding: 0; }
+.fishing-lesson .rod[data-draggable="true"] { cursor: grab; touch-action: none; }
+.fishing-lesson .rod.dragging { cursor: grabbing; }
+.fishing-lesson .rod[data-draggable="false"] { pointer-events: none; }
+.fishing-lesson .fish-zone { inset: 26% 9% 7%; align-items: center; gap: 12%; }
+.fishing-lesson .fish {
+  width: min(44%, 235px); min-height: 110px; align-content: center; gap: 8px; padding: 7px;
+  border: 3px solid transparent; border-radius: 22px; outline-offset: 0;
+}
+.fishing-lesson .fish img { display: block; width: 94%; height: clamp(78px, 8vw, 111px); object-fit: contain; filter: drop-shadow(0 7px 4px #2159702e); }
+.fishing-lesson .fish.selected { border: 3px solid #245dc7; background: #ffffff75; }
+.fishing-lesson .fish-label {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 33px; padding: 2px 15px;
+  border-radius: 22px; background: #fffef4; color: #1b3854; font-size: var(--fish-body); font-weight: 800;
+  line-height: 1.4; box-shadow: 0 2px 1px #2360742b;
+}
+.fishing-lesson .selected .fish-label { background: var(--fish-blue); color: white; }
+@media (hover: hover) {
+  .fishing-lesson .fish:hover:not(.selected) { border-color: #407c9f; background: #ffffff5c; }
+}
+@media (hover: none) {
+  .fishing-lesson .fish:hover:not(.selected) { border-color: transparent; background: transparent; }
+}
+.action-rail { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 21px 17px; }
+.action-rail p { color: var(--fish-muted); }
+.next-button { min-height: 52px; gap: 13px; border-radius: 14px; padding-inline: 20px 13px; white-space: nowrap; font-size: var(--fish-body); background: var(--fish-blue); }
+.next-arrow { display: grid; place-items: center; border-radius: 50%; width: 27px; height: 27px; background: #ffffff26; line-height: 1; }
+.next-button:not(:disabled) .next-arrow { background: #fff; color: var(--fish-blue); font-size: 1.25rem; }
+.next-button:disabled { background: #e5edf5; color: #536b82; opacity: 1; }
+.next-button:disabled .next-arrow { background: #f3f7fb; }
+.word-shelf {
+  position: relative; padding: 24px clamp(16px, 2vw, 28px) 18px;
+  border-radius: 4px 16px 16px 4px; border: 1px solid #e9d596; border-left: 5px solid #efc455;
+  color: #453b22; background: #fff6d9; box-shadow: 0 4px 0 #eee5c8;
+}
+.word-shelf > p { color: #665534; margin-top: 5px; }
+.word-list { margin-top: 17px; }
+.word-item {
+  display: grid; grid-template-columns: clamp(65px, 6.2vw, 84px) 1fr 22px; align-items: center;
+  gap: 12px; width: 100%; min-height: 85px; border: 0; border-top: 1px dashed #d2ba78;
+  padding: 8px 4px; text-align: left; color: #453b22; background: transparent;
+}
+.word-item:hover, .word-item[aria-pressed="true"] { background: #ffe8a7; }
+.word-picture { display: grid; height: 62px; place-items: center; }
+.word-picture > .tool-image { width: 64px; }
+.word-picture > .object-fish { width: 100%; height: 55px; object-fit: contain; }
+.word-name { font-size: var(--fish-body); font-weight: 800; }
+.word-item rt { color: #705e3b; }
+.word-speaker { width: 21px; height: 21px; color: #7a6230; }
+.word-shelf #word-meaning { padding-top: 12px; margin-top: 5px; border-top: 1px dashed #d2ba78; color: #463719; }
+.tool-image { display: inline-block; flex: none; width: 100%; aspect-ratio: 1; background: url("assets/grade-1-first-term/fishing/tools.webp") no-repeat; background-size: 200% 200%; }
+.tool-rod { background-position: left top; }
+.tool-magnet { background-position: right top; }
+.tool-clip { background-position: left bottom; }
+.tool-paper { background-position: right bottom; }
+.fishing-lesson .inspect-tools, .answer-pair { display: flex; align-items: center; justify-content: center; gap: clamp(13px, 3.7vw, 52px); }
+.fishing-lesson .inspect-tools { inset: 10% 6%; }
+.object-choice {
+  display: grid; position: relative; place-items: center; align-content: center; gap: 6px;
+  width: min(43%, 185px); min-width: 0; min-height: 122px; padding: 9px 8px;
+  border: 2px solid #6597aa; border-radius: 16px; color: var(--fish-ink); background: #fffdf0;
+  box-shadow: 0 4px 0 #498b9e52; font-size: var(--fish-body); font-weight: 800; cursor: pointer;
+}
+.object-choice:hover { background: #fff6d5; }
+.choice-art { display: grid; place-items: center; width: clamp(76px, 8vw, 112px); height: clamp(72px, 7vw, 98px); }
+.choice-art > .tool-image { width: min(100%, 95px); }
+.choice-art > img { width: 100%; height: 85%; object-fit: contain; }
+.pond-quiz { position: absolute; inset: 5% 4%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; margin: 0; padding: 0; min-width: 0; border: 0; }
+.observation { display: flex; align-items: center; gap: 5px; border-radius: 10px; padding: 3px 10px; color: #234557; background: #f4ffffed; font-size: var(--fish-small); font-weight: 650; }
+.observation .tool-image { width: 26px; }
+.answer-pair { width: 100%; }
+.quiz-choice:has(input:checked) { border-color: var(--fish-blue); background: #e7efff; }
+.quiz-choice:has(input:focus-visible) { outline: 3px solid var(--fish-blue); outline-offset: 4px; }
+.quiz-choice input { position: absolute; top: 9px; right: 9px; margin: 0; width: 17px; height: 17px; accent-color: var(--fish-blue); }
+.fishing-lesson .cup-target { display: grid; justify-items: center; align-content: end; gap: 13px; top: 28%; bottom: 6%; min-width: 145px; border: 0; background: transparent; }
+.fishing-lesson .cup { --cup-height: clamp(85px, 9vw, 118px); --clip-size: 43px; width: 115px; height: var(--cup-height); border: 4px solid #699bb0; border-top: 5px solid #6496ab; border-radius: 4px 4px 22px 22px; background: #f7fdffbf; box-shadow: inset 7px 0 0 #ffffffe3, 0 5px 0 #699bad30; }
+.fishing-lesson .cup::before { inset: 30% 1px 1px; border-radius: 0 0 16px 16px; border-color: #67b7ce; background: #91d9ecbb; }
+.cup-rig { position: absolute; z-index: 1; left: 50%; top: -54px; width: 2px; }
+.cup-rig::before { content: ""; position: absolute; top: -4px; right: -2px; width: 82px; height: 9px; border: 1px solid #ab783b; border-radius: 5px; background: linear-gradient(#f5c582, #dfa15a); transform: rotate(-14deg); transform-origin: right center; }
+.cup-line { position: absolute; top: 0; left: 0; height: 13px; width: 2px; background: #4a5660; }
+.cup-line::after { content: ""; position: absolute; bottom: -5px; left: -6px; width: 14px; height: 8px; border-radius: 2px; background: #394d5c; }
+.cup-metal { position: absolute; display: block; width: var(--clip-size); left: calc(50% - var(--clip-size) * .73); bottom: 3%; line-height: 0; }
+.retrieved .cup-line { animation: dip-magnet 1.15s var(--ease) both; }
+.retrieved .cup-metal { animation: lift-clip 1.15s var(--ease) both; }
+@keyframes dip-magnet { 0%, 100% { height: 13px; } 40% { height: calc(43px + var(--cup-height) - var(--clip-size)); } }
+@keyframes lift-clip { 0%, 40% { bottom: 3%; } 100% { bottom: calc(100% + 40px - var(--clip-size)); } }
+.discovery { position: absolute; inset: 8% 7%; display: grid; place-content: center; justify-items: center; gap: 12px; }
+.discovery-pair { display: flex; align-items: center; justify-content: center; width: clamp(180px, 24vw, 290px); padding: 9px; border-radius: 50%; background: #fff9e9e8; }
+.discovery-pair .tool-image { width: 48%; }
+.discovery-pair .tool-clip { margin-left: -12%; }
+.discovery strong { padding: 5px 18px; border-radius: 20px; background: #ffdf73; color: #49370c; font-size: var(--fish-type); }
+.lesson-settings { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 16px 0 0; }
+.lesson-settings button { display: inline-flex; align-items: center; gap: 6px; min-height: 46px; min-width: 50px; padding: 4px 12px; border: 1px solid transparent; border-radius: 9px; background: transparent; color: var(--fish-muted); font-size: var(--fish-small); font-weight: 700; }
+.lesson-settings svg { flex: none; width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.lesson-settings button:hover, .lesson-settings [aria-pressed="true"], .lesson-settings [aria-expanded="true"] { background: #e5effb; border-color: var(--fish-rule); color: #214e85; }
+.fishing-lesson .transcript { max-width: 65ch; padding: 4px 12px; font-size: var(--fish-body); }
+
+@media (max-width: 780px) {
+  .fishing-lesson { padding-top: 21px; }
+  .fishing-lesson .lesson-heading { align-items: flex-start; flex-direction: column; gap: 14px; margin-bottom: 13px; }
+  .fishing-lesson .steps { width: 100%; }
+  .experiment-layout { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .word-list { display: flex; gap: 18px; margin-top: 10px; }
+  .word-item { flex: 1 1 0; min-width: 0; }
+  .fishing-lesson .pond { height: clamp(230px, 45vw, 310px); }
+}
+@media (max-width: 520px) {
+  .fishing-lesson { --fish-type: 1.24rem; --fish-body: 1rem; padding-block: 14px 22px; }
+  .fishing-lesson .lesson-meta { margin: 0 0 5px; }
+  .fishing-lesson h1 { font-size: 2.12rem; }
+  .fishing-lesson .steps li { min-height: 33px; gap: 4px; padding-bottom: 5px; }
+  .fishing-lesson .steps span { width: 19px; height: 19px; }
+  .experiment { border-radius: 17px; }
+  .prompt-bar { gap: 11px; padding: 12px; }
+  .listen-button { min-height: 57px; width: 56px; border-radius: 15px; }
+  .listen-button svg { width: 23px; height: 23px; }
+  .fishing-lesson .pond { height: clamp(210px, 53vw, 260px); margin-inline: 6px; border-radius: 12px; }
+  .fishing-lesson .fish-zone { inset: 27% 5% 4%; gap: 6%; }
+  .fishing-lesson .fish { width: 46%; min-height: 88px; gap: 5px; padding: 4px; }
+  .fishing-lesson .fish img { height: 64px; }
+  .fishing-lesson .fish-label { min-height: 28px; padding: 1px 10px; }
+  .fishing-lesson .rod { top: 0; width: 103px; height: 62px; scale: 1; }
+  .action-rail { gap: 8px; padding: 10px; }
+  .next-button { min-height: 49px; padding-inline: 12px 9px; gap: 8px; }
+  .word-shelf { padding: 14px 12px 10px; }
+  .word-list { gap: 9px; }
+  .word-item { grid-template-columns: 43px minmax(0, 1fr) 14px; gap: 3px; min-height: 65px; padding-inline: 0; }
+  .word-speaker { width: 14px; height: 14px; }
+  .word-picture { height: 46px; }
+  .word-picture > .tool-image { width: 44px; }
+  .word-picture > .object-fish { height: 34px; }
+  .pond-quiz { gap: 6px; }
+  .observation { gap: 3px; padding-inline: 4px; }
+  .observation .tool-image { width: 19px; }
+  .choice-art { width: 72px; height: 62px; }
+  .choice-art > .tool-image { width: 64px; }
+  .object-choice { min-height: 105px; gap: 3px; }
+  .fishing-lesson .cup-target { top: 25%; bottom: 3%; gap: 6px; padding-block: 3px; }
+  .fishing-lesson .cup { --cup-height: 78px; --clip-size: 35px; width: 84px; }
+  .lesson-settings { margin-top: 10px; }
+}
+@media (max-width: 360px) {
+  .word-list { display: block; }
+  .word-item { width: 100%; grid-template-columns: 60px 1fr 20px; }
+  .observation .tool-image { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .fishing-lesson .listen-button svg, .fishing-lesson .fish img { animation: none; }
+  .retrieved .cup-line { animation: none; height: 13px; }
+  .retrieved .cup-metal { animation: none; bottom: calc(100% + 40px - var(--clip-size)); }
+}

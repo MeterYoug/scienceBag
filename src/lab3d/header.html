@@ -1,0 +1,16 @@
+    <header class="hud-top">
+      <nav aria-label="返回"><a class="back-link" href="{{catalogHref}}"><span aria-hidden="true">←</span> 目录</a></nav>
+      <div class="course-name"><h1>{{heading}}</h1><p>{{meta}}</p></div>
+      <div class="tools" role="group" aria-label="实验工具">
+        <button id="demo" type="button" aria-label="演示" aria-pressed="false" title="演示"><b id="demo-icon" aria-hidden="true">▶</b><span class="tool-name">演示</span></button>
+        <details class="tool-menu">
+          <summary>工具</summary>
+          <div class="tool-list">
+            <button id="mute-voice" type="button" aria-label="静音" aria-pressed="false"><svg class="icon sound-on" aria-hidden="true"><use href="#speaker"/></svg><svg class="icon sound-off" aria-hidden="true"><use href="#quiet"/></svg>静音</button>
+            <button id="voice" type="button" aria-expanded="false" aria-controls="transcript"><svg class="icon" aria-hidden="true"><use href="#text-icon"/></svg>读文稿</button>
+            <label class="pinyin"><input type="checkbox" id="pinyin-toggle" checked>拼音</label>
+            <button id="reset" type="button"><span aria-hidden="true">↺</span>重来</button>
+          </div>
+        </details>
+      </div>
+    </header>

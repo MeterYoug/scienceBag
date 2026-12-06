@@ -1,0 +1,8 @@
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; }
+button, input, a { font: inherit; -webkit-tap-highlight-color: transparent; }
+button, label, summary { cursor: pointer; }
+button, a { color: inherit; }
+button:disabled { cursor: default; }
+button, a, summary { touch-action: manipulation; }
+[hidden] { display: none !important; }

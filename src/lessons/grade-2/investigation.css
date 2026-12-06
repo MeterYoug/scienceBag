@@ -1,0 +1,58 @@
+/* Tables and experiment boards share the paper and cobalt of the lesson frame. */
+.investigation-photo { max-width: 330px; margin: 0 auto 12px; border-radius: 11px; overflow: hidden; background: #e1ebeb; }
+.investigation-photo img { display: block; width: 100%; aspect-ratio: 1.25; object-fit: contain; }
+.investigation-note { margin: 8px 0 0; color: #254256; line-height: 1.6; }
+.investigation-count { margin: 8px 0 0; color: #395c73; font-size: .875rem; }
+.trial-readings,.sorting-bins,.ordered-record { padding: 0; display: grid; gap: 6px; margin: 10px 0; }
+.trial-readings,.sorting-bins { list-style: none; }
+.trial-readings li { display: grid; grid-template-columns: minmax(0,1fr) minmax(45px, .7fr) auto; align-items: center; gap: 10px; min-height: 44px; padding: 7px 11px; border: 1px solid #b6cbd4; border-radius: 8px; background: #fffdf5; }
+.trial-readings meter { width: 100%; height: 15px; }
+.trial-readings meter::-webkit-meter-optimum-value { background: #326e99; }
+.trial-readings strong,.awaiting { justify-self: end; grid-column: -2; white-space: nowrap; }
+.awaiting { font-size: .875rem; color: #4b687b; }
+.sorting-card { padding: 12px; border-left: 4px solid #d3a754; border-radius: 6px; background: #fff5d5; }
+.sorting-card .investigation-note { margin: 6px 0 0; }
+.sorting-bins { grid-template-columns: repeat(auto-fit,minmax(93px,1fr)); }
+.sorting-bins li { min-height: 61px; padding: 9px; border: 1px dashed #7898a7; border-radius: 8px; background: #f8fbf3; }
+.sorting-bins li > span { display: block; margin-top: 2px; line-height: 1.45; font-size: .86rem; }
+.ordered-record { counter-reset: records; }
+.ordered-record li { counter-increment: records; display: flex; gap: 9px; align-items: center; padding: 8px; border: 1px solid #c1d3d6; background: #fffdf5; border-radius: 6px; }
+.ordered-record li::before { content: counter(records); display: grid; place-items: center; width: 24px; height: 24px; flex: none; border-radius: 50%; color: #fff; background: #2b6591; font-size: .8rem; font-weight: 750; }
+#field :is(.tool-btn,.sorting-card,.trial-readings,.sorting-bins,.ordered-record) rt { font-size: 13px; }
+html:not([data-pinyin="off"]) #field :is(.tool-btn,.sorting-card,.trial-readings,.sorting-bins,.ordered-record) ruby + ruby { margin-inline-start: 3px; }
+#field .sense-options .tool-btn { max-width: 100%; flex-wrap: wrap; }
+.cart-track,.bubble-test,.rotor-test { position: relative; margin-top: 8px; overflow: hidden; border: 1px solid #a9c6d0; border-radius: 8px; }
+.cart-track { min-height: 80px; border-bottom: 2px solid #64859a; background: repeating-linear-gradient(90deg,#edf5f6 0 11.8%,#c8d9df 12% 12.5%); }
+.cart-track span { position: absolute; bottom: 13px; left: calc(50% + var(--travel)); translate: -50%; width: 48px; height: 24px; border-radius: 3px; background: #2468a5; animation: roll-cart .26s ease-out both; }
+.cart-track span::before,.cart-track span::after { position: absolute; content: ""; width: 12px; height: 12px; bottom: -6px; border: 2px solid #254059; border-radius: 50%; background: #f0b35a; }
+.cart-track span::before { left: 4px; } .cart-track span::after { right: 4px; }
+@keyframes roll-cart { from { left: 50%; } }
+.bubble-test { display: grid; place-items: center; height: 128px; background: linear-gradient(150deg,#d8f1ef,#a7d2db); }
+.bubble-test span { display: block; width: var(--diameter); aspect-ratio: 1; border: 2px solid #eef6fb; border-radius: 50%; background: radial-gradient(circle at 35% 25%,#fff 0 4%,transparent 12%),conic-gradient(from 36deg,#f5c4e7aa,#afead2cc,#eae4aecc,#a5c9f0cc,#f5c4e7aa); box-shadow: inset 0 0 9px #2e5c8470; animation: bubble-grow .35s ease-out both; }
+@keyframes bubble-grow { from { scale: .25; opacity: .4; } }
+.rotor-test { height: 132px; border-bottom: 3px solid #8eab98; background: repeating-linear-gradient(#f7fcfb 0 30px,#deebec 31px 32px); }
+.rotor-test span { display: block; position: absolute; bottom: 3px; left: calc(50% - 6px); width: 12px; height: 42px; border: 1px solid #856413; border-radius: 2px; background: #f0c642; animation: lower-rotor var(--fall) linear both; }
+.rotor-test span::before { content: ""; position: absolute; top: -3px; left: 50%; translate: -50%; width: var(--wing); height: 13px; background: linear-gradient(90deg,#e4b53b 49%,#ffdf68 51%); transform: skewY(-8deg); animation: rotate-wing .25s linear var(--revs); }
+@keyframes lower-rotor { from { translate: 0 -84px; } }
+@keyframes rotate-wing { to { transform: rotateY(360deg) skewY(-8deg); } }
+.load-demo { position: relative; height: 136px; display: grid; place-content: end center; overflow: hidden; border: 1px solid #a9c6d0; border-radius: 9px; background: linear-gradient(#e9f5f7,#cce5e8); }
+.load-model { --model-width: 130px; position: relative; display: flex; flex-direction: column; align-items: stretch; justify-content: end; margin-bottom: 37px; width: var(--model-width); transform: rotate(var(--tip,0deg)); transform-origin: center bottom; }
+.load-counters { display: flex; flex-wrap: wrap-reverse; justify-content: center; align-items: end; gap: 3px; padding: 0 6px 1px; z-index: 1; }
+.load-counters i { display: block; width: 16px; height: 9px; border: 1px solid #304958; border-radius: 3px; background: #7695aa; box-shadow: inset 0 2px #aec0ca; animation: drop-weight .18s ease-out both; }
+@keyframes drop-weight { from { translate: 0 -9px; } }
+.load-base { height: 7px; border-radius: 2px; background: #f5daa9; }
+.bridge-demo.alternate .load-base { background: repeating-linear-gradient(110deg,#dbc184 0 4px,#fbdfaf 5px 9px); }
+.bridge-demo::before,.bridge-demo::after { position: absolute; content: ""; bottom: 7px; left: calc(50% - 72px); height: 30px; width: 27px; border-radius: 3px; background: #ae7742; }
+.bridge-demo::after { left: auto; right: calc(50% - 72px); }
+.bridge-demo.tipped .load-model { --tip: -15deg; }
+.boat-demo { background: linear-gradient(#edf5f7 0 67%,#7bbdce 67% 100%); }
+.boat-demo .load-model { --model-width: 95px; margin-bottom: 27px; }
+.boat-demo.alternate .load-model { --model-width: 146px; }
+.boat-demo .load-base { height: 16px; border: 2px solid #344858; border-radius: 3px 3px 34px 34px; background: #c8d9de; }
+.boat-demo.tipped .load-model { --tip: 18deg; translate: 0 12px; }
+@media (max-width: 520px) {
+  .trial-readings li { gap: 6px; }
+  .investigation-photo img { aspect-ratio: 1.43; }
+  .ant-rail:has(#feedback:not(:empty)) { flex-direction: column; align-items: stretch; gap: 6px; }
+}
+@media (prefers-reduced-motion:reduce) { .cart-track span,.load-counters i,.bubble-test span,.rotor-test span,.rotor-test span::before { animation: none; } }

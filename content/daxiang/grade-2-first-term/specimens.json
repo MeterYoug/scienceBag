@@ -1,0 +1,16 @@
+{
+  "sort-pack": {"observe": ["shapes.set", "shapes.pair"], "experiment": ["shapes.redtri", "shapes.bluebox", "shapes.reddisc", "shapes.yellowtri"]},
+  "hidden-salt": {"observe": ["glass.salt", "glass.water"], "experiment": ["glass.salt", "glass.water"]},
+  "what-dissolves": {"observe": ["glass.water+spoon", "glass.stir"], "experiment": ["glass.water", "glass.sugar", "glass.sand"]},
+  "tea-leaves": {"observe": ["tea.dry", "glass.tea"], "experiment": ["glass.tea", "sieve.tea", "tea.wet"]},
+  "cat-habits": {"observe": ["cat.drink", "cat.groom"], "experiment": ["cat.drink", "cat.groom", "cat.sleep"]},
+  "zoo-visit": {"observe": ["giraffe+tree", "duck+pond"], "experiment": ["giraffe+leaf", "duck", "pond"]},
+  "animal-jobs": {"observe": ["duck.foot", "giraffe"], "experiment": ["duck", "giraffe", "bird.woodpecker"]},
+  "rain-watch": {"observe": ["weather.rain", "pond.ripple"], "experiment": ["rainGauge.low", "rainGauge.high"]},
+  "weather-plan": {"observe": ["umbrella", "sun"], "experiment": ["umbrella", "house", "sun"]},
+  "weather-life": {"observe": ["snail+pot", "snail+leaf.dew"], "experiment": ["pot+snail", "leaf.dew+snail"]},
+  "push-and-pull": {"observe": ["cart.push", "cart.pull"], "experiment": ["cart.push", "cart.fast", "cart.pull"]},
+  "shape-change": {"observe": ["sponge", "clay"], "experiment": ["sponge", "clay.flat"]},
+  "elastic-indicator": {"observe": ["spring.long", "spring.rest"], "experiment": ["spring.mid", "spring.long", "spring.rest"]},
+  "field-notebook": {"observe": ["leaf.smooth+book", "leaf.tooth+book"], "experiment": ["book", "leaf.tooth", "book.open"]}
+}

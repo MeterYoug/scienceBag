@@ -1,0 +1,402 @@
+{
+  "edition": "2022年版课程标准修订",
+  "source": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6782eaa6-91c5-4dd7-925e-a8be66aff00e.t/zh-CN/1787291627435/transcode/image/5.jpg",
+  "units": [
+    {
+      "title": "相互依存的生命世界",
+      "page": 1,
+      "review": 18,
+      "lessons": [
+        {
+          "title": "多种多样的生物",
+          "page": 2,
+          "question": "同一片池塘可以只有一种生物吗？",
+          "trials": [
+            {
+              "action": "观察水边植物",
+              "model": "reeds",
+              "observation": "芦苇生长在水边。"
+            },
+            {
+              "action": "寻找池塘动物",
+              "model": "frog",
+              "observation": "青蛙也在池塘周围生活。"
+            }
+          ],
+          "claim": "同一环境里可以生活着多种生物。",
+          "foil": "同一环境只能满足一种生物的需要。"
+        },
+        {
+          "title": "植物的光合作用",
+          "page": 6,
+          "question": "同一片叶受光与遮光处的记录有何不同？",
+          "trials": [
+            {
+              "action": "查看遮光区",
+              "model": "leaf.mask",
+              "observation": "实验前遮住叶片的一部分。"
+            },
+            {
+              "action": "对照显色区",
+              "model": "leaf.starch",
+              "observation": "规范处理后，受光部分出现淀粉显色。"
+            }
+          ],
+          "claim": "这组对照支持光参与叶片制造有机物。",
+          "foil": "叶片的绿色就是淀粉检验的蓝黑色。"
+        },
+        {
+          "title": "有趣的食物联系",
+          "page": 11,
+          "question": "怎样给草地上的生物连食物箭头？",
+          "trials": [
+            {
+              "action": "观察食草动物",
+              "model": "grass+rabbit",
+              "observation": "兔以植物为食，能量从草传给兔。"
+            },
+            {
+              "action": "观察捕食者",
+              "model": "rabbit+fox",
+              "observation": "狐能捕食兔，能量再沿链传递。"
+            }
+          ],
+          "claim": "箭头可以从被吃者指向取食者。",
+          "foil": "食物链中的能量总从捕食者流回植物。"
+        },
+        {
+          "title": "危险的“来客”",
+          "page": 14,
+          "question": "外来生物大量扩张可能怎样影响池塘？",
+          "trials": [
+            {
+              "action": "查看原池塘",
+              "model": "pond",
+              "observation": "不同水生生物共享光照和空间。"
+            },
+            {
+              "action": "查看密生水草",
+              "model": "pond.weeds",
+              "observation": "过密植被遮挡水面，挤占其他生物空间。"
+            }
+          ],
+          "claim": "部分外来物种扩张会影响本地生物。",
+          "foil": "任何外来生物都一定能改善本地环境。"
+        }
+      ]
+    },
+    {
+      "title": "能的转化",
+      "page": 21,
+      "review": 38,
+      "lessons": [
+        {
+          "title": "不同形式的能及其转化",
+          "page": 22,
+          "question": "手摇装置怎样把运动变成光？",
+          "trials": [
+            {
+              "action": "停止摇动",
+              "model": "crank.off",
+              "observation": "不摇动时小灯不亮。"
+            },
+            {
+              "action": "转动手柄",
+              "model": "crank.on",
+              "observation": "手柄转动时带动发电装置，小灯发光。"
+            }
+          ],
+          "claim": "装置中机械能可转为电能，再转为光等形式。",
+          "foil": "灯光的能量与手柄的运动没有关系。"
+        },
+        {
+          "title": "电磁铁",
+          "page": 26,
+          "question": "接通和断开线圈时，吸铁效果一样吗？",
+          "trials": [
+            {
+              "action": "断开电源",
+              "model": "coil.off",
+              "observation": "断电的装置不再持续吸住铁件。"
+            },
+            {
+              "action": "接通电源",
+              "model": "coil.on",
+              "observation": "通电线圈使铁芯表现出磁性。"
+            }
+          ],
+          "claim": "电磁铁的磁性可由通断电流控制。",
+          "foil": "铁芯上缠着线就一定有同样强的磁性。"
+        },
+        {
+          "title": "电动机",
+          "page": 31,
+          "question": "同一电动机接通低压电源后怎样变化？",
+          "trials": [
+            {
+              "action": "观察断电",
+              "model": "motor.off",
+              "observation": "轴没有被驱动。"
+            },
+            {
+              "action": "接通电源",
+              "model": "motor.on",
+              "observation": "电能驱动转子转动。"
+            }
+          ],
+          "claim": "电动机能将电能转为机械能。",
+          "foil": "电动机只把机械能转成电能。"
+        },
+        {
+          "title": "水力发电",
+          "page": 34,
+          "question": "水流、叶轮和发电机怎样接力？",
+          "trials": [
+            {
+              "action": "寻找叶轮",
+              "model": "turbine",
+              "observation": "流动的水能够推动叶轮。"
+            },
+            {
+              "action": "检查转轴发电",
+              "model": "crank.on",
+              "observation": "转动传到发电装置后可以输出电能。"
+            }
+          ],
+          "claim": "水流的机械能可通过发电装置转成电能。",
+          "foil": "水电站发出的电来自水的颜色。"
+        }
+      ]
+    },
+    {
+      "title": "水和天气",
+      "page": 41,
+      "review": 58,
+      "lessons": [
+        {
+          "title": "雾和云",
+          "page": 42,
+          "question": "雾和云主要出现在哪里？",
+          "trials": [
+            {
+              "action": "寻找近地雾",
+              "model": "terrain.fog",
+              "observation": "靠近地面聚集的小水滴会影响能见度。"
+            },
+            {
+              "action": "观察高空云",
+              "model": "cloud",
+              "observation": "高空的云由小水滴或冰晶等组成。"
+            }
+          ],
+          "claim": "雾和云都与空气中的水有关，位置不同。",
+          "foil": "看到的白云就是肉眼可见的水蒸气分子。"
+        },
+        {
+          "title": "雨和雪",
+          "page": 46,
+          "question": "比较两种降水，水的状态相同吗？",
+          "trials": [
+            {
+              "action": "观察雨",
+              "model": "weather.rain",
+              "observation": "降落的是液态水滴。"
+            },
+            {
+              "action": "观察雪",
+              "model": "weather.snow",
+              "observation": "雪花是固态冰晶。"
+            }
+          ],
+          "claim": "不同气温条件下可以出现不同形态的降水。",
+          "foil": "雨和雪的物态完全相同。"
+        },
+        {
+          "title": "露和霜",
+          "page": 50,
+          "question": "寒冷清晨的霜与露有何区别？",
+          "trials": [
+            {
+              "action": "观察叶上露珠",
+              "model": "leaf.dew",
+              "observation": "叶面上有圆润的液态水滴。"
+            },
+            {
+              "action": "观察叶面霜晶",
+              "model": "frostleaf",
+              "observation": "寒冷表面出现固态冰晶。"
+            }
+          ],
+          "claim": "露是液态水滴，霜是冰晶。",
+          "foil": "露和霜都只是落下来的雨滴。"
+        },
+        {
+          "title": "流水对地表形态的影响",
+          "page": 54,
+          "question": "河流沿程可以留下哪两种不同痕迹？",
+          "trials": [
+            {
+              "action": "查看冲刷沟",
+              "model": "terrain.erosion",
+              "observation": "流水冲走泥沙，留下沟槽。"
+            },
+            {
+              "action": "观察河口沉积",
+              "model": "terrain.delta",
+              "observation": "流速变慢，泥沙堆积形成地貌。"
+            }
+          ],
+          "claim": "流水既能侵蚀，也能搬运和沉积泥沙。",
+          "foil": "流水只能把地面挖低，永远不能形成堆积。"
+        }
+      ]
+    },
+    {
+      "title": "自然资源",
+      "page": 61,
+      "review": 80,
+      "lessons": [
+        {
+          "title": "各种各样的自然资源",
+          "page": 62,
+          "question": "煤与太阳能的更新速度一样吗？",
+          "trials": [
+            {
+              "action": "观察煤块",
+              "model": "coal",
+              "observation": "煤形成要经历漫长的地质过程。"
+            },
+            {
+              "action": "查看太阳能收集器",
+              "model": "panel",
+              "observation": "太阳能可在人的时间尺度上持续获取。"
+            }
+          ],
+          "claim": "可依据补充速度区分不同资源。",
+          "foil": "只要自然界存在的资源都能迅速补满。"
+        },
+        {
+          "title": "丰富的海洋资源",
+          "page": 66,
+          "question": "海洋能给人类提供哪些不同类型的资源？",
+          "trials": [
+            {
+              "action": "观察海洋生物",
+              "model": "fish",
+              "observation": "一些海洋生物提供食物。"
+            },
+            {
+              "action": "观察海盐",
+              "model": "salt",
+              "observation": "海水中溶解的盐可被利用。"
+            }
+          ],
+          "claim": "海洋中既有生物资源，也有非生物资源。",
+          "foil": "海洋资源只包括能游动的动物。"
+        },
+        {
+          "title": "自然资源的开发与利用",
+          "page": 71,
+          "question": "开发资源时怎样兼顾生态？",
+          "trials": [
+            {
+              "action": "查看阻断林地的道路",
+              "model": "terrain.road",
+              "observation": "道路可能把连续栖息地分开。"
+            },
+            {
+              "action": "查看生态通道",
+              "model": "terrain.passage",
+              "observation": "通道帮助动物在两侧之间移动。"
+            }
+          ],
+          "claim": "开发方案应同时考虑资源和环境影响。",
+          "foil": "只要工程完工就无需考虑动物活动。"
+        },
+        {
+          "title": "资源的循环利用",
+          "page": 75,
+          "question": "废纸怎样进入新的使用过程？",
+          "trials": [
+            {
+              "action": "收集废纸",
+              "model": "paper.stack",
+              "observation": "分类收集的纸可成为再生原料。"
+            },
+            {
+              "action": "查看再生纸",
+              "model": "paper.reuse",
+              "observation": "经过处理的纸纤维可再次成纸。"
+            }
+          ],
+          "claim": "分类回收和再利用能减少原料消耗。",
+          "foil": "所有材料只能使用一次。"
+        }
+      ]
+    },
+    {
+      "title": "建造“植物工厂”",
+      "page": 83,
+      "review": 98,
+      "lessons": [
+        {
+          "title": "走进植物工厂",
+          "page": 84,
+          "question": "植物工厂需要为植物提供哪些条件？",
+          "trials": [
+            {
+              "action": "查看生长良好的苗",
+              "model": "seedling.green",
+              "observation": "适宜条件下幼苗叶色正常。"
+            },
+            {
+              "action": "查看缺光的苗",
+              "model": "seedling.pale",
+              "observation": "长期缺光的幼苗颜色浅，长势异常。"
+            }
+          ],
+          "claim": "人工环境也要满足植物对光等条件的需要。",
+          "foil": "在室内种植便不再需要光。"
+        },
+        {
+          "title": "设计微型“植物工厂”",
+          "page": 90,
+          "question": "怎样设计能检验补光效果的两组幼苗？",
+          "trials": [
+            {
+              "action": "设置光照组",
+              "model": "seedling.green",
+              "observation": "这组接受足够光照，记录叶色。"
+            },
+            {
+              "action": "设置弱光组",
+              "model": "seedling.pale",
+              "observation": "同种苗改变光照，水分等保持一致。"
+            }
+          ],
+          "claim": "一次只改变光照便于比较补光效果。",
+          "foil": "两组同时改变种类、水量和光照更能说明原因。"
+        },
+        {
+          "title": "建造微型“植物工厂”",
+          "page": 94,
+          "question": "怎样判断建成的装置能否持续支持幼苗？",
+          "trials": [
+            {
+              "action": "查看早期记录",
+              "model": "seedling.two",
+              "observation": "开始时记下幼苗叶片数和状态。"
+            },
+            {
+              "action": "核对后期记录",
+              "model": "seedling.four",
+              "observation": "按相同方法持续记录叶片变化。"
+            }
+          ],
+          "claim": "建造后要根据植物的连续生长记录调整装置。",
+          "foil": "只在装置空置时拍一张照片就能评估生长效果。"
+        }
+      ]
+    }
+  ]
+}

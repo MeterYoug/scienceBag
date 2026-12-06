@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light"><title>{{title}} · 人教／鄂教版科学书包</title><link rel="icon" href="data:,"><link rel="stylesheet" href="../explorer.css"><script id="study-data" type="application/json">{{data}}</script><script defer src="../renjiao-series.js"></script></head>
+<body class="school-lab series" data-edition="renjiao" data-term="{{term}}" data-lesson="{{id}}">
+<main><nav class="top"><a id="return-catalog" href="{{back}}">← 课程目录</a><div><label><input type="checkbox" id="pinyin-toggle" checked>拼音</label><button id="voice" type="button">重听提示</button><button type="button" id="mute">静音</button></div></nav>
+<header><p>{{edition}} · {{unit}} · 教材第 {{page}} 页</p><h1>{{heading}}</h1></header>
+<section class="lab"><div class="bench" id="bench"><canvas id="model" tabindex="0" aria-label="可旋转的实物模型"></canvas><img id="fallback" hidden alt=""><span id="bench-label"></span><button type="button" id="angle">↻ 换个角度</button></div>
+<div class="controls"><p id="round"></p><div class="steps" aria-label="学习进度" id="steps"></div><h2 id="action-title" tabindex="-1"></h2><p id="instruction"></p>
+<div id="device" class="lab-adjust" hidden><label for="adjust" id="adjust-label"></label><input id="adjust" type="range" min="0" max="100" value="0"><div><span id="from"></span><span id="to"></span></div></div>
+<div id="cargo" class="lab-adjust" hidden><label for="cargo-position"><ruby>移动砝码<rt>yí dòng fǎ mǎ</rt></ruby></label><input type="range" id="cargo-position" min="-2" max="2" value="0" step="1"><div><span><ruby>左<rt>zuǒ</rt></ruby></span><span><ruby>中<rt>zhōng</rt></ruby></span><span><ruby>右<rt>yòu</rt></ruby></span></div><output id="cargo-reading" for="cargo-position" aria-live="polite"></output></div>
+<div id="actions"></div><p class="feedback" id="feedback" role="status"></p><div id="trail"></div></div></section>
+<footer><span>{{unit}} · 教材第 {{page}} 页</span><a id="next-lesson" hidden href="{{next}}">{{nextText}} →</a></footer></main></body></html>

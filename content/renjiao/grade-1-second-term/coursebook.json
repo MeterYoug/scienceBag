@@ -1,0 +1,262 @@
+{
+  "edition": "2022年版课程标准修订",
+  "source": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e231dd57-90b2-49c3-a82f-a44a72f8e330.t/zh-CN/1772437172935/transcode/image/5.jpg",
+  "units": [
+    {
+      "title": "位置和方向",
+      "page": 1,
+      "review": 13,
+      "lessons": [
+        {
+          "title": "前后左右",
+          "page": 2,
+          "question": "转身以后，哪一边是自己的前方？",
+          "trials": [
+            {
+              "action": "面向旗杆",
+              "model": "flagview",
+              "observation": "旗杆在观察者的正前方。"
+            },
+            {
+              "action": "转身看标记",
+              "model": "flagview.back",
+              "observation": "同一根旗杆现在在观察者的身后。"
+            }
+          ],
+          "claim": "说前后要先说清谁朝着哪里。",
+          "foil": "转身会改变旗杆在校园里的位置。"
+        },
+        {
+          "title": "东南西北",
+          "page": 5,
+          "question": "转动方位盘，怎样找北？",
+          "trials": [
+            {
+              "action": "对齐北方",
+              "model": "compass.north",
+              "observation": "指北端对着北刻度。"
+            },
+            {
+              "action": "查看东方",
+              "model": "compass.east",
+              "observation": "对准北以后，东在北的右手边。"
+            }
+          ],
+          "claim": "先确定北，就能辨认其他方向。",
+          "foil": "东总是自己脸朝的方向。"
+        },
+        {
+          "title": "校园“寻宝”",
+          "page": 9,
+          "question": "从旗杆出发，怎样让同伴找到目标？",
+          "trials": [
+            {
+              "action": "找到起点",
+              "model": "flag",
+              "observation": "路线从旗杆开始。"
+            },
+            {
+              "action": "核对方位",
+              "model": "compass.east",
+              "observation": "路线卡指向旗杆东边。"
+            }
+          ],
+          "claim": "路线要写清起点和方向。",
+          "foil": "只说走一走就能确定终点。"
+        }
+      ]
+    },
+    {
+      "title": "校园里的植物",
+      "page": 16,
+      "review": 31,
+      "lessons": [
+        {
+          "title": "各种各样的叶",
+          "page": 17,
+          "question": "这两片叶的边缘一样吗？",
+          "trials": [
+            {
+              "action": "查看平滑叶缘",
+              "model": "leaf.smooth",
+              "observation": "叶缘连续而平滑。"
+            },
+            {
+              "action": "放大锯齿",
+              "model": "leaf.tooth",
+              "observation": "边缘有一串细小突起。"
+            }
+          ],
+          "claim": "叶缘可以作为辨认叶片的线索。",
+          "foil": "绿色的叶片边缘都一样。"
+        },
+        {
+          "title": "多彩的花",
+          "page": 21,
+          "question": "只用颜色就能说清一朵花吗？",
+          "trials": [
+            {
+              "action": "转看黄花",
+              "model": "flower.yellow",
+              "observation": "黄色花瓣围着花心。"
+            },
+            {
+              "action": "转看紫花",
+              "model": "flower.violet",
+              "observation": "花瓣的颜色和形状也可以记录。"
+            }
+          ],
+          "claim": "描述花可以同时记录颜色和形状。",
+          "foil": "记录花时只能说颜色。"
+        },
+        {
+          "title": "观察校园里的植物",
+          "page": 25,
+          "question": "怎样记录同一株树的变化？",
+          "trials": [
+            {
+              "action": "观察枝芽",
+              "model": "branch.bud",
+              "observation": "枝条上有尚未展开的芽。"
+            },
+            {
+              "action": "再看花枝",
+              "model": "branch.flower",
+              "observation": "后来同一观察点出现了花。"
+            }
+          ],
+          "claim": "固定地点并注明日期，才能比较前后。",
+          "foil": "把两棵树的记录混在一起就能说明一棵树的变化。"
+        }
+      ]
+    },
+    {
+      "title": "常见的材料",
+      "page": 34,
+      "review": 50,
+      "lessons": [
+        {
+          "title": "它们是用什么材料做的",
+          "page": 35,
+          "question": "怎样描述勺子和纸张所用的材料？",
+          "trials": [
+            {
+              "action": "看金属片",
+              "model": "metal",
+              "observation": "表面反光，能保持一定形状。"
+            },
+            {
+              "action": "看纸的边缘",
+              "model": "paper.fiber",
+              "observation": "纸的边缘能看见纤维。"
+            }
+          ],
+          "claim": "物品可以按制成它的材料来分。",
+          "foil": "所有薄片都是同一种材料。"
+        },
+        {
+          "title": "金属",
+          "page": 40,
+          "question": "磨亮一小块金属后能看到什么？",
+          "trials": [
+            {
+              "action": "观察旧表面",
+              "model": "metal.rust",
+              "observation": "这块铁片表面有粗糙的锈斑。"
+            },
+            {
+              "action": "查看洁净面",
+              "model": "metal.clean",
+              "observation": "洁净的金属面露出光泽。"
+            }
+          ],
+          "claim": "观察新露出的表面更容易看到金属光泽。",
+          "foil": "生锈表示整块铁已经变成木头。"
+        },
+        {
+          "title": "纸制品",
+          "page": 45,
+          "question": "同样的纸怎样折才能撑起来？",
+          "trials": [
+            {
+              "action": "铺平纸片",
+              "model": "paper.flat",
+              "observation": "平纸容易弯下去。"
+            },
+            {
+              "action": "折出棱线",
+              "model": "paper.fold",
+              "observation": "折痕让纸能支起一定形状。"
+            }
+          ],
+          "claim": "改变纸的形状可以改变它的用途。",
+          "foil": "纸只有换颜色才会更容易站立。"
+        }
+      ]
+    },
+    {
+      "title": "制作收纳用具",
+      "page": 53,
+      "review": 65,
+      "lessons": [
+        {
+          "title": "收纳物品",
+          "page": 54,
+          "question": "怎样收拾才容易拿到要找的东西？",
+          "trials": [
+            {
+              "action": "摊开器材",
+              "model": "tray",
+              "observation": "浅盘里可以看清小件。"
+            },
+            {
+              "action": "观察抽屉",
+              "model": "drawer",
+              "observation": "抽屉可以把同类用品集中收起。"
+            }
+          ],
+          "claim": "按大小和用途安排位置更方便取用。",
+          "foil": "把所有东西紧紧塞在一起最好找。"
+        },
+        {
+          "title": "设计制作笔筒",
+          "page": 58,
+          "question": "笔筒的底部怎样才站得稳？",
+          "trials": [
+            {
+              "action": "试窄底笔筒",
+              "model": "holder.slim",
+              "observation": "瘦高笔筒放入长笔后容易倾倒。"
+            },
+            {
+              "action": "试宽底笔筒",
+              "model": "holder.wide",
+              "observation": "加宽底座后放同一支笔更稳。"
+            }
+          ],
+          "claim": "笔筒设计要兼顾高度和底座。",
+          "foil": "底座越小，笔筒一定越稳。"
+        },
+        {
+          "title": "展示与改进",
+          "page": 62,
+          "question": "怎样证明笔筒改进有效？",
+          "trials": [
+            {
+              "action": "测试原样",
+              "model": "holder.slim",
+              "observation": "记录原样放一支长笔时的稳定性。"
+            },
+            {
+              "action": "再试改进样",
+              "model": "holder.wide",
+              "observation": "用同一支笔测试加宽底座的样品。"
+            }
+          ],
+          "claim": "保持测试方法一致，再比较改进前后。",
+          "foil": "换笔又换桌面也能只比较底座。"
+        }
+      ]
+    }
+  ]
+}

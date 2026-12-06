@@ -1,0 +1,198 @@
+{
+  "edition": "2022年版课程标准修订",
+  "source": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/64e96b25-9c23-498a-91da-c63e1ef531c7.t/zh-CN/1787020650456/transcode/image/5.jpg",
+  "units": [
+    {
+      "title": "我们的感觉器官",
+      "page": 16,
+      "review": 31,
+      "lessons": [
+        {
+          "title": "我们怎样知道",
+          "page": 17,
+          "question": "闭上眼睛，还能凭什么认出桌上的东西？",
+          "trials": [
+            {
+              "action": "看看铃铛",
+              "model": "bell",
+              "observation": "铃铛的罩子下宽上窄。"
+            },
+            {
+              "action": "摸摸海绵",
+              "model": "sponge",
+              "observation": "记录员摸到海绵柔软、有小孔。"
+            }
+          ],
+          "claim": "眼睛和手能找到不同的线索。",
+          "foil": "用眼睛就能知道物品摸起来有多软。"
+        },
+        {
+          "title": "观察水果",
+          "page": 22,
+          "question": "看外形和切面，各能发现什么？",
+          "trials": [
+            {
+              "action": "转动苹果",
+              "model": "apple",
+              "observation": "外皮包住整个果实。"
+            },
+            {
+              "action": "查看切面",
+              "model": "apple.cut",
+              "observation": "切面中央有果核和种子。"
+            }
+          ],
+          "claim": "观察不同部位能补充线索。",
+          "foil": "所有种子都长在果皮外面。"
+        },
+        {
+          "title": "保护感觉器官",
+          "page": 26,
+          "question": "怎样让同伴在声音实验里听得舒服？",
+          "trials": [
+            {
+              "action": "轻拨琴弦",
+              "model": "pluck.gentle",
+              "observation": "琴弦小幅振动，声音较轻。"
+            },
+            {
+              "action": "用力拨弦",
+              "model": "pluck.strong",
+              "observation": "同一根弦振动幅度变大。"
+            }
+          ],
+          "claim": "控制音量，让耳朵远离过响的声音。",
+          "foil": "把耳朵贴到大音量的声源上。"
+        }
+      ]
+    },
+    {
+      "title": "家养动物",
+      "page": 34,
+      "review": 47,
+      "lessons": [
+        {
+          "title": "金鱼",
+          "page": 35,
+          "question": "金鱼靠哪些部位在水里活动？",
+          "trials": [
+            {
+              "action": "转看鱼身",
+              "model": "goldfish",
+              "observation": "身体两侧有鳍。"
+            },
+            {
+              "action": "追踪尾鳍",
+              "model": "goldfish.tail",
+              "observation": "尾部左右摆动，推动身体前进。"
+            }
+          ],
+          "claim": "鳍和尾部参与游动。",
+          "foil": "金鱼用耳朵划水。"
+        },
+        {
+          "title": "猫和兔",
+          "page": 39,
+          "question": "从哪里可以分辨猫和兔？",
+          "trials": [
+            {
+              "action": "看猫的头",
+              "model": "cat.tabby",
+              "observation": "猫脸两边有胡须，耳朵较短。"
+            },
+            {
+              "action": "看兔的头",
+              "model": "rabbit",
+              "observation": "这只兔的耳朵长，后腿发达。"
+            }
+          ],
+          "claim": "耳形和后腿都是分辨线索。",
+          "foil": "只凭毛色就能区分所有猫和兔。"
+        },
+        {
+          "title": "更多的家养动物",
+          "page": 44,
+          "question": "鸡和鸭的脚有什么不同？",
+          "trials": [
+            {
+              "action": "观察鸡脚",
+              "model": "hen",
+              "observation": "鸡的脚趾分开。"
+            },
+            {
+              "action": "观察鸭脚",
+              "model": "duck.foot",
+              "observation": "鸭的趾间有蹼。"
+            }
+          ],
+          "claim": "鸭的脚蹼有助于划水。",
+          "foil": "鸡和鸭的趾间都有同样宽的蹼。"
+        }
+      ]
+    },
+    {
+      "title": "使用工具",
+      "page": 50,
+      "review": 62,
+      "lessons": [
+        {
+          "title": "常见的工具",
+          "page": 51,
+          "question": "怎样选工具才能夹住细小物品？",
+          "trials": [
+            {
+              "action": "试用勺子",
+              "model": "spoon",
+              "observation": "勺面宽，适合舀取。"
+            },
+            {
+              "action": "合拢镊尖",
+              "model": "tweezers",
+              "observation": "两个尖端能夹住小物品。"
+            }
+          ],
+          "claim": "选工具时要看任务和工具的形状。",
+          "foil": "取任何物品都用同一种工具最方便。"
+        },
+        {
+          "title": "拆装玩具",
+          "page": 54,
+          "question": "给玩具上的十字槽螺钉选哪个刀头？",
+          "trials": [
+            {
+              "action": "试一字刀头",
+              "model": "driver.flat",
+              "observation": "一字端只有一道直棱。"
+            },
+            {
+              "action": "试十字刀头",
+              "model": "driver.cross",
+              "observation": "十字端能和十字槽吻合。"
+            }
+          ],
+          "claim": "拆装前先把刀头和螺钉槽对准。",
+          "foil": "刀头越大就越容易拧动任何螺钉。"
+        },
+        {
+          "title": "制作杯垫",
+          "page": 58,
+          "question": "杯垫放在杯底时应满足什么条件？",
+          "trials": [
+            {
+              "action": "试小杯垫",
+              "model": "coaster.small",
+              "observation": "杯底有一圈伸到垫外。"
+            },
+            {
+              "action": "试宽杯垫",
+              "model": "coaster.wide",
+              "observation": "杯底完整落在平整的垫面内。"
+            }
+          ],
+          "claim": "按杯底大小裁剪，放稳后再使用。",
+          "foil": "只要颜色好看，大小没有关系。"
+        }
+      ]
+    }
+  ]
+}

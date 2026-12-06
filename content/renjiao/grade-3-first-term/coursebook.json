@@ -1,0 +1,402 @@
+{
+  "edition": "2022年版课程标准修订",
+  "source": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/514a37c8-107a-42b4-a4e7-b385debef4f2.t/zh-CN/1787020652656/transcode/image/5.jpg",
+  "units": [
+    {
+      "title": "有趣的磁铁",
+      "page": 1,
+      "review": 15,
+      "lessons": [
+        {
+          "title": "磁铁的磁极",
+          "page": 2,
+          "question": "条形磁铁哪个位置吸起的铁件多？",
+          "trials": [
+            {
+              "action": "测试中部",
+              "model": "magnet.middle",
+              "observation": "中部吸引的铁件较少。"
+            },
+            {
+              "action": "测试端部",
+              "model": "magnet.right",
+              "observation": "同样距离下端部吸引的铁件较多。"
+            }
+          ],
+          "claim": "磁铁两端是磁力较强的部位。",
+          "foil": "磁极只在磁铁的正中央。"
+        },
+        {
+          "title": "磁极间的作用",
+          "page": 7,
+          "question": "改变相对的磁极会怎样？",
+          "trials": [
+            {
+              "action": "靠近异极",
+              "model": "magnet.attract",
+              "observation": "相对的异名磁极互相靠近。"
+            },
+            {
+              "action": "靠近同极",
+              "model": "magnet.repel",
+              "observation": "同名磁极靠近时互相排斥。"
+            }
+          ],
+          "claim": "同极相斥，异极相吸。",
+          "foil": "任何两个磁极靠近时都会相吸。"
+        },
+        {
+          "title": "指南针",
+          "page": 10,
+          "question": "使用指南针时为什么要移开磁铁？",
+          "trials": [
+            {
+              "action": "观察静止指针",
+              "model": "compass.north",
+              "observation": "远离干扰时指针大致指向南北。"
+            },
+            {
+              "action": "移近磁铁",
+              "model": "compass.magnet",
+              "observation": "靠近的磁铁让指针偏转。"
+            }
+          ],
+          "claim": "附近的磁铁会干扰指南针。",
+          "foil": "指针偏转说明整个教室转动了。"
+        }
+      ]
+    },
+    {
+      "title": "气体 液体 固体",
+      "page": 18,
+      "review": 32,
+      "lessons": [
+        {
+          "title": "无处不在的空气",
+          "page": 19,
+          "question": "杯中看不见的东西能留下证据吗？",
+          "trials": [
+            {
+              "action": "压下倒扣杯",
+              "model": "inverted.dry",
+              "observation": "杯底纸团仍干。"
+            },
+            {
+              "action": "倾斜倒扣杯",
+              "model": "inverted.tilt",
+              "observation": "空气以气泡形式逸出。"
+            }
+          ],
+          "claim": "看不见的空气确实占据空间。",
+          "foil": "杯内没有物质，气泡来自玻璃本身。"
+        },
+        {
+          "title": "空气有质量吗",
+          "page": 23,
+          "question": "同一只硬容器打入更多空气，质量如何？",
+          "trials": [
+            {
+              "action": "称密闭空罐",
+              "model": "airscale.base",
+              "observation": "示例天平显示容器和原有空气的总质量。"
+            },
+            {
+              "action": "称充气后的罐",
+              "model": "airscale.more",
+              "observation": "硬罐外形不变，示数增加。"
+            }
+          ],
+          "claim": "新增的空气也有质量。",
+          "foil": "空气占空间，所以一定没有质量。"
+        },
+        {
+          "title": "认识液体",
+          "page": 26,
+          "question": "把水倒进不同容器会改变什么？",
+          "trials": [
+            {
+              "action": "倒入窄杯",
+              "model": "glass.narrow",
+              "observation": "水被窄杯约束成细高水柱。"
+            },
+            {
+              "action": "倒入宽杯",
+              "model": "glass.wide",
+              "observation": "同样的水铺开，液面降低。"
+            }
+          ],
+          "claim": "液体会流动，形状随容器改变。",
+          "foil": "换个容器就能增加原有的水量。"
+        },
+        {
+          "title": "比较气体、液体和固体",
+          "page": 29,
+          "question": "推封口注射器时，哪种物质更容易被压缩？",
+          "trials": [
+            {
+              "action": "推空气柱",
+              "model": "syringe.air",
+              "observation": "封住出口时空气仍可明显压缩。"
+            },
+            {
+              "action": "推满水的注射器",
+              "model": "syringe.water",
+              "observation": "相同条件下水的体积很难压小。"
+            }
+          ],
+          "claim": "空气比水容易压缩。",
+          "foil": "所有物质都同样容易压缩。"
+        }
+      ]
+    },
+    {
+      "title": "家庭用电",
+      "page": 35,
+      "review": 54,
+      "lessons": [
+        {
+          "title": "手电筒的秘密",
+          "page": 36,
+          "question": "电池、小灯和导线怎样配合？",
+          "trials": [
+            {
+              "action": "查看断开的电路",
+              "model": "switchlab.open",
+              "observation": "导线有断口，小灯不亮。"
+            },
+            {
+              "action": "接通小灯",
+              "model": "switchlab.closed",
+              "observation": "电池和小灯构成通路时小灯亮起。"
+            }
+          ],
+          "claim": "小灯发光需要完整通路。",
+          "foil": "只要灯旁边有电池就一定发光。"
+        },
+        {
+          "title": "开关",
+          "page": 40,
+          "question": "怎样控制同一低压电路的灯？",
+          "trials": [
+            {
+              "action": "断开触点",
+              "model": "switchlab.open",
+              "observation": "开关断开，电流通路中断。"
+            },
+            {
+              "action": "合上触点",
+              "model": "switchlab.closed",
+              "observation": "开关闭合，小灯发光。"
+            }
+          ],
+          "claim": "开关通过通断电路控制小灯。",
+          "foil": "开关负责产生电能。"
+        },
+        {
+          "title": "检测电路",
+          "page": 45,
+          "question": "小灯不亮时，怎样检查一个接点？",
+          "trials": [
+            {
+              "action": "找到断点",
+              "model": "switchlab.open",
+              "observation": "这个接头两端没有接触。"
+            },
+            {
+              "action": "重接后测试",
+              "model": "switchlab.closed",
+              "observation": "只修复该接点，小灯恢复发光。"
+            }
+          ],
+          "claim": "每次检查一处有助于找到故障。",
+          "foil": "发现不亮就同时更换所有部件才能定位故障。"
+        },
+        {
+          "title": "电与我们",
+          "page": 50,
+          "question": "同一种电能能让不同器件做什么？",
+          "trials": [
+            {
+              "action": "接通灯泡",
+              "model": "bulb.on",
+              "observation": "小灯发光。"
+            },
+            {
+              "action": "接通电动机",
+              "model": "motor.on",
+              "observation": "电动机的轴开始转动。"
+            }
+          ],
+          "claim": "不同器件可用电能产生光或运动。",
+          "foil": "所有用电器只能发光。"
+        }
+      ]
+    },
+    {
+      "title": "消化与呼吸",
+      "page": 57,
+      "review": 79,
+      "lessons": [
+        {
+          "title": "食物的营养",
+          "page": 58,
+          "question": "用淀粉检验记录能判断食物的哪种成分？",
+          "trials": [
+            {
+              "action": "看未检测的米饭",
+              "model": "rice.bowl",
+              "observation": "原来的米饭颜色浅。"
+            },
+            {
+              "action": "查看检测记录",
+              "model": "rice.iodine",
+              "observation": "遇碘显蓝黑色的部分提示含有淀粉。"
+            }
+          ],
+          "claim": "这个检测支持米饭中含有淀粉。",
+          "foil": "一次显色就能测出全部营养成分。"
+        },
+        {
+          "title": "消化器官",
+          "page": 64,
+          "question": "食物经过食管以后会到哪里？",
+          "trials": [
+            {
+              "action": "沿食管追踪",
+              "model": "organ.esophagus",
+              "observation": "食管把食物送向胃。"
+            },
+            {
+              "action": "查看胃部",
+              "model": "organ.stomach",
+              "observation": "胃容纳并初步消化一部分食物。"
+            }
+          ],
+          "claim": "食管和胃承担不同的工作。",
+          "foil": "食物从食管直接进入肺部。"
+        },
+        {
+          "title": "呼吸器官",
+          "page": 67,
+          "question": "空气通过气管后去了哪里？",
+          "trials": [
+            {
+              "action": "沿气管追踪",
+              "model": "lungs.trachea",
+              "observation": "气管下端分出支气管。"
+            },
+            {
+              "action": "放大肺内分支",
+              "model": "lungs.branch",
+              "observation": "分支把空气送往肺的内部。"
+            }
+          ],
+          "claim": "气管和支气管是空气进出肺的通路。",
+          "foil": "吸入的空气沿食管到达肺。"
+        },
+        {
+          "title": "我们的呼吸",
+          "page": 72,
+          "question": "模拟胸腔的空间改变，气球会怎样？",
+          "trials": [
+            {
+              "action": "下拉底膜",
+              "model": "lungJar.in",
+              "observation": "瓶内空间增大，气球鼓起。"
+            },
+            {
+              "action": "上推底膜",
+              "model": "lungJar.out",
+              "observation": "瓶内空间变小，气球回缩。"
+            }
+          ],
+          "claim": "胸腔容积变化与空气进出有关。",
+          "foil": "两个气球鼓起是因为底膜被吹进了气球。"
+        },
+        {
+          "title": "保护消化和呼吸器官",
+          "page": 75,
+          "question": "哪些习惯能帮助保护身体？",
+          "trials": [
+            {
+              "action": "查看牙齿",
+              "model": "mouth.molar",
+              "observation": "臼齿可以把食物磨碎。"
+            },
+            {
+              "action": "查看通风处",
+              "model": "window.open",
+              "observation": "开窗可帮助室内外空气交换。"
+            }
+          ],
+          "claim": "细嚼慢咽和适时通风都有益处。",
+          "foil": "吃得越急、门窗总关着越好。"
+        }
+      ]
+    },
+    {
+      "title": "小小建筑师",
+      "page": 82,
+      "review": 98,
+      "lessons": [
+        {
+          "title": "建筑中的材料",
+          "page": 83,
+          "question": "为什么房屋的不同部位会选用不同材料？",
+          "trials": [
+            {
+              "action": "转看窗户",
+              "model": "window.open",
+              "observation": "透明部分让室内获得光线。"
+            },
+            {
+              "action": "转看墙体",
+              "model": "wall",
+              "observation": "墙体分隔空间并可起支撑作用。"
+            }
+          ],
+          "claim": "材料的选择与部位的功能有关。",
+          "foil": "房屋各部分必须使用完全相同的材料。"
+        },
+        {
+          "title": "建筑中的结构",
+          "page": 87,
+          "question": "同样一张纸，改变桥面结构会怎样？",
+          "trials": [
+            {
+              "action": "试平面桥",
+              "model": "bridge.flat",
+              "observation": "平面桥在负载下容易弯曲。"
+            },
+            {
+              "action": "试折面桥",
+              "model": "bridge.fold",
+              "observation": "折面能在相同跨度下承受更大负载。"
+            }
+          ],
+          "claim": "结构的改变会影响承载能力。",
+          "foil": "只要纸不换，承载能力就不会变。"
+        },
+        {
+          "title": "设计制作建筑模型",
+          "page": 92,
+          "question": "搭建后怎样判断桥面的改进是否有效？",
+          "trials": [
+            {
+              "action": "测试平面",
+              "model": "bridge.flat",
+              "observation": "同跨度平面桥出现下弯。"
+            },
+            {
+              "action": "同跨度复测",
+              "model": "bridge.fold",
+              "observation": "折面支撑同一负载时更稳。"
+            }
+          ],
+          "claim": "对照同一设计要求测试再改进。",
+          "foil": "只比较模型的颜色就能评估承重。"
+        }
+      ]
+    }
+  ]
+}

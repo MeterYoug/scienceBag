@@ -1,0 +1,192 @@
+{
+  "publisher": "大象出版社",
+  "volume": "科学 · 一年级下册",
+  "grade": "一年级", "gradePinyin": "yī nián jí",
+  "termLabel": "下册", "termPinyin": "xià cè",
+  "units": [
+    {
+      "label": "体验单元",
+      "title": "冷热与温度",
+      "page": 1,
+      "lessons": [
+        {
+          "id": "dx-g1b-experience",
+          "title": "冷热与温度",
+          "pinyin": "lěng rè yǔ wēn dù",
+          "page": 1,
+          "activity": "water-temperature",
+          "file": "dx-g1b-experience.html",
+          "thumbnail": "plates/thermometer.webp"
+        }
+      ]
+    },
+    {
+      "label": "第一单元",
+      "title": "水",
+      "pinyin": "shuǐ",
+      "page": 6,
+      "lessons": [
+        {
+          "id": "dx-g1b-1-1",
+          "number": 1,
+          "title": "做一个小水车",
+          "pinyin": "zuò yí gè xiǎo shuǐ chē",
+          "page": 7,
+          "activity": "water-wheel",
+          "file": "dx-g1b-1-1.html",
+          "thumbnail": "plates/wheel.webp"
+        },
+        {
+          "id": "dx-g1b-1-2",
+          "number": 2,
+          "title": "运水比赛",
+          "pinyin": "yùn shuǐ bǐ sài",
+          "page": 11,
+          "activity": "water-race",
+          "file": "dx-g1b-1-2.html",
+          "thumbnail": "plates/beakers.webp"
+        },
+        {
+          "id": "dx-g1b-1-3",
+          "number": 3,
+          "title": "水的特征",
+          "pinyin": "shuǐ de tè zhēng",
+          "page": 15,
+          "activity": "water-features",
+          "file": "dx-g1b-1-3.html",
+          "thumbnail": "plates/water.webp"
+        }
+      ]
+    },
+    {
+      "label": "第二单元",
+      "title": "空气",
+      "pinyin": "kōng qì",
+      "page": 20,
+      "lessons": [
+        {
+          "id": "dx-g1b-2-1",
+          "number": 1,
+          "title": "空瓶不空",
+          "pinyin": "kōng píng bù kōng",
+          "page": 21,
+          "activity": "air-in-bottle",
+          "file": "dx-g1b-2-1.html",
+          "thumbnail": "plates/bottle.webp"
+        },
+        {
+          "id": "dx-g1b-2-2",
+          "number": 2,
+          "title": "找空气",
+          "pinyin": "zhǎo kōng qì",
+          "page": 25,
+          "activity": "air-hunt",
+          "file": "dx-g1b-2-2.html",
+          "thumbnail": "plates/air-bag.webp"
+        },
+        {
+          "id": "dx-g1b-2-3",
+          "number": 3,
+          "title": "空气的特征",
+          "pinyin": "kōng qì de tè zhēng",
+          "page": 29,
+          "activity": "air-features",
+          "file": "dx-g1b-2-3.html",
+          "thumbnail": "plates/pinwheel.webp"
+        }
+      ]
+    },
+    {
+      "label": "第三单元",
+      "title": "认识身边的植物",
+      "pinyin": "rèn shi shēn biān de zhí wù",
+      "page": 35,
+      "lessons": [
+        {
+          "id": "dx-g1b-3-1",
+          "number": 1,
+          "title": "认识小麦",
+          "pinyin": "rèn shi xiǎo mài",
+          "page": 36,
+          "activity": "wheat-watch",
+          "file": "dx-g1b-3-1.html",
+          "thumbnail": "plates/wheat.webp"
+        },
+        {
+          "id": "dx-g1b-3-2",
+          "number": 2,
+          "title": "常见植物的特征",
+          "pinyin": "cháng jiàn zhí wù de tè zhēng",
+          "page": 40,
+          "activity": "plant-features",
+          "file": "dx-g1b-3-2.html",
+          "thumbnail": "plates/strawberry.webp"
+        },
+        {
+          "id": "dx-g1b-3-3",
+          "number": 3,
+          "title": "识别植物",
+          "pinyin": "shí bié zhí wù",
+          "page": 45,
+          "activity": "plant-id",
+          "file": "dx-g1b-3-3.html",
+          "thumbnail": "plates/sorrel-yellow.webp"
+        }
+      ]
+    },
+    {
+      "label": "第四单元",
+      "title": "神奇的磁铁",
+      "pinyin": "shén qí de cí tiě",
+      "page": 50,
+      "lessons": [
+        {
+          "id": "dx-g1b-4-1",
+          "number": 1,
+          "title": "磁铁能吸什么",
+          "pinyin": "cí tiě néng xī shén me",
+          "page": 51,
+          "activity": "magnet-test",
+          "file": "dx-g1b-4-1.html",
+          "thumbnail": "plates/magnet.webp"
+        },
+        {
+          "id": "dx-g1b-4-2",
+          "number": 2,
+          "title": "隔空吸铁",
+          "pinyin": "gé kōng xī tiě",
+          "page": 55,
+          "activity": "magnet-gap",
+          "file": "dx-g1b-4-2.html",
+          "thumbnail": "plates/barrier.webp"
+        },
+        {
+          "id": "dx-g1b-4-3",
+          "number": 3,
+          "title": "磁铁游戏",
+          "pinyin": "cí tiě yóu xì",
+          "page": 59,
+          "activity": "magnet-play",
+          "file": "dx-g1b-4-3.html",
+          "thumbnail": "plates/frog-game.webp"
+        }
+      ]
+    },
+    {
+      "label": "反思单元",
+      "title": "从肉眼到“天眼”",
+      "page": 64,
+      "lessons": [
+        {
+          "id": "dx-g1b-reflection",
+          "title": "从肉眼到“天眼”",
+          "pinyin": "cóng ròu yǎn dào tiān yǎn",
+          "page": 64,
+          "activity": "sky-tools",
+          "file": "dx-g1b-reflection.html",
+          "thumbnail": "plates/fast.webp"
+        }
+      ]
+    }
+  ]
+}

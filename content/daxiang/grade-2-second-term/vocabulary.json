@@ -1,0 +1,170 @@
+{
+  "bubble-links": [
+    {
+      "text": "泡泡膜",
+      "pinyin": "pào pao mó",
+      "cue": "word0"
+    },
+    {
+      "text": "比较",
+      "pinyin": "bǐ jiào",
+      "cue": "word1"
+    }
+  ],
+  "paper-rotor": [
+    {
+      "text": "旋转",
+      "pinyin": "xuán zhuǎn",
+      "cue": "word0"
+    },
+    {
+      "text": "改进",
+      "pinyin": "gǎi jìn",
+      "cue": "word1"
+    }
+  ],
+  "paper-bridge": [
+    {
+      "text": "承重",
+      "pinyin": "chéng zhòng",
+      "cue": "word0"
+    },
+    {
+      "text": "桥墩",
+      "pinyin": "qiáo dūn",
+      "cue": "word1"
+    }
+  ],
+  "foil-boat": [
+    {
+      "text": "载重",
+      "pinyin": "zài zhòng",
+      "cue": "word0"
+    },
+    {
+      "text": "摆放均匀",
+      "pinyin": "bǎi fàng jūn yún",
+      "cue": "word1"
+    }
+  ],
+  "spot-spring": [
+    {
+      "text": "嫩芽",
+      "pinyin": "nèn yá",
+      "cue": "word0"
+    },
+    {
+      "text": "观察点",
+      "pinyin": "guān chá diǎn",
+      "cue": "word1"
+    }
+  ],
+  "season-wheel": [
+    {
+      "text": "季节",
+      "pinyin": "jì jié",
+      "cue": "word0"
+    },
+    {
+      "text": "循环",
+      "pinyin": "xún huán",
+      "cue": "word1"
+    }
+  ],
+  "seasonal-life": [
+    {
+      "text": "迁徙",
+      "pinyin": "qiān xǐ",
+      "cue": "word0"
+    },
+    {
+      "text": "落叶",
+      "pinyin": "luò yè",
+      "cue": "word1"
+    }
+  ],
+  "bean-sprouts": [
+    {
+      "text": "发芽",
+      "pinyin": "fā yá",
+      "cue": "word0"
+    },
+    {
+      "text": "湿润",
+      "pinyin": "shī rùn",
+      "cue": "word1"
+    }
+  ],
+  "yellow-seedlings": [
+    {
+      "text": "光照",
+      "pinyin": "guāng zhào",
+      "cue": "word0"
+    },
+    {
+      "text": "对照",
+      "pinyin": "duì zhào",
+      "cue": "word1"
+    }
+  ],
+  "wilted-seedlings": [
+    {
+      "text": "发蔫",
+      "pinyin": "fā niān",
+      "cue": "word0"
+    },
+    {
+      "text": "水分",
+      "pinyin": "shuǐ fèn",
+      "cue": "word1"
+    }
+  ],
+  "mountain-life": [
+    {
+      "text": "梯田",
+      "pinyin": "tī tián",
+      "cue": "word0"
+    },
+    {
+      "text": "自然资源",
+      "pinyin": "zì rán zī yuán",
+      "cue": "word1"
+    }
+  ],
+  "habitat-match": [
+    {
+      "text": "栖息地",
+      "pinyin": "qī xī dì",
+      "cue": "word0"
+    },
+    {
+      "text": "环境",
+      "pinyin": "huán jìng",
+      "cue": "word1"
+    }
+  ],
+  "bird-home": [
+    {
+      "text": "庇护",
+      "pinyin": "bì hù",
+      "cue": "word0"
+    },
+    {
+      "text": "排水",
+      "pinyin": "pái shuǐ",
+      "cue": "word1"
+    }
+  ],
+  "comet-evidence": [
+    {
+      "text": "彗星",
+      "pinyin": "huì xīng",
+      "cue": "word0"
+    },
+    {
+      "text": "证据",
+      "pinyin": "zhèng jù",
+      "cue": "word1"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><link rel="icon" href="data:,"><title>{{title}}</title><style>{{activityStyle}}</style></head>
+<body data-edition="daxiang" data-lesson="{{lesson}}" data-term="{{term}}" data-activity="{{activity}}" data-assets="../assets/daxiang/{{term}}/rabbit-watch/">
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M4 4h13a2 2 0 0 1 2 2v14H6a2 2 0 0 1-2-2V4Zm0 12c1-.7 2-1 4-1h11M8 4v7l2-1.5 2 1.5V4"/></symbol>
+<symbol id="i-ear" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 8q4 4 0 8m3-11q6 7 0 14"/></symbol>
+<symbol id="i-lens" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></symbol>
+<symbol id="i-track" viewBox="0 0 24 24"><ellipse cx="8" cy="10" rx="2.5" ry="7" transform="rotate(-17 8 10)"/><ellipse cx="16" cy="8" rx="2.5" ry="7" transform="rotate(10 16 8)"/><circle cx="11" cy="20" r="1.5"/><circle cx="16" cy="19" r="1.5"/></symbol>
+<symbol id="i-camera" viewBox="0 0 24 24"><path d="M3 7h4l2-3h6l2 3h4v13H3z"/><circle cx="12" cy="13" r="4"/></symbol>
+</defs></svg>
+<div class="page">
+<header><a class="back-link" href="{{catalogHref}}">‹ <span>课程目录</span></a><div class="settings"><button id="mute" aria-pressed="false" aria-label="静音" title="静音"><svg><use href="#i-ear"/></svg></button><label><input id="pinyin-toggle" type="checkbox" checked>拼音</label><button id="album-open"><svg><use href="#i-book"/></svg>观察册 <span id="album-count">0</span></button></div></header>
+<main><div class="mast"><div><div class="subject">一年级上册 <span>／</span> 第二单元</div><h1>{{heading}}</h1></div><div class="trail" aria-label="游戏进度"><span>找一找</span><i></i><span>看起跳</span><i></i><span>拍发现</span></div></div>
+<div class="game"><section class="stage-frame" aria-label="草地观察窗">
+<canvas id="stage" tabindex="0" aria-label="草地上的兔子。左右拖动或按方向键转动视角，点耳朵、后腿或尾巴。"></canvas>
+<img id="flat" hidden alt="草地中的兔子" draggable="false"><div class="frame-marks" aria-hidden="true"></div>
+<div class="mode"><i></i><span id="camera-mode">自由观察</span></div>
+<button id="reference-toggle" aria-pressed="false">看对照图</button>
+<button id="clue" aria-label="给我一个线索" title="给我一个线索">?</button><button id="marker" hidden></button>
+<div id="orbit"><button id="left" aria-label="向左转">↶</button><span>转个角度</span><button id="right" aria-label="向右转">↷</button></div>
+<div id="film" hidden><span id="film-pose"></span><span id="film-position"></span></div>
+</section>
+<section id="dock" aria-label="任务手记"><div class="task-top"><span class="task-icon"><svg><use href="#i-lens"/></svg></span><span id="step-label"></span><button id="play-voice" aria-label="听当前提示" title="听当前提示"><svg><use href="#i-ear"/></svg></button></div>
+<h2 id="task-title"></h2><p id="guide-text" aria-live="polite"></p>
+<div id="parts" hidden></div>
+<div id="timeline" hidden><div class="time-head"><strong>慢动作回放</strong><button id="playback"></button></div>
+<input id="scrub" type="range" min="0" max="100" step="1" value="0" aria-label="逐帧观察起跳">
+<div id="stops"></div></div><button id="main-action" class="primary"></button><button id="part-help" class="text-btn">用按钮找部位</button>
+</section></div></main>
+<dialog id="notes" aria-labelledby="album-title"><div class="album-head"><span><svg><use href="#i-book"/></svg> 我的观察册</span><button id="album-close" aria-label="合上观察册">×</button></div><h2 id="album-title">兔子观察卡</h2><div id="cards"></div><p id="album-status" role="status"></p><div class="album-actions"><button class="primary" id="again">再观察一次 ↻</button>{{nextLessonLink}}<a id="return-catalog" href="{{catalogHref}}">课程目录</a></div></dialog>
+</div><script>{{script}}</script></body></html>

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN" data-pinyin="on">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{{title}}</title>
+  <link rel="icon" href="data:,">
+  <style>{{activityStyle}}</style>
+</head>
+<body data-edition="daxiang" data-term="{{term}}" data-lesson="{{lesson}}" data-activity="{{activity}}">
+  <svg class="symbols" aria-hidden="true">
+    <symbol id="speaker" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4zM16 9q3 3 0 6m3-9q5 6 0 12"/></symbol>
+    <symbol id="quiet" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4zM17 9l5 6m0-6-5 6"/></symbol>
+    <symbol id="text-icon" viewBox="0 0 24 24"><path d="M4 5h16v13H9l-4 3v-3H4zM8 9h8m-8 5h5"/></symbol>
+    <symbol id="lens" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></symbol>
+    <symbol id="pencil" viewBox="0 0 24 24"><path d="m4 20 5-1L20 8l-4-4L5 15zM13 7l4 4"/></symbol>
+  </svg>
+  <main id="lab">
+    {{labHeader}}
+    <div class="lab-workspace">
+      <section class="experiment" aria-label="实验台">
+        {{labGuide}}
+        <div class="stage-frame">
+          <canvas id="stage" aria-label="天文实验台，可点选模型，也可使用下方同名按钮。"></canvas>
+          <div id="labels" aria-hidden="true"></div>
+          <section id="flat" aria-label="平面实验台" hidden>
+            <div class="flat-paper"><div class="flat-heading"><span>平面实验台</span><span id="flat-station"></span></div><div id="flat-content"></div></div>
+          </section>
+          <section id="worksheet" aria-labelledby="sheet-title" hidden>
+            <div class="sheet-head"><h2 id="sheet-title"></h2><button id="close-sheet" type="button" aria-label="收起手记">收起</button></div>
+            <div id="sheet-content"></div><p id="sheet-feedback" role="status" hidden></p>
+          </section>
+        </div>
+        <footer id="dock" aria-label="实验操作"><div id="stage-caption" hidden></div><div class="dock-row"><div id="choices"></div><button id="advance" class="primary" type="button" hidden></button></div></footer>
+      </section>
+      <aside id="notes">
+        <button type="button" id="notes-toggle" aria-controls="notes-body" aria-expanded="true"><svg class="icon" aria-hidden="true"><use href="#lens"/></svg><span data-reading="wǒ de fā xiàn">我的发现</span><span class="notes-total" id="notes-total"></span><b id="notes-arrow" aria-hidden="true">−</b></button>
+        <div id="notes-body"><div class="stamps"></div><p id="empty-note"></p><ol id="note-list"></ol>
+          <section class="words"><h2>点词听一听</h2><div class="word-row">{{wordButtons}}</div><p id="word-meaning" aria-live="polite" hidden></p></section>
+        </div>
+      </aside>
+    </div>
+    <p class="sr-only" id="live" role="status"></p>
+  </main>
+  <dialog id="summary-dialog" aria-labelledby="summary-title"><div class="dialog-inner">
+    <div class="dialog-top"><span id="summary-badge"></span><div><button class="small-button" id="dialog-listen" type="button">听提示</button><button class="small-button" id="dialog-mute" type="button">静音</button></div></div>
+    <h2 id="summary-title" tabindex="-1"></h2><div id="summary-result"></div>
+    <details id="dialog-text"><summary>文字文稿</summary><p id="dialog-copy"></p></details>
+    <div class="dialog-actions"><button id="inspect-again" type="button">再看实验台</button><button id="replay" type="button"></button><a id="return-catalog" href="{{catalogHref}}">回到目录</a>{{nextLessonLink}}</div>
+  </div><div id="confetti" aria-hidden="true"></div></dialog>
+  <script>{{script}}</script>
+</body>
+</html>

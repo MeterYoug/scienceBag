@@ -1,0 +1,52 @@
+{
+  "publisher": "大象出版社",
+  "volume": "科学 · 一年级上册",
+  "grade": "一年级", "gradePinyin": "yī nián jí",
+  "termLabel": "上册", "termPinyin": "shàng cè",
+  "units": [
+    {
+      "label": "体验单元", "title": "画蚂蚁", "page": 1,
+      "lessons": [
+        { "id": "dx-g1a-experience", "title": "画蚂蚁", "pinyin": "huà mǎ yǐ", "page": 1, "file": "dx-g1a-experience.html", "thumbnail": "draw-ant/worker-ant.webp" }
+      ]
+    },
+    {
+      "label": "第一单元", "title": "感官兄弟", "pinyin": "gǎn guān xiōng dì", "page": 5,
+      "lessons": [
+        { "id": "dx-g1a-1-1", "number": 1, "title": "辨别真假水果", "pinyin": "biàn bié zhēn jiǎ shuǐ guǒ", "page": 6, "activity": "fruit-detective", "file": "dx-g1a-1-1.html", "thumbnail": "senses/apple.webp" },
+        { "id": "dx-g1a-1-2", "number": 2, "title": "感官的本领", "pinyin": "gǎn guān de běn lǐng", "page": 10, "activity": "sense-lab", "file": "dx-g1a-1-2.html", "thumbnail": "senses/bell.webp" },
+        { "id": "dx-g1a-1-3", "number": 3, "title": "水果分享会", "pinyin": "shuǐ guǒ fēn xiǎng huì", "page": 14, "activity": "fruit-share", "file": "dx-g1a-1-3.html", "thumbnail": "senses/platter.webp" }
+      ]
+    },
+    {
+      "label": "第二单元", "title": "观察常见的动物", "pinyin": "guān chá cháng jiàn de dòng wù", "page": 19,
+      "lessons": [
+        { "id": "dx-g1a-2-1", "number": 1, "title": "观察兔子", "pinyin": "guān chá tù zi", "page": 20, "activity": "rabbit-watch", "file": "dx-g1a-2-1.html", "thumbnail": "field-notes/rabbit.webp" },
+        { "id": "dx-g1a-2-2", "number": 2, "title": "常见的动物", "pinyin": "cháng jiàn de dòng wù", "page": 24, "activity": "animal-tracks", "file": "dx-g1a-2-2.html", "thumbnail": "field-notes/snail.webp" },
+        { "id": "dx-g1a-2-3", "number": 3, "title": "我喜欢的动物", "pinyin": "wǒ xǐ huan de dòng wù", "page": 28, "activity": "animal-album", "file": "dx-g1a-2-3.html", "thumbnail": "field-notes/sparrow.webp" }
+      ]
+    },
+    {
+      "label": "第三单元", "title": "我在哪里", "pinyin": "wǒ zài nǎ lǐ", "page": 33,
+      "lessons": [
+        { "id": "dx-g1a-3-1", "number": 1, "title": "前后左右", "pinyin": "qián hòu zuǒ yòu", "page": 34, "activity": "body-directions", "file": "dx-g1a-3-1.html", "thumbnail": "field-notes/frog.webp" },
+        { "id": "dx-g1a-3-2", "number": 2, "title": "东南西北", "pinyin": "dōng nán xī běi", "page": 38, "activity": "campus-compass", "file": "dx-g1a-3-2.html", "thumbnail": "field-notes/compass.webp" },
+        { "id": "dx-g1a-3-3", "number": 3, "title": "太阳的位置变化", "pinyin": "tài yáng de wèi zhì biàn huà", "page": 42, "activity": "sun-path", "file": "dx-g1a-3-3.html", "thumbnail": "field-notes/sun-stick.webp" }
+      ]
+    },
+    {
+      "label": "第四单元", "title": "多变的月亮", "pinyin": "duō biàn de yuè liang", "page": 47,
+      "lessons": [
+        { "id": "dx-g1a-4-1", "number": 1, "title": "月亮什么样", "pinyin": "yuè liang shén me yàng", "page": 48, "activity": "moon-portrait", "file": "dx-g1a-4-1.html", "thumbnail": "field-notes/moon.webp" },
+        { "id": "dx-g1a-4-2", "number": 2, "title": "月亮“变脸”", "pinyin": "yuè liang biàn liǎn", "page": 52, "activity": "moon-calendar", "file": "dx-g1a-4-2.html", "thumbnail": "field-notes/moon-cards.webp" },
+        { "id": "dx-g1a-4-3", "number": 3, "title": "白天和夜晚", "pinyin": "bái tiān hé yè wǎn", "page": 56, "activity": "day-and-night", "file": "dx-g1a-4-3.html", "thumbnail": "field-notes/campus-night.webp" }
+      ]
+    },
+    {
+      "label": "反思单元", "title": "竺可桢的观察日记", "page": 61,
+      "lessons": [
+        { "id": "dx-g1a-reflection", "title": "竺可桢的观察日记", "pinyin": "zhú kě zhēn de guān chá rì jì", "page": 61, "activity": "field-diary", "file": "dx-g1a-reflection.html", "thumbnail": "field-notes/blossom.webp" }
+      ]
+    }
+  ]
+}

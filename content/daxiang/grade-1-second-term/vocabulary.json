@@ -1,0 +1,170 @@
+{
+  "water-temperature": [
+    {
+      "cue": "wordTemp",
+      "text": "温度",
+      "pinyin": "wēn dù"
+    },
+    {
+      "cue": "wordMeasure",
+      "text": "测量",
+      "pinyin": "cè liáng"
+    }
+  ],
+  "water-wheel": [
+    {
+      "cue": "wordAxle",
+      "text": "轮轴",
+      "pinyin": "lún zhóu"
+    },
+    {
+      "cue": "wordDesign",
+      "text": "设计",
+      "pinyin": "shè jì"
+    }
+  ],
+  "water-race": [
+    {
+      "cue": "wordLevel",
+      "text": "水位",
+      "pinyin": "shuǐ wèi"
+    },
+    {
+      "cue": "wordCompare",
+      "text": "比较",
+      "pinyin": "bǐ jiào"
+    }
+  ],
+  "water-features": [
+    {
+      "cue": "wordClear",
+      "text": "透明",
+      "pinyin": "tòu míng"
+    },
+    {
+      "cue": "wordFeature",
+      "text": "特征",
+      "pinyin": "tè zhēng"
+    }
+  ],
+  "air-in-bottle": [
+    {
+      "cue": "wordAir",
+      "text": "空气",
+      "pinyin": "kōng qì"
+    },
+    {
+      "cue": "wordEvidence",
+      "text": "证据",
+      "pinyin": "zhèng jù"
+    }
+  ],
+  "air-hunt": [
+    {
+      "cue": "wordFlow",
+      "text": "流动",
+      "pinyin": "liú dòng"
+    },
+    {
+      "cue": "wordCollect",
+      "text": "收集",
+      "pinyin": "shōu jí"
+    }
+  ],
+  "air-features": [
+    {
+      "cue": "wordGas",
+      "text": "气体",
+      "pinyin": "qì tǐ"
+    },
+    {
+      "cue": "wordShape",
+      "text": "形状",
+      "pinyin": "xíng zhuàng"
+    }
+  ],
+  "wheat-watch": [
+    {
+      "cue": "wordEar",
+      "text": "麦穗",
+      "pinyin": "mài suì"
+    },
+    {
+      "cue": "wordLens",
+      "text": "放大镜",
+      "pinyin": "fàng dà jìng"
+    }
+  ],
+  "plant-features": [
+    {
+      "cue": "wordDescribe",
+      "text": "描述",
+      "pinyin": "miáo shù"
+    },
+    {
+      "cue": "wordSerrated",
+      "text": "锯齿",
+      "pinyin": "jù chǐ"
+    }
+  ],
+  "plant-id": [
+    {
+      "cue": "wordGuide",
+      "text": "图鉴",
+      "pinyin": "tú jiàn"
+    },
+    {
+      "cue": "wordIdentify",
+      "text": "识别",
+      "pinyin": "shí bié"
+    }
+  ],
+  "magnet-test": [
+    {
+      "cue": "wordMagnet",
+      "text": "磁铁",
+      "pinyin": "cí tiě"
+    },
+    {
+      "cue": "wordPredict",
+      "text": "预测",
+      "pinyin": "yù cè"
+    }
+  ],
+  "magnet-gap": [
+    {
+      "cue": "wordDistance",
+      "text": "距离",
+      "pinyin": "jù lí"
+    },
+    {
+      "cue": "wordAttract",
+      "text": "吸引",
+      "pinyin": "xī yǐn"
+    }
+  ],
+  "magnet-play": [
+    {
+      "cue": "wordRoute",
+      "text": "路线",
+      "pinyin": "lù xiàn"
+    },
+    {
+      "cue": "wordTest",
+      "text": "测试",
+      "pinyin": "cè shì"
+    }
+  ],
+  "sky-tools": [
+    {
+      "cue": "wordScope",
+      "text": "望远镜",
+      "pinyin": "wàng yuǎn jìng"
+    },
+    {
+      "cue": "wordRadio",
+      "text": "射电",
+      "pinyin": "shè diàn"
+    }
+  ]
+}

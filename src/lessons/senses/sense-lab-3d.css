@@ -1,0 +1,32 @@
+.sample-anchor {--rise: 0}
+.sample-anchor.active > span {background: var(--accent-dark); box-shadow: 0 0 0 2px #a4c5b4}
+#label-banana > span {transform: translate(-50%,0)}
+.stamp {display: flex; align-items: center; justify-content: center; gap: 3px}
+.stamp:last-child {grid-column: 1/-1; justify-self: center; width: calc(50% - 2px)}
+.sticker.paired {background: var(--accent-soft)}
+.sticker.paired::after {content: "✓"; color: var(--accent-dark)}
+.safety-note {padding: 7px 9px; border-radius: 6px; border-left: 3px solid #84a993; background: var(--accent-soft); color: var(--accent-dark)}
+#stage-card {padding: 8px 10px; border-radius: 7px; background: var(--surface); font-size: var(--text-body)}
+#card-title {margin-right: 8px; color: var(--accent-dark); font-size: var(--text-small)}
+#stage-card.safety {background: #f7ecd1; color: #654916}
+#stage-card.safety strong {color: inherit}
+#summary-list {display: grid; gap: 5px; padding: 0; margin: 0; list-style: none}
+#summary-list li {display: flex; align-items: center; gap: 12px; padding: 7px 10px; background: var(--surface); border-radius: 7px; font-size: var(--text-small)}
+#summary-list b {display: inline-flex; align-items: center; gap: 5px; min-width: 70px}
+.flat-samples.single {grid-template-columns: minmax(0, 1fr); max-width: 250px; margin-inline: auto}
+.flat-samples button {gap: 3px}
+.flat-samples [data-flat] {touch-action: manipulation}
+.flat-samples .item-name {font-size: var(--text-small)}
+.mystery-box {display: grid; place-items: center; width: 96px; height: 78px; margin: 12px; border: 3px solid #994b21;
+  border-top: 12px solid #d76924; border-radius: 8px; box-shadow: 0 5px 0 #ac7548; background: #f5b851; color: #864719; font: 800 42px/1 Georgia,serif}
+body[data-phase="finish"] .flat-samples img {height: clamp(48px,10vh,92px)}
+@media (max-width:600px) {
+  #dock #match-controls {display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); width: 100%}
+}
+@media (max-width:760px) {
+  .sample-anchor > span {padding-inline: 5px}
+  #label-sponge > span {transform: translate(-50%,0)}
+}
+@media (max-width:359px) {
+  .sample-anchor > span {padding-inline: 4px}
+}

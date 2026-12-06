@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN" data-pinyin="on">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{{title}}</title>
+  <link rel="icon" href="data:,">
+  <style>{{activityStyle}}</style>
+</head>
+<body data-edition="daxiang" data-term="{{term}}" data-lesson="{{lesson}}" data-activity="sense-lab">
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="speaker" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4zM16 9q3 3 0 6m3-9q5 6 0 12"/></symbol>
+    <symbol id="quiet" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4zM17 9l5 6m0-6-5 6"/></symbol>
+    <symbol id="text-icon" viewBox="0 0 24 24"><path d="M4 5h16v13H9l-4 3v-3H4zM8 9h8m-8 5h5"/></symbol>
+    <symbol id="lens" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></symbol>
+    <symbol id="pencil" viewBox="0 0 24 24"><path d="m4 20 5-1L20 8l-4-4L5 15zM13 7l4 4"/></symbol>
+  </svg>
+  <main id="lab">
+    {{labHeader}}
+    <div class="lab-workspace">
+      <section class="experiment" aria-label="实验台">
+        {{labGuide}}
+        <div class="stage-frame">
+          <canvas id="stage" aria-label="感官探索实验台。可以点器材、按住海绵，也可以用下方按钮完成各站。"></canvas>
+          <div id="labels" aria-hidden="true">
+            <span class="sample-anchor shown" id="label-bell"><span data-reading="shén mì shēng yīn hé">神秘声音盒</span></span>
+            <span class="sample-anchor shown" id="label-sponge"><span data-reading="lán sè hǎi mián">蓝色海绵</span></span>
+            <span class="sample-anchor shown" id="label-orange"><span data-reading="xiān chéng pí">鲜橙皮</span></span>
+            <span class="sample-anchor shown" id="label-banana"><span data-reading="xiāng jiāo xiǎo sháo">香蕉小勺</span></span>
+          </div>
+          <svg id="hand" viewBox="0 0 64 64" aria-hidden="true">
+            <path d="M23 37V13c0-5 7-5 7 0v14c2-4 7-3 7 1 3-3 7-1 7 3 3-2 7 0 7 4v7c0 9-6 15-15 15h-4c-7 0-11-4-15-10l-7-12c-2-4 2-7 5-4z" fill="#fff8e9" stroke="#42372c" stroke-width="3"/>
+            <circle cx="26" cy="12" r="8" fill="none" stroke="#d97529" stroke-width="2.5"/>
+          </svg>
+          <section id="flat" aria-label="平面实验台" hidden>
+            <div class="flat-paper">
+              <div class="flat-heading"><span>平面实验台</span><span id="flat-station"></span></div>
+              <div class="flat-samples">
+                <button type="button" data-flat="bell"><span class="mystery-box" aria-hidden="true">?</span><img alt="木柄黄铜小铃" hidden><span class="item-name">神秘声音盒</span></button>
+                <button type="button" data-flat="sponge"><img alt="有许多小孔的蓝色海绵"><span class="item-name">蓝色海绵</span></button>
+                <button type="button" data-flat="orange"><img alt="鲜橙和剥开的橙皮"><span class="item-name">鲜橙皮</span></button>
+                <button type="button" data-flat="banana"><img alt="切片香蕉和儿童小勺"><span class="item-name">香蕉小勺</span></button>
+              </div>
+              <p id="flat-observation"></p>
+            </div>
+          </section>
+          <div id="float-layer" aria-hidden="true"></div>
+        </div>
+        <footer id="dock" aria-label="实验操作">
+          <div id="stage-card" aria-live="polite" aria-atomic="true" hidden><strong id="card-title"></strong><span id="card-text"></span></div>
+          <div class="dock-row">
+            <div class="choices" id="listen-controls">
+              <button type="button" data-act="playSound" class="primary"><span aria-hidden="true">♫</span><span data-reading="tīng shén mì shēng yīn">听神秘声音</span></button>
+              <button type="button" data-act="showCaption" aria-expanded="false" aria-controls="stage-card"><span data-reading="kàn shēng yīn xiàn suǒ">看声音线索</span></button>
+              <button type="button" data-act="guessRing" hidden><span data-reading="líng shēng">铃声</span></button>
+              <button type="button" data-act="guessTalk" hidden><span data-reading="shuō huà shēng">说话声</span></button>
+            </div>
+            <button type="button" data-act="ringBell" hidden><span aria-hidden="true">♫</span><span data-reading="yáo yi yáo xiǎo líng">摇一摇小铃</span></button>
+            <div class="choices" id="sponge-controls" hidden>
+              <button type="button" data-act="lookColor"><span aria-hidden="true">👀</span><span data-reading="kàn yán sè">看颜色</span></button>
+              <button type="button" data-act="pressSponge"><span aria-hidden="true">✋</span><span data-reading="àn yi àn">按一按</span></button>
+            </div>
+            <div class="choices" id="food-controls" hidden>
+              <button type="button" data-act="smellOrange"><span aria-hidden="true">👃</span><span data-reading="wén chéng pí">闻橙皮</span></button>
+              <button type="button" data-act="tasteBanana"><span aria-hidden="true">👅</span><span data-reading="cháng xiāng jiāo">尝香蕉</span></button>
+            </div>
+            <div class="choices" id="match-controls" role="group" aria-label="选择感官" hidden></div>
+            <button id="advance" type="button" class="primary" hidden></button>
+          </div>
+        </footer>
+      </section>
+      <aside id="notes">
+        <button type="button" id="notes-toggle" aria-controls="notes-body" aria-expanded="true"><svg class="icon" aria-hidden="true"><use href="#lens"/></svg><span data-reading="wǒ de fā xiàn">我的发现</span><span class="notes-total" id="notes-total"></span><b id="notes-arrow" aria-hidden="true">−</b></button>
+        <div id="notes-body">
+          <div class="stamps" aria-label="五种感官印章"></div>
+          <p id="empty-note">先听听神秘声音盒，再把你的发现贴在这里。</p>
+          <ol id="note-list"></ol>
+          <section class="words"><h2>点词听一听</h2><div class="word-row">{{wordButtons}}</div><p id="word-meaning" aria-live="polite" hidden></p></section>
+        </div>
+      </aside>
+    </div>
+    <p class="sr-only" id="live" role="status"></p>
+  </main>
+  <dialog id="summary-dialog" aria-labelledby="summary-title">
+    <div class="dialog-inner">
+      <div class="dialog-top"><span id="summary-badge">五感探索完成</span><div><button class="small-button" id="dialog-listen" type="button">听提示</button><button class="small-button" id="dialog-mute" type="button">静音</button></div></div>
+      <h2 id="summary-title" tabindex="-1" data-reading="wǔ zhǒng gǎn guān dōu yǒu běn lǐng">五种感官都有本领</h2>
+      <ul id="summary-list"></ul>
+      <p class="safety-note">到校园里看看树叶、听听鸟叫，站稳了再观察。</p>
+      <details id="dialog-text"><summary>文字文稿</summary><p id="dialog-copy"></p></details>
+      <div class="dialog-actions">
+        <button id="inspect-again" type="button">再看实验台</button><button id="replay" type="button">↺ 再试一次</button>
+        <a id="return-catalog" href="{{catalogHref}}">回到目录</a>{{nextLessonLink}}
+      </div>
+    </div>
+    <div id="confetti" aria-hidden="true"></div>
+  </dialog>
+  <script>{{script}}</script>
+</body>
+</html>

@@ -1,0 +1,262 @@
+{
+  "edition": "2022年版课程标准修订",
+  "source": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3908f76e-f017-4002-b675-3007005d3b9a.t/zh-CN/1772437173628/transcode/image/5.jpg",
+  "units": [
+    {
+      "title": "了解天气",
+      "page": 1,
+      "review": 13,
+      "lessons": [
+        {
+          "title": "各种各样的天气",
+          "page": 2,
+          "question": "哪些现象能帮你描述天气？",
+          "trials": [
+            {
+              "action": "观察雨天",
+              "model": "weather.rain",
+              "observation": "液态的雨滴落向地面。"
+            },
+            {
+              "action": "观察雪天",
+              "model": "weather.snow",
+              "observation": "降落的是雪花。"
+            }
+          ],
+          "claim": "可以根据降水的样子描述天气。",
+          "foil": "只要天空有云就一定下雪。"
+        },
+        {
+          "title": "天气与生活",
+          "page": 6,
+          "question": "校园里什么时候适合准备雨具？",
+          "trials": [
+            {
+              "action": "观察雨滴",
+              "model": "weather.rain",
+              "observation": "雨水会把衣物和路面打湿。"
+            },
+            {
+              "action": "查看雨具",
+              "model": "umbrella",
+              "observation": "张开的伞面可以挡雨。"
+            }
+          ],
+          "claim": "出门前看天气有助于选择用品。",
+          "foil": "每天的天气相同，用品也不用考虑。"
+        },
+        {
+          "title": "自然日记",
+          "page": 10,
+          "question": "当天没下雨也要留下记录吗？",
+          "trials": [
+            {
+              "action": "读空雨量筒",
+              "model": "rainGauge.zero",
+              "observation": "这次读数为零。"
+            },
+            {
+              "action": "读有水的筒",
+              "model": "rainGauge.low",
+              "observation": "另一天积有一段水柱。"
+            }
+          ],
+          "claim": "按时记下有雨和无雨的情况。",
+          "foil": "只记下雨的日子就足以还原每天的天气。"
+        }
+      ]
+    },
+    {
+      "title": "太阳 月亮 四季",
+      "page": 16,
+      "review": 29,
+      "lessons": [
+        {
+          "title": "太阳升起来了",
+          "page": 17,
+          "question": "怎样用影子记录白天的变化？",
+          "trials": [
+            {
+              "action": "观察早晨",
+              "model": "shadow.morning",
+              "observation": "立杆一侧留下较长的影子。"
+            },
+            {
+              "action": "观察正午",
+              "model": "shadow.noon",
+              "observation": "同一立杆的影子变短。"
+            }
+          ],
+          "claim": "太阳在天空中的位置变化，影子也会变。",
+          "foil": "立杆没动，影子就一定不动。"
+        },
+        {
+          "title": "月亮",
+          "page": 21,
+          "question": "隔几天再看，月亮亮面的外形一样吗？",
+          "trials": [
+            {
+              "action": "观察弯月",
+              "model": "phase.crescent",
+              "observation": "可见的亮面像弯弯的眉毛。"
+            },
+            {
+              "action": "观察满月",
+              "model": "phase.full",
+              "observation": "可见亮面接近圆形。"
+            }
+          ],
+          "claim": "我们看到的月亮亮面会变化。",
+          "foil": "月球本身一会儿变成球一会儿变成弯钩。"
+        },
+        {
+          "title": "春夏秋冬",
+          "page": 24,
+          "question": "同一棵落叶树在不同季节有什么线索？",
+          "trials": [
+            {
+              "action": "观察春树",
+              "model": "tree.spring",
+              "observation": "枝头有新生的叶芽。"
+            },
+            {
+              "action": "观察冬树",
+              "model": "tree.winter",
+              "observation": "树上多数叶片已经脱落。"
+            }
+          ],
+          "claim": "可以用植物的变化记录季节。",
+          "foil": "同一棵树在四季的样子总是完全相同。"
+        }
+      ]
+    },
+    {
+      "title": "观察小动物",
+      "page": 32,
+      "review": 49,
+      "lessons": [
+        {
+          "title": "蚂蚁",
+          "page": 33,
+          "question": "从侧面看，蚂蚁的足长在哪里？",
+          "trials": [
+            {
+              "action": "数头胸腹",
+              "model": "ant",
+              "observation": "身体分成头、胸、腹。"
+            },
+            {
+              "action": "转看三对足",
+              "model": "ant.side",
+              "observation": "六条足都连在胸部。"
+            }
+          ],
+          "claim": "蚂蚁有三对足，着生在胸部。",
+          "foil": "蚂蚁的足都长在腹部末端。"
+        },
+        {
+          "title": "蜗牛",
+          "page": 40,
+          "question": "蜗牛靠什么贴着地面爬？",
+          "trials": [
+            {
+              "action": "查看螺壳",
+              "model": "snail",
+              "observation": "背部有盘旋的壳。"
+            },
+            {
+              "action": "查看足部",
+              "model": "snailview",
+              "observation": "身体下方的腹足贴着表面。"
+            }
+          ],
+          "claim": "蜗牛用腹足爬行。",
+          "foil": "蜗牛用壳像轮子一样滚动。"
+        },
+        {
+          "title": "动物的感知本领",
+          "page": 46,
+          "question": "动物怎样发现身旁的变化？",
+          "trials": [
+            {
+              "action": "观察兔耳",
+              "model": "rabbit",
+              "observation": "长耳能转向声音传来的方向。"
+            },
+            {
+              "action": "观察猫须",
+              "model": "cat",
+              "observation": "脸部两侧伸着长胡须，能帮助感知接触。"
+            }
+          ],
+          "claim": "不同感觉器官获得不同信息。",
+          "foil": "动物只能用眼睛发现周围变化。"
+        }
+      ]
+    },
+    {
+      "title": "从自然世界到人工世界",
+      "page": 52,
+      "review": 66,
+      "lessons": [
+        {
+          "title": "离不开的自然世界",
+          "page": 53,
+          "question": "哪些生活材料来自自然界？",
+          "trials": [
+            {
+              "action": "寻找树木",
+              "model": "tree",
+              "observation": "树木能提供木材。"
+            },
+            {
+              "action": "观察岩石",
+              "model": "rocks",
+              "observation": "岩石可用作建筑材料。"
+            }
+          ],
+          "claim": "生活中的许多材料来自自然界。",
+          "foil": "造房用的所有材料都凭空产生。"
+        },
+        {
+          "title": "不断发展的人工产品",
+          "page": 58,
+          "question": "怎样比较两种计时用品？",
+          "trials": [
+            {
+              "action": "翻转沙漏",
+              "model": "hourglass",
+              "observation": "沙粒流完对应一段时间。"
+            },
+            {
+              "action": "看石英钟",
+              "model": "clock.quartz",
+              "observation": "指针在带刻度的盘面上指示时间。"
+            }
+          ],
+          "claim": "不同计时产品能满足不同需要。",
+          "foil": "能计时的工具都必须用沙。"
+        },
+        {
+          "title": "我们的创意",
+          "page": 62,
+          "question": "用一张纸怎样做出能支撑的结构？",
+          "trials": [
+            {
+              "action": "搭平纸桥",
+              "model": "bridge.flat",
+              "observation": "平放纸面承载时容易下弯。"
+            },
+            {
+              "action": "搭折纸桥",
+              "model": "bridge.fold",
+              "observation": "折出棱的桥面更能支撑。"
+            }
+          ],
+          "claim": "可以改变材料的结构来实现创意。",
+          "foil": "必须换成金属才能让结构改变。"
+        }
+      ]
+    }
+  ]
+}

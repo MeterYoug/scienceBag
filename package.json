@@ -1,0 +1,23 @@
+{
+  "name": "science-bag",
+  "version": "0.1.0",
+  "private": true,
+  "description": "本地离线小学科学互动书包",
+  "type": "module",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "build": "node scripts/build.mjs",
+    "package:student": "python scripts/package-student.py",
+    "verify": "node scripts/verify.mjs",
+    "preview": "python -m http.server 4173 --bind 127.0.0.1 --directory dist"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/three": "0.187.0",
+    "esbuild": "0.28.2",
+    "pinyin-pro": "3.29.5",
+    "typescript": "5.9.3"
+  }
+}

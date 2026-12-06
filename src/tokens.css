@@ -1,0 +1,168 @@
+/* ==========================================================================
+   ScienceBag Unified Design Tokens — 「阳光科学书桌」
+   60-30-10 绘本级克制配色 / 圆润字体与拼音层级 / 8px 基准节奏
+   ========================================================================== */
+
+:root {
+  color-scheme: light;
+
+  /* ---------- 60% 护眼暖纸基底 ---------- */
+  --sb-ground: #f6f4ec;
+  --sb-desk: #ece9de;
+  --sb-card: #ffffff;
+  --sb-paper: #fffdf7;
+  --sb-paper-left: #faf7ee;
+  --sb-surface-warm: #f2efe6;
+  --sb-surface-soft: #ebe6d9;
+  --sb-line: #ddd8ca;
+  --sb-line-strong: #c6bfb0;
+  --sb-scene: #f3efe2;
+  --sb-ground-light: #dfd4ba;
+  --sb-glass: rgb(255 255 255 / 92%);
+  --sb-disabled: #d8d3c5;
+  --sb-paper-dots: radial-gradient(rgb(76 94 72 / 11%) 1px, transparent 1px);
+  --sb-dot-size: 16px 16px;
+  --sb-sunlight: radial-gradient(ellipse at 68% 25%, rgb(255 245 212 / 75%), transparent 68%);
+
+  /* ---------- 30% 清晰墨色与结构松青 ---------- */
+  --sb-ink: #1b2f33;
+  --sb-muted: #56686b;
+  --sb-teal: #1e605b;
+  --sb-teal-dark: #144743;
+  --sb-teal-soft: #e5f1ee;
+  --sb-teal-ring: #89b7ae;
+
+  /* ---------- 10% 唯一主行动色与语义点缀 ---------- */
+  --sb-cta: #e4681c;
+  --sb-cta-hover: #cf5710;
+  --sb-cta-edge: #a94208;
+  --sb-cta-soft: #fff1e6;
+
+  --sb-success: #2a8452;
+  --sb-success-soft: #e6f5ec;
+  --sb-success-line: #9bd1b3;
+  --sb-gold: #cf8f1b;
+  --sb-gold-soft: #fdf4dc;
+  --sb-gold-ink: #77500d;
+  --sb-flower: #d4486a;
+  --sb-marigold: #f39c2b;
+  --sb-flower-paper: #fff8ee;
+  --sb-flower-fill: linear-gradient(90deg, var(--sb-marigold), var(--sb-flower));
+  --sb-warn: #b4691e;
+  --sb-focus: #1d5fa7;
+
+  /* ---------- 字体族与 5 级字号阶梯 ---------- */
+  --sb-font-sans: "PingFang SC", "HarmonyOS Sans SC", "MiSans", "Microsoft YaHei UI", "Microsoft YaHei", system-ui, sans-serif;
+  --sb-text-hero: clamp(1.85rem, 3.4vw, 3rem);
+  --sb-text-title: clamp(1.32rem, 2.2vw, 1.85rem);
+  --sb-text-heading: 1.25rem;
+  --sb-text-body: 1rem;
+  --sb-text-note: 0.9375rem;
+  --sb-text-small: 0.84rem;
+  --sb-text-xs: 0.78rem;
+  --sb-ruby: 0.54em;
+  --sb-title-ruby: 0.4em;
+  --sb-ruby-gap: 0.1em;
+
+  /* ---------- 圆角与阴影阶梯（8px 节奏） ---------- */
+  --sb-radius-xl: 22px;
+  --sb-radius-stage: 24px;
+  --sb-radius-panel: 20px;
+  --sb-radius-bar: 18px;
+  --sb-radius-action: 15px;
+  --sb-radius-lg: 16px;
+  --sb-radius-md: 12px;
+  --sb-radius-sm: 10px;
+  --sb-radius-pill: 999px;
+
+  --sb-shadow-bar: 0 4px 14px rgba(27, 47, 51, 0.05);
+  --sb-shadow-card: 0 14px 36px rgba(27, 47, 51, 0.07), 0 2px 6px rgba(27, 47, 51, 0.04);
+  --sb-shadow-float: 0 10px 24px rgba(27, 47, 51, 0.11);
+  --sb-shadow-cta: 0 4px 0 var(--sb-cta-edge), 0 10px 20px rgba(228, 104, 28, 0.24);
+  --sb-shadow-pressed: 0 2px 0 var(--sb-cta-edge);
+  --sb-shadow-teal: 0 3px 0 var(--sb-teal-dark);
+
+  --sb-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --sb-tap-min: 44px;
+  --sb-max-w: min(1760px, calc(100% - 48px));
+
+  /* ---------- 兼容既有语义变量映射（无缝承接现有样式） ---------- */
+  --ink: var(--sb-ink);
+  --muted: var(--sb-muted);
+  --ground: var(--sb-ground);
+  --paper: var(--sb-card);
+  --surface: var(--sb-surface-warm);
+  --line: var(--sb-line);
+  --accent: var(--sb-teal);
+  --accent-dark: var(--sb-teal-dark);
+  --accent-soft: var(--sb-teal-soft);
+  --sun: #f3c85c;
+  --focus: var(--sb-focus);
+  --shadow: var(--sb-shadow-card);
+  --ease: var(--sb-ease);
+  --text-small: var(--sb-text-small);
+  --text-body: var(--sb-text-body);
+  --text-heading: var(--sb-text-heading);
+
+  font-family: var(--sb-font-sans);
+  font-size: 16px;
+  line-height: 1.5;
+  font-variant-numeric: tabular-nums;
+  color: var(--sb-ink);
+  background-color: var(--sb-ground);
+}
+
+/* 柔和暖纸点阵背景辅助 */
+.sb-paper-bg {
+  background-color: var(--sb-ground);
+  background-image: var(--sb-paper-dots);
+  background-size: var(--sb-dot-size);
+}
+
+/* 统一拼音层级治理：不粘连、不撑散按钮字距 */
+ruby {
+  ruby-align: center;
+  ruby-position: over;
+}
+ruby + ruby {
+  margin-inline-start: var(--sb-ruby-gap);
+}
+rt {
+  color: var(--sb-muted);
+  font-size: var(--sb-ruby);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: 0.02em;
+}
+html[data-pinyin="off"] rt {
+  display: none !important;
+}
+html[data-pinyin="off"] ruby + ruby { margin-inline-start: 0; }
+:where(h1, h2) rt { font-size: var(--sb-title-ruby); }
+:where(button, a, label)[aria-pressed="true"] rt { color: inherit; }
+
+@keyframes sb-voice-pulse {
+  50% { box-shadow: var(--sb-shadow-pressed), 0 0 0 5px var(--sb-cta-soft); }
+}
+
+:focus-visible {
+  outline: 3px solid var(--sb-focus);
+  outline-offset: 2px;
+}
+
+/* 桌面大屏自适应护眼字号阶梯（1440px 以下保持 16px，大屏整体舒展不显小） */
+@media (min-width: 1600px) {
+  :root { font-size: 18px; }
+}
+@media (min-width: 2100px) {
+  :root { font-size: 20px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-iteration-count: 1 !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

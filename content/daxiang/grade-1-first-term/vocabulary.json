@@ -1,0 +1,58 @@
+{
+  "draw-ant": [
+    { "cue": "wordObserve", "text": "观察", "pinyin": "guān chá" },
+    { "cue": "wordRecord", "text": "记录", "pinyin": "jì lù" }
+  ],
+  "fruit-detective": [
+    { "cue": "wordModel", "text": "模型", "pinyin": "mó xíng" },
+    { "cue": "wordEvidence", "text": "证据", "pinyin": "zhèng jù" }
+  ],
+  "sense-lab": [
+    { "cue": "wordSense", "text": "感官", "pinyin": "gǎn guān" },
+    { "cue": "wordSkin", "text": "皮肤", "pinyin": "pí fū" }
+  ],
+  "fruit-share": [
+    { "cue": "wordFeature", "text": "特征", "pinyin": "tè zhēng" },
+    { "cue": "wordDescribe", "text": "描述", "pinyin": "miáo shù" }
+  ],
+  "rabbit-watch": [
+    { "cue": "wordFeature", "text": "特征", "pinyin": "tè zhēng" },
+    { "cue": "wordObserve", "text": "观察", "pinyin": "guān chá" }
+  ],
+  "animal-tracks": [
+    { "cue": "wordFin", "text": "鳍", "pinyin": "qí" },
+    { "cue": "wordQuestion", "text": "提问", "pinyin": "tí wèn" }
+  ],
+  "animal-album": [
+    { "cue": "wordClue", "text": "线索", "pinyin": "xiàn suǒ" },
+    { "cue": "wordDescribe", "text": "描述", "pinyin": "miáo shù" }
+  ],
+  "body-directions": [
+    { "cue": "wordLeft", "text": "左边", "pinyin": "zuǒ bian" },
+    { "cue": "wordPosition", "text": "位置", "pinyin": "wèi zhì" }
+  ],
+  "campus-compass": [
+    { "cue": "wordEast", "text": "东方", "pinyin": "dōng fāng" },
+    { "cue": "wordNorth", "text": "北方", "pinyin": "běi fāng" }
+  ],
+  "sun-path": [
+    { "cue": "wordNoon", "text": "正午", "pinyin": "zhèng wǔ" },
+    { "cue": "wordHorizon", "text": "地平线", "pinyin": "dì píng xiàn" }
+  ],
+  "moon-portrait": [
+    { "cue": "wordOutline", "text": "轮廓", "pinyin": "lún kuò" },
+    { "cue": "wordCompare", "text": "比较", "pinyin": "bǐ jiào" }
+  ],
+  "moon-calendar": [
+    { "cue": "wordPhase", "text": "月相", "pinyin": "yuè xiàng" },
+    { "cue": "wordLunar", "text": "农历", "pinyin": "nóng lì" }
+  ],
+  "day-and-night": [
+    { "cue": "wordNight", "text": "夜晚", "pinyin": "yè wǎn" },
+    { "cue": "wordForage", "text": "觅食", "pinyin": "mì shí" }
+  ],
+  "field-diary": [
+    { "cue": "wordDiary", "text": "观察日记", "pinyin": "guān chá rì jì" },
+    { "cue": "wordEvidence", "text": "证据", "pinyin": "zhèng jù" }
+  ]
+}

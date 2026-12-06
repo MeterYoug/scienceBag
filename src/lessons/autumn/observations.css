@@ -1,0 +1,31 @@
+/* The observation camera is shared by the workbench and the dedicated 3D lessons. */
+.model-stage, .stage-frame { isolation: isolate; }
+.field-camera, .field-album { color: var(--sb-ink); font-family: var(--sb-font-sans); }
+.field-camera {
+  grid-column: 1/-1; display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+  padding: 10px clamp(10px,2vw,24px); background: var(--sb-surface-warm); border-top: 1px solid var(--sb-line);
+}
+.field-camera > span { flex: 1 1 135px; font-size: var(--sb-text-note); font-weight: 650; line-height: 1.6; }
+.field-camera small { font-size: var(--sb-text-small); color: var(--sb-muted); }
+.field-camera small:empty { display: none; }
+.field-camera button, .field-album button {
+  min-width: var(--sb-tap-min); min-height: var(--sb-tap-min); border-radius: var(--sb-radius-md); padding: 5px 14px;
+  background: var(--sb-card); border: 1px solid var(--sb-line-strong); color: var(--sb-teal-dark);
+  font: 700 var(--sb-text-note)/1.5 var(--sb-font-sans); cursor: pointer;
+}
+.field-camera button:first-of-type { color: var(--sb-card); background: var(--sb-teal); border-color: var(--sb-teal); }
+.field-camera button:first-of-type rt { color: inherit; }
+.field-camera button:disabled { opacity: .5; cursor: default; }
+.field-album { width: min(640px,94vw); max-height: 86dvh; overflow: auto; padding: clamp(16px,3vw,32px); border: 1px solid var(--sb-line); border-radius: var(--sb-radius-panel); background: var(--sb-paper); box-shadow: var(--sb-shadow-card); }
+.field-album::backdrop { background: color-mix(in srgb,var(--sb-ink) 68%,transparent); }
+.field-album h2 { margin: 0 0 14px; font-size: var(--sb-text-title); }
+.observation-pair { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px; margin-bottom: 14px; }
+.observation-pair figure { margin: 0; background: var(--sb-card); border: 1px solid var(--sb-line); border-radius: var(--sb-radius-md); padding: 10px; min-width: 0; }
+.observation-pair img { width: 100%; height: auto; max-height: 170px; object-fit: contain; background: var(--sb-surface-warm); border-radius: 6px; }
+.observation-pair h3 { margin: 0 0 8px; font-size: var(--sb-text-body); }
+.observation-pair figcaption { font-size: var(--sb-text-note); line-height: 1.65; margin: 7px 0; }
+.motion-strip, .sun-dial { display: flex; align-items: center; justify-content: center; gap: 12px; color: var(--sb-teal-dark); }
+.motion-strip input, .sun-dial input { height: var(--sb-tap-min); accent-color: var(--sb-teal); }
+.motion-strip input { max-width: 55%; }
+[data-renderer=flat] .motion-strip { display: none; }
+.sun-dial input { width: min(62%,270px); }

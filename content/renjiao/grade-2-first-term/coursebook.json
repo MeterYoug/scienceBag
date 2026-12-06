@@ -1,0 +1,262 @@
+{
+  "edition": "2022年版课程标准修订",
+  "source": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4fefad7e-ded1-4b6e-8798-4c53f7d18fd3.t/zh-CN/1787020651608/transcode/image/5.jpg",
+  "units": [
+    {
+      "title": "植物的生长",
+      "page": 1,
+      "review": 14,
+      "lessons": [
+        {
+          "title": "养植物",
+          "page": 2,
+          "question": "种子到幼苗，先记录到了什么？",
+          "trials": [
+            {
+              "action": "查看萌发",
+              "model": "beans.sprout",
+              "observation": "种皮裂开，小根伸出。"
+            },
+            {
+              "action": "查看幼苗",
+              "model": "seedling.two",
+              "observation": "幼苗长出叶片。"
+            }
+          ],
+          "claim": "按日期观察能留下生长过程。",
+          "foil": "只记录最后一天就能看清全过程。"
+        },
+        {
+          "title": "谁的植物长得好",
+          "page": 7,
+          "question": "比较两盆同种幼苗，哪些线索值得记？",
+          "trials": [
+            {
+              "action": "观察绿苗",
+              "model": "seedling.green",
+              "observation": "叶片绿色，茎直立。"
+            },
+            {
+              "action": "观察萎蔫苗",
+              "model": "seedling.wilt",
+              "observation": "叶片下垂。"
+            }
+          ],
+          "claim": "比较时记录叶色和挺立程度。",
+          "foil": "只凭花盆颜色判断长势。"
+        },
+        {
+          "title": "土壤中的动植物",
+          "page": 10,
+          "question": "扒开表面的落叶能发现哪些生命线索？",
+          "trials": [
+            {
+              "action": "查看落叶层",
+              "model": "soil.leaves",
+              "observation": "土粒间夹着落叶。"
+            },
+            {
+              "action": "查看土中动物",
+              "model": "soil.worm",
+              "observation": "蚯蚓的身体藏在泥土里。"
+            }
+          ],
+          "claim": "土壤为一些动物提供生活空间。",
+          "foil": "泥土中不会有动物生活。"
+        }
+      ]
+    },
+    {
+      "title": "水和空气",
+      "page": 17,
+      "review": 29,
+      "lessons": [
+        {
+          "title": "水",
+          "page": 18,
+          "question": "把同样多的水倒进不同杯子会怎样？",
+          "trials": [
+            {
+              "action": "倒进窄杯",
+              "model": "glass.narrow",
+              "observation": "水柱较高，贴着杯壁。"
+            },
+            {
+              "action": "换用宽杯",
+              "model": "glass.wide",
+              "observation": "水摊得更宽，水面较低。"
+            }
+          ],
+          "claim": "液态水的形状随容器改变。",
+          "foil": "水能一直保持原来那只杯子的形状。"
+        },
+        {
+          "title": "把它们放入水中",
+          "page": 23,
+          "question": "盐和沙放入水中后有什么不同？",
+          "trials": [
+            {
+              "action": "搅拌盐水",
+              "model": "glass.salt",
+              "observation": "适量盐逐渐看不见颗粒。"
+            },
+            {
+              "action": "搅拌沙水",
+              "model": "glass.sand",
+              "observation": "静置后能看到杯底的沙。"
+            }
+          ],
+          "claim": "盐能溶于水，沙不容易溶于水。",
+          "foil": "只要搅拌，所有固体都会溶解。"
+        },
+        {
+          "title": "空气",
+          "page": 27,
+          "question": "倒扣的杯子里藏着什么？",
+          "trials": [
+            {
+              "action": "直压空杯",
+              "model": "inverted.dry",
+              "observation": "杯里有空气，杯底纸团保持干燥。"
+            },
+            {
+              "action": "倾斜杯口",
+              "model": "inverted.tilt",
+              "observation": "气泡从杯口跑出，水进入杯内。"
+            }
+          ],
+          "claim": "空气会占据空间。",
+          "foil": "看不见的地方一定什么都没有。"
+        }
+      ]
+    },
+    {
+      "title": "常见的力",
+      "page": 32,
+      "review": 45,
+      "lessons": [
+        {
+          "title": "推力和拉力",
+          "page": 33,
+          "question": "对同一辆车推和拉，车往哪里动？",
+          "trials": [
+            {
+              "action": "从后面推",
+              "model": "cart.push",
+              "observation": "小车向远离手的方向移动。"
+            },
+            {
+              "action": "牵绳拉车",
+              "model": "cart.pull",
+              "observation": "小车向绳子拉动的方向移动。"
+            }
+          ],
+          "claim": "推和拉都能改变物体的运动。",
+          "foil": "只有推才能使静止的小车移动。"
+        },
+        {
+          "title": "磁力",
+          "page": 38,
+          "question": "磁铁的不同位置吸引铁件一样强吗？",
+          "trials": [
+            {
+              "action": "试磁铁中部",
+              "model": "magnet.middle",
+              "observation": "中部附近吸起的铁件较少。"
+            },
+            {
+              "action": "试磁铁端部",
+              "model": "magnet.left",
+              "observation": "同样条件下端部吸起更多。"
+            }
+          ],
+          "claim": "条形磁铁靠近两极的磁力较强。",
+          "foil": "条形磁铁只有最中间能吸铁。"
+        },
+        {
+          "title": "巧用力",
+          "page": 42,
+          "question": "怎样让同一块橡皮泥改变形状？",
+          "trials": [
+            {
+              "action": "观察泥块",
+              "model": "clay",
+              "observation": "泥块原来较厚。"
+            },
+            {
+              "action": "按扁泥块",
+              "model": "clay.flat",
+              "observation": "向下按压后泥块变宽变薄。"
+            }
+          ],
+          "claim": "力可以使物体变形。",
+          "foil": "力只能让物体向前移动。"
+        }
+      ]
+    },
+    {
+      "title": "制作小船",
+      "page": 48,
+      "review": 62,
+      "lessons": [
+        {
+          "title": "认识船",
+          "page": 49,
+          "question": "船装上货物后水线会怎样？",
+          "trials": [
+            {
+              "action": "让空船漂浮",
+              "model": "boat.empty",
+              "observation": "空船有一部分船身露出水面。"
+            },
+            {
+              "action": "平稳装货",
+              "model": "boat.loaded",
+              "observation": "装货后船身下沉一些。"
+            }
+          ],
+          "claim": "装载量会影响船身入水的深度。",
+          "foil": "装货越多船身越高。"
+        },
+        {
+          "title": "设计和制作小船",
+          "page": 53,
+          "question": "设计时怎样给货物留出空间？",
+          "trials": [
+            {
+              "action": "试窄船身",
+              "model": "boat.narrow",
+              "observation": "窄船舱可放物品的位置有限。"
+            },
+            {
+              "action": "试宽船身",
+              "model": "boat.wide",
+              "observation": "宽船舱有更多摆放空间。"
+            }
+          ],
+          "claim": "船舱形状需要适合要装的货物。",
+          "foil": "设计小船只需确定船的颜色。"
+        },
+        {
+          "title": "改进小船",
+          "page": 59,
+          "question": "测试改进方案时应怎样装载？",
+          "trials": [
+            {
+              "action": "先放一件",
+              "model": "boat.one",
+              "observation": "船带着一件货物仍漂浮。"
+            },
+            {
+              "action": "逐步加货",
+              "model": "boat.loaded",
+              "observation": "装上三件同样的货物，船身比只放一件时沉得更深。把砝码移回中间，船身恢复平稳。"
+            }
+          ],
+          "claim": "用相同货物逐步测试并记下变化。",
+          "foil": "两次都随手换用不同重量的货物。"
+        }
+      ]
+    }
+  ]
+}

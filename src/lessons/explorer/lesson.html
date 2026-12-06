@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light"><title>{{title}} · 人教／鄂教版科学书包</title><link rel="icon" href="data:,"><link rel="stylesheet" href="../explorer.css"><script defer src="../explorer.js"></script></head>
+<body class="school-lab" data-edition="renjiao" data-term="grade-1-first-term" data-lesson="{{id}}">
+<main>
+<nav class="top"><a href="{{back}}" id="return-catalog">← 课程目录</a><div><label><input type="checkbox" id="pinyin-toggle" checked>拼音</label><button id="voice" type="button">听提示</button></div></nav>
+<header><p>人教／鄂教版 · 一年级上册 · 走近科学</p><h1>{{heading}}</h1><p class="question">{{question}}</p></header>
+<section class="lab">
+  <div class="bench" id="bench"><canvas id="model" aria-label="{{title}}互动模型"></canvas><img id="fallback" hidden alt=""><span id="bench-label"></span><button type="button" id="angle" aria-label="换个角度">↻ 换个角度</button><div id="overlay"></div></div>
+  <div class="controls"><div class="steps" aria-label="实验进度" id="steps"></div><h2 id="action-title" tabindex="-1"></h2><p id="instruction"></p><div id="actions"></div><p class="feedback" id="feedback" role="status"></p><div id="trail"></div></div>
+</section>
+<footer><span>走近科学 · 教材第 {{page}} 页</span><a id="next-lesson" hidden href="{{next}}">{{nextText}} →</a></footer></main></body></html>

@@ -1,0 +1,409 @@
+{
+  "edition": "2022年版课程标准修订",
+  "source": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/92b96caf-648e-4e33-86b7-8ae0045d6087.t/zh-CN/1772437174286/transcode/image/5.jpg",
+  "units": [
+    {
+      "title": "溶解与分离",
+      "page": 1,
+      "review": 12,
+      "lessons": [
+        {
+          "title": "盐和糖的溶解",
+          "page": 2,
+          "question": "适量的盐和糖放入水中，颗粒去了哪里？",
+          "trials": [
+            {
+              "action": "观察盐水",
+              "model": "glass.salt",
+              "observation": "搅拌后看不到原来的盐粒。"
+            },
+            {
+              "action": "观察糖水",
+              "model": "glass.sugar",
+              "observation": "糖粒也逐渐看不见。"
+            }
+          ],
+          "claim": "盐和糖溶解后仍在水里。",
+          "foil": "看不见颗粒就表示物质消失了。"
+        },
+        {
+          "title": "把盐析出来",
+          "page": 6,
+          "question": "怎样知道盐水里仍然有盐？",
+          "trials": [
+            {
+              "action": "看盐水",
+              "model": "glass.salt",
+              "observation": "清澈的盐水中看不到盐粒。"
+            },
+            {
+              "action": "看蒸发后的盐",
+              "model": "salt",
+              "observation": "水分蒸发后留下固体盐。"
+            }
+          ],
+          "claim": "蒸发水分可以从盐水中得到盐。",
+          "foil": "用普通筛网就能筛出溶解的盐。"
+        },
+        {
+          "title": "将不同的物质分离",
+          "page": 9,
+          "question": "分离混合物时该依据什么选择办法？",
+          "trials": [
+            {
+              "action": "筛大小颗粒",
+              "model": "sieve.gravel",
+              "observation": "小颗粒能通过合适的筛孔。"
+            },
+            {
+              "action": "滤掉茶叶",
+              "model": "sieve.tea",
+              "observation": "滤网上留下茶叶，茶水通过。"
+            }
+          ],
+          "claim": "利用颗粒大小等差别选择工具。",
+          "foil": "任何混合物都能用手逐粒挑开。"
+        }
+      ]
+    },
+    {
+      "title": "从种子到种子",
+      "page": 15,
+      "review": 34,
+      "lessons": [
+        {
+          "title": "播种发芽",
+          "page": 16,
+          "question": "给种子编号，怎样认出它已经萌发？",
+          "trials": [
+            {
+              "action": "观察干种子",
+              "model": "beans.dry",
+              "observation": "完整种皮内还没有伸出的根。"
+            },
+            {
+              "action": "查看萌发种子",
+              "model": "beans.sprout",
+              "observation": "有小根从种皮中伸出。"
+            }
+          ],
+          "claim": "可以把幼根伸出作为萌发的证据。",
+          "foil": "只有种子变深色才算发芽。"
+        },
+        {
+          "title": "根和茎",
+          "page": 20,
+          "question": "沿幼苗从土下向上，先后看到什么？",
+          "trials": [
+            {
+              "action": "查看幼根",
+              "model": "beans.sprout",
+              "observation": "小根从种子伸出并继续生长。"
+            },
+            {
+              "action": "转看茎叶",
+              "model": "seedling.two",
+              "observation": "茎把叶片支撑在土面上方。"
+            }
+          ],
+          "claim": "根与茎位置和作用不同。",
+          "foil": "土面上的茎就是植物唯一的根。"
+        },
+        {
+          "title": "开花结果",
+          "page": 25,
+          "question": "花后的豆荚里藏着什么？",
+          "trials": [
+            {
+              "action": "观察幼荚",
+              "model": "pod.young",
+              "observation": "花后出现正在长大的豆荚。"
+            },
+            {
+              "action": "打开成熟荚",
+              "model": "pod.open",
+              "observation": "成熟豆荚里有种子。"
+            }
+          ],
+          "claim": "豆荚是果实，里面包着种子。",
+          "foil": "花瓣就是成熟豆荚里的种子。"
+        },
+        {
+          "title": "植物的一生",
+          "page": 30,
+          "question": "怎样用记录连接两代豆苗？",
+          "trials": [
+            {
+              "action": "观察发芽",
+              "model": "beans.sprout",
+              "observation": "一粒旧种子开始长成新植株。"
+            },
+            {
+              "action": "观察新种子",
+              "model": "pod.open",
+              "observation": "成熟植株又能形成种子。"
+            }
+          ],
+          "claim": "种子萌发到结出新种子形成生活周期。",
+          "foil": "所有植物长出两片叶便结束一生。"
+        }
+      ]
+    },
+    {
+      "title": "土壤和矿产资源",
+      "page": 37,
+      "review": 56,
+      "lessons": [
+        {
+          "title": "认识土壤",
+          "page": 38,
+          "question": "一小块土壤里只有石粒吗？",
+          "trials": [
+            {
+              "action": "拨开干土",
+              "model": "soil.dry",
+              "observation": "能看到大小不同的颗粒。"
+            },
+            {
+              "action": "翻看落叶层",
+              "model": "soil.leaves",
+              "observation": "土中还混有植物残体。"
+            }
+          ],
+          "claim": "土壤由多种成分组成。",
+          "foil": "土壤只含大小相同的石粒。"
+        },
+        {
+          "title": "不同质地的土壤",
+          "page": 43,
+          "question": "怎样比较两种土样的颗粒？",
+          "trials": [
+            {
+              "action": "观察沙样",
+              "model": "sand",
+              "observation": "颗粒较粗，彼此分散。"
+            },
+            {
+              "action": "观察黏土",
+              "model": "clay",
+              "observation": "细粒湿润后容易黏成团。"
+            }
+          ],
+          "claim": "颗粒粗细和黏性可帮助比较土样。",
+          "foil": "颜色相同的土样质地一定相同。"
+        },
+        {
+          "title": "土壤资源",
+          "page": 48,
+          "question": "植物覆盖怎样影响坡面的土壤？",
+          "trials": [
+            {
+              "action": "看裸地沟痕",
+              "model": "terrain.erosion",
+              "observation": "径流在裸地留下冲刷沟。"
+            },
+            {
+              "action": "看有植被坡地",
+              "model": "terrain.forest",
+              "observation": "根系固持土壤，地表有覆盖。"
+            }
+          ],
+          "claim": "保护植被有助于减少水土流失。",
+          "foil": "把坡面植物全拔掉更能护土。"
+        },
+        {
+          "title": "矿产资源",
+          "page": 52,
+          "question": "矿物和岩石能为生活提供哪些材料？",
+          "trials": [
+            {
+              "action": "查看煤块",
+              "model": "coal",
+              "observation": "煤是能提供能量的矿产资源。"
+            },
+            {
+              "action": "查看岩石",
+              "model": "rocks",
+              "observation": "有些岩石可以用作建材。"
+            }
+          ],
+          "claim": "不同矿产的性质决定其用途。",
+          "foil": "所有矿产都只能用作燃料。"
+        }
+      ]
+    },
+    {
+      "title": "加热与冷却",
+      "page": 59,
+      "review": 75,
+      "lessons": [
+        {
+          "title": "液体受热遇冷会怎样",
+          "page": 60,
+          "question": "为什么液柱能用来指示温度？",
+          "trials": [
+            {
+              "action": "观察冷液柱",
+              "model": "thermotube.cold",
+              "observation": "低温时细管内液面较低。"
+            },
+            {
+              "action": "观察暖液柱",
+              "model": "thermotube.warm",
+              "observation": "同一装置升温后液面上升。"
+            }
+          ],
+          "claim": "实验中的液体受热膨胀，冷却收缩。",
+          "foil": "升温后液体总量凭空增加。"
+        },
+        {
+          "title": "固体也会热胀冷缩吗",
+          "page": 64,
+          "question": "同一金属球为什么有时过不了环？",
+          "trials": [
+            {
+              "action": "试冷球",
+              "model": "metalsphere.cold",
+              "observation": "冷球恰好能穿过环。"
+            },
+            {
+              "action": "试受热的球",
+              "model": "metalsphere.hot",
+              "observation": "环不加热，同一球受热后过不去。"
+            }
+          ],
+          "claim": "这只金属球受热后体积增大。",
+          "foil": "球被加热后质量一定增加很多。"
+        },
+        {
+          "title": "空气的热胀冷缩",
+          "page": 69,
+          "question": "封住瓶口的气球遇暖会怎样？",
+          "trials": [
+            {
+              "action": "置于冷处",
+              "model": "airflask.cold",
+              "observation": "瓶口气球较瘪。"
+            },
+            {
+              "action": "置于温暖处",
+              "model": "airflask.warm",
+              "observation": "瓶中空气受热膨胀，气球鼓起。"
+            }
+          ],
+          "claim": "温度变化能改变空气体积。",
+          "foil": "气球变化说明玻璃瓶制造了空气。"
+        }
+      ]
+    },
+    {
+      "title": "运动和能量",
+      "page": 78,
+      "review": 87,
+      "lessons": [
+        {
+          "title": "球的运动",
+          "page": 79,
+          "question": "球受到撞击前后会怎样？",
+          "trials": [
+            {
+              "action": "观察静止球",
+              "model": "ball",
+              "observation": "球停在水平面上。"
+            },
+            {
+              "action": "观察碰撞痕迹",
+              "model": "crater.hit",
+              "observation": "运动的球碰到松软表面，留下凹痕。"
+            }
+          ],
+          "claim": "可以用位置变化和碰撞痕迹描述运动。",
+          "foil": "停在桌上的球一定在快速前进。"
+        },
+        {
+          "title": "运动中的能量",
+          "page": 83,
+          "question": "运动的物体能对别的物体做什么？",
+          "trials": [
+            {
+              "action": "查看平沙",
+              "model": "crater.smooth",
+              "observation": "沙面平整。"
+            },
+            {
+              "action": "查看撞后沙面",
+              "model": "crater.hit",
+              "observation": "落球使沙面凹陷。"
+            }
+          ],
+          "claim": "运动的球具有能量，能使沙面改变。",
+          "foil": "球只有停下以后才具有运动能量。"
+        }
+      ]
+    },
+    {
+      "title": "动力小车",
+      "page": 90,
+      "review": 102,
+      "lessons": [
+        {
+          "title": "设计制作动力小车",
+          "page": 91,
+          "question": "动力装置要带动哪里，小车才走得顺？",
+          "trials": [
+            {
+              "action": "看看车轴",
+              "model": "cart",
+              "observation": "轮子和车轴需要能自由转动。"
+            },
+            {
+              "action": "检查动力部件",
+              "model": "motor.on",
+              "observation": "电动机的轴可以输出转动。"
+            }
+          ],
+          "claim": "设计时要把动力传递给车轮。",
+          "foil": "只把电动机摆在车旁就能传动车轮。"
+        },
+        {
+          "title": "测试改进动力小车",
+          "page": 94,
+          "question": "怎样比较同一辆车在两条测试道的表现？",
+          "trials": [
+            {
+              "action": "测试光滑道",
+              "model": "ramp.smooth",
+              "observation": "表面平整，记录小车行程。"
+            },
+            {
+              "action": "换粗糙道",
+              "model": "ramp.rough",
+              "observation": "更换路面，其余条件保持相同。"
+            }
+          ],
+          "claim": "一次改变一个条件便于解释差别。",
+          "foil": "同时更换动力和路面最容易找出原因。"
+        },
+        {
+          "title": "赛小车",
+          "page": 98,
+          "question": "两辆车怎样比赛才公平？",
+          "trials": [
+            {
+              "action": "看同一起点",
+              "model": "cart.slow",
+              "observation": "第一辆车从标线出发。"
+            },
+            {
+              "action": "核对第二车起点",
+              "model": "cart.fast",
+              "observation": "第二辆车也从同一标线出发。"
+            }
+          ],
+          "claim": "用同一赛道和发车规则比较成绩。",
+          "foil": "把一辆车提前半程更能比较速度。"
+        }
+      ]
+    }
+  ]
+}

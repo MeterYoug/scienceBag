@@ -1,0 +1,196 @@
+{
+  "publisher": "大象出版社",
+  "volume": "科学 · 二年级下册",
+  "grade": "二年级",
+  "gradePinyin": "èr nián jí",
+  "termLabel": "下册",
+  "termPinyin": "xià cè",
+  "units": [
+    {
+      "label": "体验单元",
+      "title": "吹泡泡 找联系",
+      "pinyin": "chuī pào pao zhǎo lián xì",
+      "page": 1,
+      "lessons": [
+        {
+          "id": "dx-g2b-experience",
+          "title": "吹泡泡 找联系",
+          "pinyin": "chuī pào pao zhǎo lián xì",
+          "page": 1,
+          "activity": "bubble-links",
+          "file": "dx-g2b-experience.html",
+          "thumbnail": "plates/bubble-links.webp"
+        }
+      ]
+    },
+    {
+      "label": "第一单元",
+      "title": "小小工程师",
+      "pinyin": "xiǎo xiǎo gōng chéng shī",
+      "page": 5,
+      "lessons": [
+        {
+          "id": "dx-g2b-1-1",
+          "number": 1,
+          "title": "纸蜻蜓",
+          "pinyin": "zhǐ qīng tíng",
+          "page": 6,
+          "activity": "paper-rotor",
+          "file": "dx-g2b-1-1.html",
+          "thumbnail": "plates/paper-rotor.webp"
+        },
+        {
+          "id": "dx-g2b-1-2",
+          "number": 2,
+          "title": "承重纸桥",
+          "pinyin": "chéng zhòng zhǐ qiáo",
+          "page": 10,
+          "activity": "paper-bridge",
+          "file": "dx-g2b-1-2.html",
+          "thumbnail": "plates/paper-bridge.webp"
+        },
+        {
+          "id": "dx-g2b-1-3",
+          "number": 3,
+          "title": "载重小船",
+          "pinyin": "zài zhòng xiǎo chuán",
+          "page": 14,
+          "activity": "foil-boat",
+          "file": "dx-g2b-1-3.html",
+          "thumbnail": "plates/foil-boat.webp"
+        }
+      ]
+    },
+    {
+      "label": "第二单元",
+      "title": "季节变化",
+      "pinyin": "jì jié biàn huà",
+      "page": 19,
+      "lessons": [
+        {
+          "id": "dx-g2b-2-1",
+          "number": 1,
+          "title": "探访春天",
+          "pinyin": "tàn fǎng chūn tiān",
+          "page": 20,
+          "activity": "spot-spring",
+          "file": "dx-g2b-2-1.html",
+          "thumbnail": "plates/spot-spring.webp"
+        },
+        {
+          "id": "dx-g2b-2-2",
+          "number": 2,
+          "title": "春夏秋冬",
+          "pinyin": "chūn xià qiū dōng",
+          "page": 24,
+          "activity": "season-wheel",
+          "file": "dx-g2b-2-2.html",
+          "thumbnail": "plates/season-wheel.webp"
+        },
+        {
+          "id": "dx-g2b-2-3",
+          "number": 3,
+          "title": "季节变化与动植物",
+          "pinyin": "jì jié biàn huà yǔ dòng zhí wù",
+          "page": 28,
+          "activity": "seasonal-life",
+          "file": "dx-g2b-2-3.html",
+          "thumbnail": "plates/seasonal-life.webp"
+        }
+      ]
+    },
+    {
+      "label": "第三单元",
+      "title": "植物的生长",
+      "pinyin": "zhí wù de shēng zhǎng",
+      "page": 33,
+      "lessons": [
+        {
+          "id": "dx-g2b-3-1",
+          "number": 1,
+          "title": "发豆芽",
+          "pinyin": "fā dòu yá",
+          "page": 34,
+          "activity": "bean-sprouts",
+          "file": "dx-g2b-3-1.html",
+          "thumbnail": "plates/bean-sprouts.webp"
+        },
+        {
+          "id": "dx-g2b-3-2",
+          "number": 2,
+          "title": "发黄的豆苗",
+          "pinyin": "fā huáng de dòu miáo",
+          "page": 38,
+          "activity": "yellow-seedlings",
+          "file": "dx-g2b-3-2.html",
+          "thumbnail": "plates/yellow-seedlings.webp"
+        },
+        {
+          "id": "dx-g2b-3-3",
+          "number": 3,
+          "title": "发蔫的豆苗",
+          "pinyin": "fā niān de dòu miáo",
+          "page": 42,
+          "activity": "wilted-seedlings",
+          "file": "dx-g2b-3-3.html",
+          "thumbnail": "plates/wilted-seedlings.webp"
+        }
+      ]
+    },
+    {
+      "label": "第四单元",
+      "title": "共同的家园",
+      "pinyin": "gòng tóng de jiā yuán",
+      "page": 47,
+      "lessons": [
+        {
+          "id": "dx-g2b-4-1",
+          "number": 1,
+          "title": "大山里的生活",
+          "pinyin": "dà shān lǐ de shēng huó",
+          "page": 48,
+          "activity": "mountain-life",
+          "file": "dx-g2b-4-1.html",
+          "thumbnail": "plates/mountain-life.webp"
+        },
+        {
+          "id": "dx-g2b-4-2",
+          "number": 2,
+          "title": "自然环境与动植物",
+          "pinyin": "zì rán huán jìng yǔ dòng zhí wù",
+          "page": 52,
+          "activity": "habitat-match",
+          "file": "dx-g2b-4-2.html",
+          "thumbnail": "plates/habitat-match.webp"
+        },
+        {
+          "id": "dx-g2b-4-3",
+          "number": 3,
+          "title": "给小鸟建个“家”",
+          "pinyin": "gěi xiǎo niǎo jiàn ge jiā",
+          "page": 56,
+          "activity": "bird-home",
+          "file": "dx-g2b-4-3.html",
+          "thumbnail": "plates/bird-home.webp"
+        }
+      ]
+    },
+    {
+      "label": "反思单元",
+      "title": "彗星与灾难有关吗",
+      "pinyin": "huì xīng yǔ zāi nàn yǒu guān ma",
+      "page": 61,
+      "lessons": [
+        {
+          "id": "dx-g2b-reflection",
+          "title": "彗星与灾难有关吗",
+          "pinyin": "huì xīng yǔ zāi nàn yǒu guān ma",
+          "page": 61,
+          "activity": "comet-evidence",
+          "file": "dx-g2b-reflection.html",
+          "thumbnail": "plates/comet-evidence.webp"
+        }
+      ]
+    }
+  ]
+}

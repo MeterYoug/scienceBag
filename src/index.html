@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{title}}</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="{{root}}style.css">
+  <script defer src="{{root}}app.js"></script>
+</head>
+<body data-edition="{{edition}}" data-term="{{term}}" data-book="{{book}}" data-lesson="{{lesson}}" data-assets="{{assets}}">
+  <header class="masthead">
+    <div class="frame masthead-inner">
+      <a class="brand" href="{{book}}#home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h5a3 3 0 0 1 3 3v12a3 3 0 0 0-3-3H4zM20 5h-5a3 3 0 0 0-3 3v12a3 3 0 0 1 3-3h5z"/></svg>
+        </span>科学书包
+      </a>
+      <nav class="top-nav" aria-label="全册导航">
+        <a href="{{book}}#catalog">课程目录</a>
+        <a id="resume-nav" href="{{start}}">{{startLabel}}</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- book home -->
+  <main id="home" class="frame" {{homeHidden}}>
+    <section class="cover" aria-labelledby="cover-title">
+      <img class="cover-art" src="{{root}}assets/grade-1-first-term/backpack-cover.webp" alt="">
+      <div class="cover-content">
+        <h1 id="cover-title">我的科学书包</h1>
+        <p>{{publisher}} · 科学一年级上册</p>
+        <a class="primary" id="start-link" href="{{start}}"><span id="start-label">{{startLabel}}</span><span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <section class="catalog" id="catalog" aria-labelledby="catalog-title">
+      <div class="catalog-head">
+        <div>
+          <h2 id="catalog-title" tabindex="-1">课程目录</h2>
+          <p class="progress-text" id="progress"></p>
+        </div>
+        <label class="search">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="5.5"/><path d="m15 15 5 5"/></svg>
+          <span class="screen-reader">搜索课题</span><input id="search" type="search" placeholder="搜索课题">
+        </label>
+      </div>
+      <div class="catalog-book">
+        <nav class="unit-list" id="unit-list" aria-label="按单元浏览"></nav>
+        <div class="lesson-list" id="lesson-list"></div>
+      </div>
+      <p class="catalog-message" id="catalog-message" role="status"></p>
+    </section>
+  </main>
+
+  <!-- /book home -->
+
+  <!-- fishing -->
+  <main class="frame activity fishing-lesson" id="activity" hidden>
+    <div class="lesson-heading">
+      <div>
+        <p class="lesson-meta" id="lesson-meta"></p>
+        <h1 id="lesson-title" tabindex="-1"></h1>
+      </div>
+      <ol class="steps" id="steps" aria-label="实验步骤"></ol>
+    </div>
+    <div class="experiment-layout">
+      <section class="experiment" id="task" aria-labelledby="prompt-heading">
+        <header class="prompt-bar">
+          <button class="listen-button" id="play-voice" type="button">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h5l7-6v20l-7-6H5z" fill="currentColor"/><path d="M21 11a8 8 0 0 1 0 10m4-14a13 13 0 0 1 0 18"/></svg>
+            <span id="play-label">听提示</span>
+          </button>
+          <div class="instruction"><h2 id="prompt-heading" tabindex="-1"></h2><p id="prompt-detail"></p>
+            <p id="audio-message" role="status" hidden></p></div>
+        </header>
+        <div class="pond" id="pond">
+          <img class="pond-art" src="{{root}}assets/grade-1-first-term/fishing/pond.webp" alt="">
+          <div id="scene"></div>
+        </div>
+        <div class="action-rail">
+          <p id="feedback" role="status"></p>
+          <div id="advance"></div>
+        </div>
+      </section>
+
+      <aside class="word-shelf" aria-labelledby="words-title">
+        <h2 id="words-title">点图听词</h2>
+        <p>点一下，听听它是什么。</p>
+        <div id="words" class="word-list"></div>
+        <p id="word-meaning" role="status" hidden></p>
+      </aside>
+    </div>
+    <div class="lesson-settings" aria-label="实验设置">
+      <button id="mute-voice" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3zM16 9l5 6m0-6-5 6"/></svg>静音</button>
+      <button id="voice" type="button" aria-expanded="false" aria-controls="transcript"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v12H9l-5 4zM8 9h8m-8 4h5"/></svg>看提示文字</button>
+      <button id="reset" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/></svg>重新玩</button>
+    </div>
+    <p class="transcript" id="transcript" hidden></p>
+  </main>
+
+  <!-- /fishing -->
+  <noscript><p class="frame">请启用浏览器的 JavaScript，再打开科学书包。</p></noscript>
+  <footer class="frame foot">科学书包 · {{termLabel}}</footer>
+</body>
+</html>

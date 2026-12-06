@@ -1,0 +1,96 @@
+.ant-heading .steps { grid-template-columns: repeat(3,minmax(0,1fr)); }
+.ant-heading .steps:has(li:nth-child(4)) { grid-template-columns: repeat(4,minmax(0,1fr)); }
+.bath-grid { display: flex; justify-content: center; gap: 8px; margin: 0 auto 12px; }
+.bath-grid span { display: grid; align-items: end; text-align: center; padding: 22px 10px 8px; border-radius: 6px 6px 17px 17px; border: 2px solid #759cac; font-weight: 750; }
+.bath-grid .cool { background: #c5e4f6; } .bath-grid .warm { background: #ffe3bd; }
+.bath-grid.same-bath { width: fit-content; max-width: 100%; border: 2px solid #759cac; border-radius: 5px 5px 22px 22px; background: linear-gradient(#f0fafb 20%,#c8e6ed 21%); }
+.bath-grid.same-bath span { border: 0; background: transparent; }
+.cup-card.active .cup-liquid { position: relative; }
+.cup-card.active .cup-liquid::after { content: ""; position: absolute; top: -6px; left: 68%; width: 4px; height: 44px; border-radius: 4px; background: linear-gradient(#244e73 0 28%,#6d7781 28%); transform: rotate(13deg); }
+.spring-plate { display: grid; justify-items: center; margin: 0 auto 10px; max-width: 335px; }
+.spring-photo { display: block; width: 100%; height: auto; object-fit: contain; }
+.spring-plate .spring-photo { height: clamp(150px, 24vh, 220px); width: auto; max-width: 100%; border-radius: 12px; background: #f1f5f1; }
+.spring-plate figcaption { margin-top: 4px; color: #37566e; font-size: .9rem; font-weight: 700; text-align: center; }
+.spring-pair { display: flex; align-items: flex-start; justify-content: center; gap: 12px; }
+.spring-pair .spring-plate { width: min(43%,205px); margin: 0 0 8px; }
+.spring-pair .spring-photo { width: 100%; height: auto; aspect-ratio: 1; }
+.spring-note { margin: 10px auto 0; max-width: 570px; padding: 10px 14px; border-left: 4px solid #d99821; border-radius: 4px 10px 10px 4px; color: #27445a; background: #fff7e2; overflow-wrap: anywhere; }
+.spring-note h3 { font-size: 1rem; color: #62461c; }
+.spring-note p { margin-top: 4px; }
+.spring-note + .sense-options, .spring-pair + .sense-options { margin-top: 10px; }
+.spring-tally { text-align: center; font-size: .9rem; font-weight: 700; color: #36556b; margin-top: 9px; }
+.spring-diagram { display: block; width: min(100%,400px); height: auto; max-height: 225px; margin: 0 auto 12px; border: 1px solid #a8c7d1; border-radius: 13px; }
+.cup-rack, .vessels, .bottle-line, .bag-and-fan, .magnet-bench, .tool-train { display: flex; justify-content: center; align-items: center; gap: 10px; margin: 0 auto 12px; }
+.cup-card { display: grid; gap: 4px; place-items: center; min-width: 0; padding: 5px; border-radius: 9px; }
+.cup-card.active, .sample-bottle.active { outline: 2px solid #245caa; background: #eef7fc; }
+.cup-card output { font-size: .94rem; }
+.thermo-reader { display: flex; align-items: center; gap: 10px; width: fit-content; margin: 0 auto 12px; padding: 4px 12px 4px 4px; border: 1px solid #8caaac; border-radius: 12px; background: #f7fbf6; color: #274d56; }
+.thermo-reader .spring-photo { width: 54px; height: 54px; border-radius: 8px; }
+.thermo-reader span, .thermo-reader output { display: block; }
+.thermo-reader span { font-size: .85rem; }
+.thermo-reader output { font: 700 1.3rem/1.3 system-ui; font-variant-numeric: tabular-nums; }
+.cup-liquid { display: grid; place-items: center; width: clamp(32px,9vw,63px); height: 63px; border: 2px solid #7192a4; border-top-width: 1px; border-radius: 3px 3px 13px 13px; background: linear-gradient(to top,#7dbdd4 60%,#f5fcff 61%); }
+.vessels { gap: clamp(15px,8vw,60px); align-items: end; }
+.vessel-card { display: grid; justify-items: center; margin: 0; gap: 5px; text-align: center; font-weight: 700; }
+.measure-glass { position: relative; width: var(--vwidth); height: var(--vheight); border: 2px solid #587c92; border-radius: 3px 3px 9px 9px; overflow: hidden; background: #f2fbff; }
+.measure-glass span { display: block; position: absolute; bottom: 0; left: 0; right: 0; background: #82c5de; border-top: 2px solid #458cae; }
+.measure-glass.graduated::after { content: ""; position: absolute; inset: 0 0 0 auto; width: 18px; background: repeating-linear-gradient(to top, #3b647a 0 1px, transparent 1px 16.667%); }
+.vessel-scale { position: absolute; inset: 0; }
+.vessel-scale b { position: absolute; right: 21px; font: 700 11px/1 system-ui; color: #214660; transform: translateY(50%); }
+.wheel-rotor { transform: rotate(var(--turn)); }
+.wheel-rotor.spinning { animation: spring-wheel .65s ease-out; }
+@keyframes spring-wheel { from { transform: rotate(var(--previous)); } to { transform: rotate(var(--turn)); } }
+.bottle-line { gap: clamp(6px, 2vw, 17px); }
+.sample-bottle { display: grid; place-items: center; gap: 3px; font-size: .9rem; padding: 6px 4px; border-radius: 8px; }
+.sample-bottle > span { width: clamp(23px,7vw,44px); height: 67px; border: 2px solid #7794a0; border-radius: 7px 7px 10px 10px; background: linear-gradient(to top,var(--fluid) 67%,#f6fbfa 68%); box-shadow: 0 -6px 0 -2px #597991; }
+.ribbon-demo, .gap-rail, .feature-sheet, .plant-detail { margin: 0 auto 10px; }
+.ribbon-demo { display: grid; place-content: center; justify-items: center; min-height: 135px; color: #2e5367; }
+.streamer { display: block; width: 12px; height: 74px; margin-bottom: 10px; transform-origin: top; background: #e69a40; border-radius: 2px 2px 8px 8px; }
+.blown .streamer { transform: rotate(-48deg); animation: spring-stream .65s ease-in-out 3 alternate; }
+@keyframes spring-stream { from { transform: rotate(-22deg); } to { transform: rotate(-58deg); } }
+.bubble-rise { animation: spring-bubble 1s ease-out 2; }
+@keyframes spring-bubble { from { opacity: .25; transform: translateY(8px); } }
+.bag-and-fan { min-height: 146px; gap: 35px; }
+.inflated-bag { width: 84px; height: 84px; border: 2px solid #50879a; background: radial-gradient(ellipse at 35% 25%,#e6fbff,#86c6d1 90%); }
+.inflated-bag.round { border-radius: 50%; }
+.inflated-bag.long { width: 43px; height: 112px; border-radius: 50px; }
+.inflated-bag.empty { width: 63px; height: 32px; border-radius: 12px; transform: skew(-12deg); background: #d1e1e3; }
+.fan-disc { color: #3f76ac; font: 82px/1 system-ui; }
+.fan-disc.spin { animation: spring-fan 1.1s ease-out; }
+@keyframes spring-fan { to { transform: rotate(540deg); } }
+.feature-sheet { position: relative; width: min(100%,285px); }
+.feature-sheet .spring-photo { border-radius: 10px; }
+.feature-guides { position: absolute; inset: 0; width: 100%; height: 100%; fill: none; stroke: #335469; stroke-width: .7; pointer-events: none; }
+.feature-guides circle { fill: #ffdc6b; }
+.specimen-pin { position: absolute; transform: translate(-50%,-50%); min-height: 44px; min-width: 46px; padding: 3px 7px; border-radius: 10px; background: #fffbedf5; border: 1px solid #7395a1; color: #254158; font: inherit; font-weight: 750; white-space: nowrap; }
+.specimen-pin[aria-pressed=true] { color: #0a468f; border: 2px solid #245caa; }
+.plant-detail { width: min(100%,245px); overflow: hidden; border-radius: 12px; }
+.plant-detail.flower-zoom .spring-photo { transform: scale(1.85); transform-origin: 50% 20%; }
+.plant-detail.leaf-zoom .spring-photo { transform: scale(1.5); transform-origin: 50% 80%; }
+.magnet-bench { min-height: 100px; padding: 10px; }
+.bar-magnet { display: inline-flex; width: 82px; flex-shrink: 0; height: 26px; overflow: hidden; border-radius: 5px; border: 1px solid #4f6477; box-shadow: 0 3px 0 #87939b; }
+.bar-magnet i { width: 50%; font: 700 16px/24px system-ui; background: #b74e45; color: white; text-align: center; }
+.bar-magnet i+i { background: #3367a5; }
+.material-chip { display: grid; place-content: center; min-width: 58px; min-height: 42px; background: #dce6e9; border: 2px solid #758995; border-radius: 7px; }
+.material-chip.copper { background: #f0baa1; } .material-chip.wood { background: #e1ca9d; }
+.material-chip.lifted { transform: translateX(-10px) rotate(-9deg); border-color: #425f6f; }
+.material-list { display: flex; justify-content: center; flex-wrap: wrap; gap: 6px; margin-top: 9px; }
+.material-list span { display: grid; justify-items: center; min-width: 48px; padding: 5px; background: #f9fcff; color: #34566c; border: 1px solid #c2d7de; border-radius: 6px; }
+.material-list b { font-size: .82rem; }
+.gap-rail { max-width: 365px; border-radius: 12px; background: #edf7fa; border: 1px solid #adc8d0; padding: 12px; text-align: center; }
+.gap-track { display: block; position: relative; height: 63px; background: repeating-linear-gradient(to right,transparent 0 calc(16.66% - 1px),#d3e3e8 calc(16.66% - 1px) 16.66%); }
+.paperclip { display: inline-block; width: 14px; height: 35px; border: 3px double #3c5768; border-radius: 8px; transform: rotate(22deg); }
+.gap-track .paperclip { position: absolute; left: 2%; top: 16px; }
+.gap-track .paperclip.drawn { left: calc(2% + var(--separation, 9%)); transform: rotate(66deg); }
+.magnet-sled { position: absolute; top: 22px; left: calc(6% + var(--gap) * 12%); }
+.magnet-sled .bar-magnet { width: clamp(54px,17vw,76px); }
+.thin-wall { border-left: 3px solid #67a4af; color: #375764; font-weight: 700; padding: 20px 4px; }
+.maze-board { display: grid; grid-template-columns: repeat(4,1fr); gap: 3px; max-width: 350px; padding: 5px; margin: 0 auto 10px; background: #b5cbc8; border-radius: 11px; }
+.maze-board span { display: grid; place-content: center; min-height: 47px; border-radius: 6px; }
+.maze-path,.maze-frog { background: #fbf4d9; } .maze-frog { font-size: 1.7rem; }
+.maze-goal { background: #d3eac7; color: #234f2e; } .maze-rock { background: #d1dade; color: #465d69; }
+.tool-train { gap: 5px; padding: 15px 0 22px; }
+.train-car { position: relative; display: grid; place-content: center; gap: 4px; text-align: center; min-width: 0; flex: 1; max-width: 104px; height: 68px; border: 2px solid #68899a; background: #fef1c3; border-radius: 7px 7px 3px 3px; color: #314d62; }
+.train-car::before,.train-car::after { content: ""; position: absolute; background: #455f70; width: 12px; height: 12px; border-radius: 50%; bottom: -10px; left: 12%; } .train-car::after { left: auto; right: 12%; }
+@media(max-width:520px) { .spring-pair { gap: 6px; } .spring-plate .spring-photo { max-height: 180px; } .feature-sheet { max-width: 245px; } .cup-rack { gap: 5px; } .spring-note { padding: 8px 10px; } .cup-card { padding: 3px; } }
+@media(prefers-reduced-motion:reduce) { .wheel-rotor.spinning,.blown .streamer,.fan-disc.spin,.bubble-rise { animation: none; } }

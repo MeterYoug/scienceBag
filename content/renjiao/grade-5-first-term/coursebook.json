@@ -1,0 +1,402 @@
+{
+  "edition": "2022年版课程标准修订",
+  "source": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e46d4ba6-c572-4fb0-b77d-d8b0e9d5a026.t/zh-CN/1787815310472/transcode/image/5.jpg",
+  "units": [
+    {
+      "title": "显微镜下的生物世界",
+      "page": 1,
+      "review": 22,
+      "lessons": [
+        {
+          "title": "水中的微小生物",
+          "page": 2,
+          "question": "为什么观察水中微小生物常用显微镜？",
+          "trials": [
+            {
+              "action": "观察水样",
+              "model": "glass.water",
+              "observation": "肉眼看上去清澈，难以分辨细小结构。"
+            },
+            {
+              "action": "观察示意视野",
+              "model": "micropond",
+              "observation": "放大的示意视野中可区分多个微小个体。"
+            }
+          ],
+          "claim": "清澈的水也可能含有肉眼难辨的生物。",
+          "foil": "清澈就能证明水中绝无生物。"
+        },
+        {
+          "title": "观察细胞",
+          "page": 6,
+          "question": "换用高倍观察时，视野里发生什么变化？",
+          "trials": [
+            {
+              "action": "观察低倍图",
+              "model": "cells.low",
+              "observation": "视野内能看到较多细胞。"
+            },
+            {
+              "action": "观察高倍图",
+              "model": "cells.high",
+              "observation": "局部结构更大，视野内细胞数减少。"
+            }
+          ],
+          "claim": "放大倍数提高后能更细看局部。",
+          "foil": "高倍一定能同时看到更多个细胞。"
+        },
+        {
+          "title": "食品加工中的微生物",
+          "page": 10,
+          "question": "面团体积变化留下了什么证据？",
+          "trials": [
+            {
+              "action": "看开始的记录",
+              "model": "dough.flat",
+              "observation": "面团初始高度较低。"
+            },
+            {
+              "action": "查看后续记录",
+              "model": "dough.risen",
+              "observation": "示例面团变得膨松，内部有气孔。"
+            }
+          ],
+          "claim": "酵母等微生物可参与食品加工。",
+          "foil": "所有体积较大的面包都不含气孔。"
+        },
+        {
+          "title": "致病的微生物",
+          "page": 16,
+          "question": "怎样降低接触传播的机会？",
+          "trials": [
+            {
+              "action": "观察接触位置",
+              "model": "hand.touch",
+              "observation": "手会接触门把手等多人接触的表面。"
+            },
+            {
+              "action": "查看洗手用品",
+              "model": "soap",
+              "observation": "用流动水和肥皂认真洗手有助清洁。"
+            }
+          ],
+          "claim": "注意手卫生有助减少传播机会。",
+          "foil": "外表看上去干净就能证明手上没有微生物。"
+        }
+      ]
+    },
+    {
+      "title": "物质的变化",
+      "page": 25,
+      "review": 47,
+      "lessons": [
+        {
+          "title": "蜡烛的燃烧",
+          "page": 26,
+          "question": "蜡的熔化与烛芯附近的燃烧有什么不同？",
+          "trials": [
+            {
+              "action": "观察熔化的蜡",
+              "model": "candle.melt",
+              "observation": "蜡受热成为液态，冷却仍可凝固。"
+            },
+            {
+              "action": "观察燃烧处",
+              "model": "candle.lit",
+              "observation": "有火焰，燃烧过程产生新物质。"
+            }
+          ],
+          "claim": "熔化是状态变化，燃烧伴随新物质生成。",
+          "foil": "熔化与燃烧都只改变形状。"
+        },
+        {
+          "title": "生锈与防锈",
+          "page": 30,
+          "question": "怎样减少铁件表面生锈？",
+          "trials": [
+            {
+              "action": "观察裸露铁面",
+              "model": "metal.rust",
+              "observation": "潮湿环境中的裸铁表面可见锈斑。"
+            },
+            {
+              "action": "观察涂层铁面",
+              "model": "metal.paint",
+              "observation": "完整漆层把铁与外界隔开。"
+            }
+          ],
+          "claim": "完整防护层有助于减缓锈蚀。",
+          "foil": "划开漆层才能保护铁件。"
+        },
+        {
+          "title": "食物的变化",
+          "page": 36,
+          "question": "看到食品发生异常变化，怎样记录？",
+          "trials": [
+            {
+              "action": "观察新鲜面团",
+              "model": "dough",
+              "observation": "表面没有示例中异常的斑点。"
+            },
+            {
+              "action": "看变质示意",
+              "model": "mold",
+              "observation": "示意标本有异常斑块，不直接接触或品尝。"
+            }
+          ],
+          "claim": "记录外观变化，疑似变质食品不要品尝。",
+          "foil": "只有尝一口才能判断是否可疑。"
+        },
+        {
+          "title": "有趣的变化现象",
+          "page": 42,
+          "question": "食物碎裂和出现新的显色现象一样吗？",
+          "trials": [
+            {
+              "action": "压碎糖块",
+              "model": "sugar.crushed",
+              "observation": "糖块变成小颗粒。"
+            },
+            {
+              "action": "观察淀粉显色",
+              "model": "rice.iodine",
+              "observation": "检测后出现明显的颜色变化。"
+            }
+          ],
+          "claim": "要结合现象和证据判断物质怎样变化。",
+          "foil": "所有颜色或大小的变化都是同一种变化。"
+        }
+      ]
+    },
+    {
+      "title": "烧水中的热传递",
+      "page": 50,
+      "review": 68,
+      "lessons": [
+        {
+          "title": "壶是怎样传热的",
+          "page": 51,
+          "question": "金属杆的一端被加热，哪端先变热？",
+          "trials": [
+            {
+              "action": "观察加热端",
+              "model": "heatbar.near",
+              "observation": "靠近热源的测温点先升温。"
+            },
+            {
+              "action": "观察远端",
+              "model": "heatbar.far",
+              "observation": "一段时间后远端也升温。"
+            }
+          ],
+          "claim": "热可以沿金属由高温处向低温处传导。",
+          "foil": "金属杆的每一点总在同一时刻升温。"
+        },
+        {
+          "title": "水是怎样热起来的",
+          "page": 55,
+          "question": "水受热时，水体内部如何传热？",
+          "trials": [
+            {
+              "action": "追踪热水上升",
+              "model": "convection.up",
+              "observation": "局部受热的水向上流动。"
+            },
+            {
+              "action": "追踪较冷水回流",
+              "model": "convection.down",
+              "observation": "较冷的水下沉补充，形成环流。"
+            }
+          ],
+          "claim": "水的流动可以传递热。",
+          "foil": "热只能从水面传向杯底。"
+        },
+        {
+          "title": "炉火周围的热现象",
+          "page": 59,
+          "question": "为什么站在热源侧面也能感到热？",
+          "trials": [
+            {
+              "action": "观察热空气上升",
+              "model": "radiator.ribbon",
+              "observation": "热源上方气流使丝带偏动。"
+            },
+            {
+              "action": "观察侧面受热",
+              "model": "heatpanel",
+              "observation": "侧面的接收板隔着空间也能获得热。"
+            }
+          ],
+          "claim": "热可以通过对流和辐射等方式传递。",
+          "foil": "只有直接接触热源才能得到热。"
+        },
+        {
+          "title": "保温与散热",
+          "page": 63,
+          "question": "同样的热水，怎样减慢降温？",
+          "trials": [
+            {
+              "action": "试裸杯",
+              "model": "insulate.bare",
+              "observation": "相同时间内裸杯里的水降温较多。"
+            },
+            {
+              "action": "试包裹杯",
+              "model": "insulate.wrap",
+              "observation": "包隔热层的同样杯子降温较少。"
+            }
+          ],
+          "claim": "隔热材料可以减慢热传递。",
+          "foil": "包上隔热层就会不断产生热。"
+        }
+      ]
+    },
+    {
+      "title": "光的现象",
+      "page": 71,
+      "review": 89,
+      "lessons": [
+        {
+          "title": "光的传播",
+          "page": 72,
+          "question": "怎样让灯光穿过三块带孔纸板？",
+          "trials": [
+            {
+              "action": "对齐小孔",
+              "model": "pinholes.aligned",
+              "observation": "光可以依次穿过三个孔。"
+            },
+            {
+              "action": "错开一块",
+              "model": "pinholes.offset",
+              "observation": "中间孔错开，后方光斑消失。"
+            }
+          ],
+          "claim": "光在均匀空气中沿直线传播。",
+          "foil": "光会自己绕过挡住它的纸板。"
+        },
+        {
+          "title": "光的反射",
+          "page": 77,
+          "question": "改变镜面角度，反射光会怎样？",
+          "trials": [
+            {
+              "action": "调低镜面",
+              "model": "mirror.low",
+              "observation": "反射光指向屏幕的一处。"
+            },
+            {
+              "action": "调高镜面",
+              "model": "mirror.high",
+              "observation": "入射方向不变，光斑位置改变。"
+            }
+          ],
+          "claim": "镜面方向会改变反射光的方向。",
+          "foil": "镜面怎样转动，光斑总在原处。"
+        },
+        {
+          "title": "太阳光",
+          "page": 80,
+          "question": "白光通过三棱镜后有什么现象？",
+          "trials": [
+            {
+              "action": "观察入射白光",
+              "model": "prism.white",
+              "observation": "入射端是一束白光。"
+            },
+            {
+              "action": "观察出射光带",
+              "model": "prism.spectrum",
+              "observation": "出射端出现多个颜色的光带。"
+            }
+          ],
+          "claim": "白光由多种色光组成。",
+          "foil": "所有颜色都是三棱镜表面颜料掉下来的。"
+        },
+        {
+          "title": "眼睛怎样看到物体",
+          "page": 84,
+          "question": "观察非发光物体需要哪条光路？",
+          "trials": [
+            {
+              "action": "用板挡光",
+              "model": "light.block",
+              "observation": "光路受阻，观察者难以看清目标。"
+            },
+            {
+              "action": "检查入眼光线",
+              "model": "light.eye",
+              "observation": "来自物体的光能够进入眼睛。"
+            }
+          ],
+          "claim": "看到物体需要从物体来的光进入眼睛。",
+          "foil": "人只靠眼睛向外发光就能看见物体。"
+        }
+      ]
+    },
+    {
+      "title": "太阳能热水器",
+      "page": 92,
+      "review": 106,
+      "lessons": [
+        {
+          "title": "认识太阳能热水器",
+          "page": 93,
+          "question": "热水器哪个部分负责收集太阳能？",
+          "trials": [
+            {
+              "action": "寻找集热管",
+              "model": "solarTube",
+              "observation": "吸收太阳辐射的部分可传热给水。"
+            },
+            {
+              "action": "比较聚光面",
+              "model": "solarDish",
+              "observation": "曲面能把阳光集中到接收位置。"
+            }
+          ],
+          "claim": "利用太阳能需要接收并转移能量。",
+          "foil": "储水器只要有水就会自行持续升温。"
+        },
+        {
+          "title": "制作简易太阳能热水器",
+          "page": 99,
+          "question": "制作时怎样减少收集到的热散失？",
+          "trials": [
+            {
+              "action": "测试无保温水杯",
+              "model": "insulate.bare",
+              "observation": "容器直接与周围空气交换热。"
+            },
+            {
+              "action": "包裹储水容器",
+              "model": "insulate.wrap",
+              "observation": "保温层能减缓已经收集的热散失。"
+            }
+          ],
+          "claim": "集热部分接收阳光，储水部分可以保温。",
+          "foil": "把所有集热面完全遮光才能吸收更多阳光。"
+        },
+        {
+          "title": "改进与交流",
+          "page": 103,
+          "question": "怎样知道改进后的保温设计是否有效？",
+          "trials": [
+            {
+              "action": "读原样记录",
+              "model": "insulate.bare",
+              "observation": "原样在规定时间内降温较多。"
+            },
+            {
+              "action": "读改进样记录",
+              "model": "insulate.wrap",
+              "observation": "同样起始水温和时长下，改进样降温较少。"
+            }
+          ],
+          "claim": "展示相同条件下的温度记录才有说服力。",
+          "foil": "只展示外壳颜色就能说明保温效果。"
+        }
+      ]
+    }
+  ]
+}
