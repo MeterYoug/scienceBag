@@ -284,6 +284,7 @@ for (const resource of resources) {
   if (resource.endsWith(".mp3")) assert.equal(output.subarray(0, 3).toString(), "ID3");
 }
 assert.ok((await readFile(join(dist, "THREE-LICENSE.txt"), "utf8")).includes("MIT License"));
+assert.deepEqual(await readFile(join(dist, "LICENSE")), await readFile(join(project, "LICENSE")));
 const dxDir = "assets/daxiang/grade-1-first-term";
 // The standalone rabbit game also runs after the HTML file is moved away from dist.
 const rabbitSample = studentStage?null:await readFile(join(dist, "previews/rabbit-game.html"), "utf8");

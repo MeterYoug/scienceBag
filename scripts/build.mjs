@@ -115,6 +115,7 @@ function page({ title, edition = "renjiao", term = firstTerm, root = "", book = 
 
 await mkdir(dist, { recursive: true });
 await cp(join(project, "assets"), join(dist, "assets"), { recursive: true });
+await cp(join(project, "LICENSE"), join(dist, "LICENSE"));
 await cp(join(project, "node_modules/three/LICENSE"), join(dist, "THREE-LICENSE.txt"));
 await writeFile(join(dist, "style.css"), [tokensStyle, css, fishingCss].join("\n"));
 await writeFile(join(dist, "shelf.css"), [tokensStyle, observationStyle, shelfStyle, spreadStyle].join("\n"));

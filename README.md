@@ -115,3 +115,7 @@ python scripts/synthesize-voice.py --manuscript content/daxiang/grade-1-first-te
 ```
 
 三至六年级修改配音文稿后，可在相同的本地 Ming 环境中运行 `python scripts/synthesize-upper.py`，按文稿补录缺少的音频，再重新构建。
+
+## 许可证
+
+ScienceBag 采用 [MIT 许可证](LICENSE)。第三方组件和引用资料沿用各自的许可条款。
