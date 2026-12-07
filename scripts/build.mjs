@@ -23,6 +23,7 @@ import { upperBooks } from "./upper-books.mjs";
 const project = fileURLToPath(new URL("../", import.meta.url));
 const studentStage=process.env.SCIENCEBAG_STUDENT_STAGE;
 const dist = studentStage ?? join(project, "dist");
+const favicon = "data:image/png;base64," + (await readFile(join(project, "assets/branding/favicon.png"))).toString("base64");
 const template = await readFile(join(project, "src/index.html"), "utf8");
 const spreadTemplate = await readFile(join(project, "src/book-spread/spread.html"), "utf8");
 const spreadStyle = await readFile(join(project, "src/book-spread/spread.css"), "utf8");
@@ -65,6 +66,7 @@ const bundles = await build({
 
 function fillTemplate(source, values) {
   return source.replace(/{{(\w+)}}/g, (placeholder, key) => {
+    if (key === "favicon") return favicon;
     if (!(key in values)) throw new Error(`Unknown template placeholder: ${placeholder}`);
     return values[key];
   });
