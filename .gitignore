@@ -19,6 +19,13 @@
 !/doc/grades-3-6.md
 !/doc/renjiao.md
 
+# Screenshots and animations embedded in the README
+!/doc/media/
+/doc/media/*
+!/doc/media/open-backpack.gif
+!/doc/media/water-wheel.gif
+!/doc/media/tumbler-comparison.png
+
 node_modules/
 dist/
 .tmp/
