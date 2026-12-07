@@ -118,4 +118,6 @@ python scripts/synthesize-voice.py --manuscript content/daxiang/grade-1-first-te
 
 ## 许可证
 
-ScienceBag 采用 [MIT 许可证](LICENSE)。第三方组件和引用资料沿用各自的许可条款。
+ScienceBag 的代码和原创教学内容仅供非商业使用。欢迎家庭学习、公益教学，以及出于非商业目的修改和分享。分享时请保留版权声明并附上许可全文。禁止销售学生离线包、用于营利性培训，或放入付费订阅、广告变现服务。第三方组件和引用资料沿用各自的许可。[非商业使用许可证](LICENSE)
+
+此次变更从采用新许可的提交起生效。此前按 MIT 许可证发布的版本仍适用当时的条款。[原 MIT 许可记录](https://github.com/MeterYoug/scienceBag/blob/e850ab3ae0151726ca0aef1ce5159bd8c631d312/LICENSE)
